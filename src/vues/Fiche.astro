@@ -133,6 +133,7 @@ const description = `${item.subtitle}. ${[item.constellation, item.integration &
 
     <dialog class="visionneuse" data-pagefind-ignore aria-label={t('visionneuse.titre')}>
       <button type="button" class="vis-bascule" hidden aria-pressed="false" data-l-annotee={t('visionneuse.annotee')} data-l-image={t('visionneuse.image')}></button>
+      <button type="button" class="vis-zoom" aria-pressed="false" data-l-zoom={t('visionneuse.zoom')} data-l-ajuster={t('visionneuse.ajuster')}></button>
       <button type="button" class="vis-fermer" aria-label={t('visionneuse.fermer')} title={t('visionneuse.fermer')}>×</button>
       <img alt="" />
     </dialog>
@@ -146,7 +147,44 @@ const description = `${item.subtitle}. ${[item.constellation, item.integration &
   if (dlg) {
     const img = dlg.querySelector('img')!;
     const bascule = dlg.querySelector<HTMLButtonElement>('.vis-bascule')!;
-    let src = '', annotee = '', voirAnnotee = false;
+    const bZoom = dlg.querySelector<HTMLButtonElement>('.vis-zoom')!;
+    let src = '', annotee = '', voirAnnotee = false, zoom = false;
+    // Zoom 1:1 : l'image à sa taille réelle, centrée sur le point visé (fx, fy en fractions de l'image) ; on la déplace en glissant
+    const regler = (actif: boolean, fx = 0.5, fy = 0.5) => {
+      zoom = actif;
+      dlg.classList.toggle('zoom', zoom);
+      bZoom.textContent = zoom ? bZoom.dataset.lAjuster! : bZoom.dataset.lZoom!;
+      bZoom.setAttribute('aria-pressed', String(zoom));
+      if (zoom) {
+        const centrer = () => { dlg.scrollLeft = fx * img.naturalWidth - dlg.clientWidth / 2; dlg.scrollTop = fy * img.naturalHeight - dlg.clientHeight / 2; };
+        if (img.complete) requestAnimationFrame(centrer); else img.addEventListener('load', centrer, { once: true });
+      }
+    };
+    // point visé dans l'image ajustée (object-fit: contain laisse des bandes vides autour)
+    const pointVise = (ev: MouseEvent) => {
+      const r = img.getBoundingClientRect(), k = Math.min(r.width / img.naturalWidth, r.height / img.naturalHeight);
+      const w = img.naturalWidth * k, h = img.naturalHeight * k;
+      return [Math.min(Math.max((ev.clientX - r.left - (r.width - w) / 2) / w, 0), 1), Math.min(Math.max((ev.clientY - r.top - (r.height - h) / 2) / h, 0), 1)];
+    };
+    let glisse: { x: number; y: number; sl: number; st: number; bouge: boolean } | null = null;
+    img.addEventListener('pointerdown', (ev) => {
+      if (!zoom) return;
+      glisse = { x: ev.clientX, y: ev.clientY, sl: dlg.scrollLeft, st: dlg.scrollTop, bouge: false };
+      img.setPointerCapture(ev.pointerId);
+    });
+    img.addEventListener('pointermove', (ev) => {
+      if (!glisse) return;
+      const dx = ev.clientX - glisse.x, dy = ev.clientY - glisse.y;
+      if (Math.abs(dx) + Math.abs(dy) > 4) glisse.bouge = true;
+      dlg.scrollLeft = glisse.sl - dx; dlg.scrollTop = glisse.st - dy;
+    });
+    img.addEventListener('pointerup', () => { setTimeout(() => (glisse = null), 0); });
+    img.addEventListener('click', (ev) => {
+      ev.stopPropagation();
+      if (glisse && glisse.bouge) return;
+      if (zoom) regler(false); else { const [fx, fy] = pointVise(ev); regler(true, fx, fy); }
+    });
+    bZoom.addEventListener('click', () => regler(!zoom));
     const afficher = () => {
       img.src = voirAnnotee ? annotee : src;
       bascule.textContent = voirAnnotee ? bascule.dataset.lImage! : bascule.dataset.lAnnotee!;
@@ -161,6 +199,7 @@ const description = `${item.subtitle}. ${[item.constellation, item.integration &
         voirAnnotee = false;
         bascule.hidden = !annotee;
         img.alt = a.querySelector('img')?.alt || '';
+        regler(false);
         afficher();
         dlg.showModal();
       }),
@@ -168,7 +207,7 @@ const description = `${item.subtitle}. ${[item.constellation, item.integration &
     bascule.addEventListener('click', () => { voirAnnotee = !voirAnnotee; afficher(); });
     dlg.querySelector('.vis-fermer')!.addEventListener('click', () => dlg.close());
     dlg.addEventListener('click', (ev) => { if (ev.target === dlg) dlg.close(); });
-    dlg.addEventListener('close', () => img.removeAttribute('src'));
+    dlg.addEventListener('close', () => { img.removeAttribute('src'); regler(false); });
   }
 </script>
 
@@ -177,9 +216,15 @@ const description = `${item.subtitle}. ${[item.constellation, item.integration &
   .voisins-haut a { text-decoration: none; }
   .visionneuse { width: 100vw; height: 100vh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #05070b; color: var(--texte); }
   .visionneuse::backdrop { background: rgba(0, 0, 0, 0.85); }
-  .visionneuse img { display: block; width: 100%; height: 100%; object-fit: contain; }
-  .vis-fermer { position: absolute; top: 0.5rem; right: 0.9rem; z-index: 2; width: 2.6rem; height: 2.6rem; border: 0; border-radius: 50%; background: rgba(17, 20, 28, 0.8); color: var(--texte); font-size: 2rem; line-height: 1; cursor: pointer; }
+  .visionneuse img { display: block; width: 100%; height: 100%; object-fit: contain; cursor: zoom-in; }
+  .visionneuse.zoom { overflow: auto; }
+  .visionneuse.zoom img { width: auto; height: auto; max-width: none; max-height: none; object-fit: none; cursor: grab; touch-action: none; }
+  .visionneuse.zoom img:active { cursor: grabbing; }
+  .vis-zoom { position: fixed; top: 0.75rem; left: 0.9rem; z-index: 2; border: 1px solid var(--trait); border-radius: 6px; background: rgba(17, 20, 28, 0.8); color: var(--texte); font: inherit; font-size: 0.9rem; padding: 0.4rem 0.85rem; cursor: pointer; }
+  .vis-zoom:hover { background: var(--trait); }
+  .vis-zoom:focus-visible { outline: 2px solid var(--lien); outline-offset: 2px; }
+  .vis-fermer { position: fixed; top: 0.5rem; right: 0.9rem; z-index: 2; width: 2.6rem; height: 2.6rem; border: 0; border-radius: 50%; background: rgba(17, 20, 28, 0.8); color: var(--texte); font-size: 2rem; line-height: 1; cursor: pointer; }
   .vis-fermer:hover, .vis-bascule:hover { background: var(--trait); }
-  .vis-bascule { position: absolute; top: 0.75rem; right: 4.2rem; z-index: 2; border: 1px solid var(--trait); border-radius: 6px; background: rgba(17, 20, 28, 0.8); color: var(--texte); font: inherit; font-size: 0.9rem; padding: 0.4rem 0.85rem; cursor: pointer; }
+  .vis-bascule { position: fixed; top: 0.75rem; right: 4.2rem; z-index: 2; border: 1px solid var(--trait); border-radius: 6px; background: rgba(17, 20, 28, 0.8); color: var(--texte); font: inherit; font-size: 0.9rem; padding: 0.4rem 0.85rem; cursor: pointer; }
   .vis-fermer:focus-visible, .vis-bascule:focus-visible { outline: 2px solid var(--lien); outline-offset: 2px; }
 </style>

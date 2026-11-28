@@ -75,6 +75,8 @@ const UI = {
     'visionneuse.fermer': 'Fermer',
     'visionneuse.annotee': "Voir l'image annotée",
     'visionneuse.image': "Voir l'image",
+    'visionneuse.zoom': '1:1',
+    'visionneuse.ajuster': 'Ajuster',
 
     'carnets.titre': "Carnets d'observations",
     'carnets.intro': '{n} articles, de {a} à {b}.',
@@ -170,6 +172,8 @@ const UI = {
     'visionneuse.fermer': 'Close',
     'visionneuse.annotee': 'Show annotated image',
     'visionneuse.image': 'Show image',
+    'visionneuse.zoom': '1:1',
+    'visionneuse.ajuster': 'Fit',
 
     'carnets.titre': 'Observing journal',
     'carnets.intro': '{n} posts, from {a} to {b}.',
