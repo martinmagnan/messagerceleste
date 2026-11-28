@@ -663,14 +663,17 @@ function ecranEditeurImage(img) {
 if (!jeton) ecranConnexion();
 else {
   racine.replaceChildren(h('p', { class: 'discret' }, 'Connexion…'));
+  // Le jeton gardé n'est effacé que si GitHub le déclare invalide (401 : révoqué ou expiré).
+  // Pour tout autre refus (droits à corriger sur GitHub, panne, limite d'appels), il reste en place :
+  // une fois le problème réglé, recharger la page suffit, sans créer de nouveau jeton.
   connecter(!!localStorage.getItem(CLE)).then(ouvrir).catch((e) => {
+    const invalide = e.raison === 'inconnu' || e.status === 401;
+    if (invalide) { localStorage.removeItem(CLE); sessionStorage.removeItem(CLE); jeton = ''; }
     if (e.raison) {
-      localStorage.removeItem(CLE); sessionStorage.removeItem(CLE); jeton = '';
       ecranConnexion();
       aide(e.raison);
       return;
     }
-    if (e.status === 401) { localStorage.removeItem(CLE); sessionStorage.removeItem(CLE); jeton = ''; }
     ecranConnexion(e.status ? explique(e) : `Impossible de charger les billets : ${e.message}`);
   });
 }
