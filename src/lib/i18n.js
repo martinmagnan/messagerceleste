@@ -71,6 +71,10 @@ const UI = {
     'fiche.precedente': '← Image précédente',
     'fiche.suivante': 'Image suivante →',
     'fiche.voisines': 'Images voisines',
+    'visionneuse.titre': 'Image agrandie',
+    'visionneuse.fermer': 'Fermer',
+    'visionneuse.annotee': "Voir l'image annotée",
+    'visionneuse.image': "Voir l'image",
 
     'carnets.titre': "Carnets d'observations",
     'carnets.intro': '{n} articles, de {a} à {b}.',
@@ -162,6 +166,10 @@ const UI = {
     'fiche.precedente': '← Previous image',
     'fiche.suivante': 'Next image →',
     'fiche.voisines': 'Neighbouring images',
+    'visionneuse.titre': 'Enlarged image',
+    'visionneuse.fermer': 'Close',
+    'visionneuse.annotee': 'Show annotated image',
+    'visionneuse.image': 'Show image',
 
     'carnets.titre': 'Observing journal',
     'carnets.intro': '{n} posts, from {a} to {b}.',
