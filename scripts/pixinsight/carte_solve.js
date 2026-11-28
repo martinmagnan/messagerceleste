@@ -19,7 +19,7 @@
 #include <pjsr/StdIcon.jsh>
 #include <pjsr/TextAlign.jsh>
 #define USE_SOLVER_LIBRARY true
-#define SETTINGS_MODULE "SOLVER"
+#define SETTINGS_MODULE "SOLVER_CLAUDE"   // réglages propres aux scripts : ceux du dialogue ImageSolver de l'utilisateur ne sont ni lus ni modifiés
 #define STAR_CSV_FILE (File.systemTempDirectory + "/claude_stars.csv")
 #include "/Applications/PixInsight/src/scripts/AdP/WCSmetadata.jsh"
 #include "/Applications/PixInsight/src/scripts/AdP/AstronomicalCatalogs.jsh"
