@@ -128,7 +128,11 @@ function deconnecter() {
 }
 
 function ecranConnexion(erreur) {
-  const champ = h('input', { type: 'password', id: 'ed-jeton', autocomplete: 'off', placeholder: 'github_pat_…', required: true });
+  // Champs reconnus par les trousseaux (Safari, iCloud, gestionnaires de mots de passe) : le jeton peut y être
+  // enregistré et rempli automatiquement, même quand le navigateur a vidé le stockage du site
+  // (Safari efface ce stockage au bout de quelques jours sans visite).
+  const champ = h('input', { type: 'password', id: 'ed-jeton', name: 'password', autocomplete: 'current-password', placeholder: 'github_pat_…', required: true });
+  const compte = h('input', { type: 'text', name: 'username', autocomplete: 'username', value: 'Messager Céleste – édition', readonly: true, tabindex: '-1', 'aria-hidden': 'true', style: 'position:absolute;width:1px;height:1px;opacity:0;pointer-events:none' });
   const garder = h('input', { type: 'checkbox', id: 'ed-garder', checked: true });
   racine.replaceChildren(
     h('form', {
@@ -150,8 +154,10 @@ function ecranConnexion(erreur) {
       },
     },
       h('p', {}, "Le mode édition enregistre tes changements directement dans le dépôt GitHub du site. Il faut un jeton d'accès GitHub, saisi une seule fois sur cet appareil."),
+      compte,
       h('label', { for: 'ed-jeton' }, "Jeton d'accès GitHub"),
       champ,
+      h('p', { class: 'discret' }, "Accepte d'enregistrer le jeton dans le trousseau quand le navigateur le propose : il se remplira tout seul la prochaine fois."),
       h('label', { class: 'ed-case' }, garder, ' Rester connecté sur cet appareil'),
       h('button', { type: 'submit', class: 'ed-primaire' }, 'Ouvrir le mode édition'),
       h('div', { id: 'ed-message', class: 'ed-message', hidden: true }),
