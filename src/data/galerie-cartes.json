@@ -2,23 +2,23 @@
   "//": "Cartes de repérage (FindingChart) et images annotées (AnnotateImage) générées dans PixInsight, par image de la galerie : image source et date de sa dernière modification au moment de la génération. Si la source change, l'import signale que carte et annotation sont à refaire (scripts/pixinsight/).",
   "coeur-et-ame": {
     "source": "HeartAndSoul_mosaique_SHO.jpg",
-    "sourceModifiee": "2026-11-25T20:06:32.041Z",
-    "generee": "2026-11-26"
+    "sourceModifiee": "2026-11-28T22:35:03.485Z",
+    "generee": "2026-11-28"
   },
   "ic4604-rho-ophiuchi": {
     "source": "IC4604_Rho_Ophiuchi_LRGB.jpg",
-    "sourceModifiee": "2026-11-26T07:22:22.260Z",
-    "generee": "2026-11-26"
+    "sourceModifiee": "2026-11-28T20:45:55.781Z",
+    "generee": "2026-11-28"
   },
   "m16-aigle": {
     "source": "M16_SHO.jpg",
-    "sourceModifiee": "2026-11-26T07:22:22.200Z",
-    "generee": "2026-11-26"
+    "sourceModifiee": "2026-11-28T21:04:52.954Z",
+    "generee": "2026-11-28"
   },
   "m20-m8-trifide-lagune": {
     "source": "NGC6514_M20_M8_HaLRGB.jpg",
-    "sourceModifiee": "2026-11-27T04:00:10.991Z",
-    "generee": "2026-11-27"
+    "sourceModifiee": "2026-11-28T21:06:55.052Z",
+    "generee": "2026-11-28"
   },
   "m45-pleiades": {
     "source": "M45_mosaique_LRGB.jpg",
@@ -27,57 +27,57 @@
   },
   "m78": {
     "source": "M78_HaLRGB.jpg",
-    "sourceModifiee": "2026-11-27T04:00:10.523Z",
-    "generee": "2026-11-27"
+    "sourceModifiee": "2026-11-28T21:06:24.403Z",
+    "generee": "2026-11-28"
   },
   "m81-m82": {
     "source": "M81-M82_HaLRGB.jpg",
-    "sourceModifiee": "2026-11-27T04:00:10.627Z",
-    "generee": "2026-11-27"
+    "sourceModifiee": "2026-11-28T22:34:36.449Z",
+    "generee": "2026-11-28"
   },
   "ngc1333": {
     "source": "NGC1333_HaLRGB.jpg",
-    "sourceModifiee": "2026-11-27T04:00:10.723Z",
-    "generee": "2026-11-27"
+    "sourceModifiee": "2026-11-28T21:06:42.982Z",
+    "generee": "2026-11-28"
   },
   "ngc1909-tete-de-sorciere": {
     "source": "NGC1909_Tete_de_Sorciere_LRGB.jpg",
-    "sourceModifiee": "2026-11-27T04:00:10.911Z",
-    "generee": "2026-11-27"
+    "sourceModifiee": "2026-11-28T21:03:27.210Z",
+    "generee": "2026-11-28"
   },
   "ngc6888-croissant": {
     "source": "NGC6888_mosaique_SHO_v3.jpg",
-    "sourceModifiee": "2026-11-26T03:19:07.405Z",
-    "generee": "2026-11-26"
+    "sourceModifiee": "2026-11-28T21:24:18.619Z",
+    "generee": "2026-11-28"
   },
   "ngc7023-iris": {
     "source": "NGC7023_Iris_LRGB.jpg",
-    "sourceModifiee": "2026-11-27T04:00:11.091Z",
-    "generee": "2026-11-27"
+    "sourceModifiee": "2026-11-28T20:46:32.472Z",
+    "generee": "2026-11-28"
   },
   "sh2-132-lion": {
     "source": "SH2-132_SHO.jpg",
-    "sourceModifiee": "2026-11-26T07:22:22.508Z",
-    "generee": "2026-11-26"
+    "sourceModifiee": "2026-11-28T20:47:00.492Z",
+    "generee": "2026-11-28"
   },
   "sh2-184-pacman": {
     "source": "SH2-184_NGC281_Pacman_SHO.jpg",
-    "sourceModifiee": "2026-11-26T12:17:03.127Z",
-    "generee": "2026-11-26"
+    "sourceModifiee": "2026-11-28T21:07:04.176Z",
+    "generee": "2026-11-28"
   },
   "wr134": {
     "source": "WR134_SHO.jpg",
-    "sourceModifiee": "2026-11-25T12:46:38.247Z",
-    "generee": "2026-11-26"
+    "sourceModifiee": "2026-11-28T20:47:14.687Z",
+    "generee": "2026-11-28"
   },
   "m31-andromede": {
     "source": "M31_Andromede_HaLRGB.jpg",
-    "sourceModifiee": "2026-11-27T04:00:10.063Z",
-    "generee": "2026-11-27"
+    "sourceModifiee": "2026-11-28T21:05:27.569Z",
+    "generee": "2026-11-28"
   },
   "m33-triangle": {
     "source": "M33_HaLRGB.jpg",
-    "sourceModifiee": "2026-11-27T04:00:10.195Z",
-    "generee": "2026-11-27"
+    "sourceModifiee": "2026-11-28T22:34:36.589Z",
+    "generee": "2026-11-28"
   }
 }
