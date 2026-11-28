@@ -260,3 +260,17 @@ h4 { font-size: 1.02rem; font-family: var(--sans); font-weight: 600; color: var(
 #recherche .pagefind-ui__result-link { color: var(--lien); }
 #recherche .pagefind-ui__result-excerpt { color: var(--discret); }
 #recherche mark { background: rgba(220, 180, 106, 0.25); color: var(--texte); padding: 0 0.1em; border-radius: 2px; }
+
+/* Schéma de flux en étapes (billets) : <ol class="flux">, une boîte par étape, flèche entre les boîtes.
+   flux-mac = étape exécutée dans PixInsight (accent), flux-hubble = étape menée depuis le serveur (gris). */
+.flux { list-style: none; padding: 0; margin: 1.6rem 0 2rem; }
+.flux > li { position: relative; margin: 0 0 1.9rem; padding: 0.85rem 1.1rem 0.9rem; background: var(--surface); border: 1px solid var(--trait); border-left: 4px solid var(--accent); border-radius: 6px; }
+.flux > li.flux-hubble { border-left-color: var(--discret); }
+.flux > li:not(:last-child)::after { content: "↓"; position: absolute; left: 50%; bottom: -1.75rem; transform: translateX(-50%); color: var(--discret); font-size: 1.1rem; line-height: 1; }
+.flux > li > strong { display: block; color: var(--texte); }
+.flux .flux-ou { display: block; color: var(--discret); font-size: 0.84rem; margin-top: 0.1rem; }
+.flux ul { margin: 0.5rem 0 0; padding-left: 1.15rem; font-size: 0.93rem; }
+.flux ul li { margin: 0.15rem 0; }
+.flux-legende { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; color: var(--discret); font-size: 0.86rem; margin: -0.6rem 0 1.6rem; }
+.flux-legende span::before { content: ""; display: inline-block; width: 0.8rem; height: 0.8rem; margin-right: 0.4rem; vertical-align: -0.1rem; border-radius: 2px; background: var(--accent); }
+.flux-legende span.flux-hubble::before { background: var(--discret); }
