@@ -88,8 +88,19 @@ const avecModifs = (g) => {
 export const galerie = Object.values(import.meta.glob('../data/galerie/*.json', { eager: true, import: 'default' }))
   .map(avecModifs)
   .filter((g) => !g.hidden)
-  .map((g) => ({ ...g, date: new Date(g.date), url: `/galerie/${g.slug}/`, cover: couverture(g) }))
+  .map((g) => ({ ...g, date: new Date(g.date), url: `/galerie/${g.slug}/`, cover: couverture(g), periode: lirePeriode(g.facts?.['Période']) }))
   .sort((a, b) => b.date - a.date);
+
+// « du 22 avril 2020 au 27 avril 2020 », « du 2 au 6 août 2024 » → [début, fin] (dates locales), sinon null.
+function lirePeriode(texte) {
+  const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+  const m = /du (\d+)(?:er)?(?: (\p{L}+))?(?: (\d{4}))? au (\d+)(?:er)? (\p{L}+) (\d{4})/u.exec(texte || '');
+  if (!m) return null;
+  const [, j1, m1, a1, j2, m2, a2] = m;
+  const mois2 = MOIS.indexOf(m2.toLowerCase()), mois1 = m1 ? MOIS.indexOf(m1.toLowerCase()) : mois2;
+  if (mois1 < 0 || mois2 < 0) return null;
+  return [new Date(+(a1 || a2), mois1, +j1), new Date(+a2, mois2, +j2)];
+}
 
 const galerieAnglaise = galerie.map((g) => {
   const e = galerieEn[g.slug];
