@@ -66,7 +66,20 @@
    "largeWidth": 2400
   }
  ],
- "reperage": null,
+ "reperage": {
+  "annotee": {
+   "full": "/galerie/m20-trifide/annotee.jpg",
+   "thumb": "/galerie/m20-trifide/annotee-1100.webp",
+   "width": 2200,
+   "height": 1468
+  },
+  "carte": {
+   "full": "/galerie/m20-trifide/carte-reperage.png",
+   "thumb": "/galerie/m20-trifide/carte-reperage-900.webp",
+   "width": 1600,
+   "height": 1600
+  }
+ },
  "sections": [
   {
    "title": "Description",

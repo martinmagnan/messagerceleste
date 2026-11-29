@@ -1,5 +1,9 @@
 // champs_galerie.js — contour céleste exact de chaque image résolue de la galerie (images 2200 px résolues
 // par carte_solve.js). Sortie : /Volumes/Cassini/PixInsight_claude/champs_galerie.json
+#define SETTINGS_MODULE "SOLVER_CLAUDE"
+#include <pjsr/DataType.jsh>
+#include <pjsr/UndoFlag.jsh>
+#include <pjsr/SampleType.jsh>
 #include "/Applications/PixInsight/src/scripts/AdP/WCSmetadata.jsh"
 
 var WORK = "/Volumes/AstroWire/PixInsight_Processing/_site_cartes";
