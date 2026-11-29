@@ -11,6 +11,11 @@
     { "nom": "IC 4603", "cx": 0.27, "cy": 0.25, "largeur": 1500, "hauteur": 1125 },
     { "nom": "nébuleuses obscures", "cx": 0.5, "cy": 0.34, "largeur": 1500, "hauteur": 1125 }
   ],
+  "M20_Trifide_LRGB": [
+    { "nom": "cœur de la Trifide", "cx": 0.575, "cy": 0.6, "largeur": 2000, "hauteur": 1500 },
+    { "nom": "globules et bandes sombres", "cx": 0.47, "cy": 0.71, "largeur": 1600, "hauteur": 1200 },
+    { "nom": "nébuleuse par réflexion", "cx": 0.52, "cy": 0.28, "largeur": 2400, "hauteur": 1800 }
+  ],
   "M16_SHO": [
     { "nom": "Piliers de la Création", "cx": 0.478, "cy": 0.5, "largeur": 1200, "hauteur": 900 },
     { "nom": "la nébuleuse de l'Aigle", "cx": 0.5, "cy": 0.56, "largeur": 2400, "hauteur": 1800 }

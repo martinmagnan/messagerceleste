@@ -35,6 +35,7 @@ var CIBLES = [
    { slug: "coeur-et-ame", ra: 40.5, dec: 61.5, res: 0.0026818 },
    { slug: "ic4604-rho-ophiuchi", ra: 247.25, dec: -23.933, res: 0.0014545 },
    { slug: "m16-aigle", ra: 274.75, dec: -13.817, res: 0.0014545 },
+   { slug: "m20-trifide", ra: 270.6, dec: -23.033, res: 0.00035064 },
    { slug: "m31-andromede", ra: 10.75, dec: 41.267, res: 0.0014898 },
    { slug: "m33-triangle", ra: 24.0, dec: 30.767, res: 0.0014927 },
    { slug: "m20-m8-trifide-lagune", ra: 271.5, dec: -23.75, res: 0.0014091 },

@@ -104,5 +104,11 @@
     "exclure": [
       "M31_detail_coeur.jpg"
     ]
+  },
+  "M20_Trifide_LRGB": {
+    "slug": "m20-trifide",
+    "designation": "M20 (NGC 6514)",
+    "nom": "La nébuleuse Trifide",
+    "constellation": "Sagittaire"
   }
 }

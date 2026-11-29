@@ -1,0 +1,88 @@
+{
+ "slug": "m20-trifide",
+ "source": "M20_Trifide_LRGB.txt",
+ "designation": "M20 (NGC 6514)",
+ "name": "La nébuleuse Trifide",
+ "constellation": "Sagittaire",
+ "subtitle": "Image simple en large bande, LRGB",
+ "author": "Martin Magnan",
+ "date": "2024-08-06T12:00:00.000Z",
+ "integration": "9,8 h",
+ "facts": {
+  "Lieu": "site distant en Namibie (23°28' S, 18°01' E), ciel très noir",
+  "Période": "du 2 au 6 août 2024",
+  "Caméra": "capteur monochrome 9576 × 6388 pixels de 3,76 µm (type IMX455)",
+  "Optique": "focale 2666 mm",
+  "Échantillonnage": "0,29\"/pixel",
+  "Filtres": "L, R, G, B",
+  "Temps d'intégration": "9,8 h (179 poses).",
+  "Dimensions": "9576 × 6388 pixels (61,2 mégapixels), non recadrée",
+  "Champ": "environ 46′ × 31′",
+  "Centre du champ": "AR 18 h 02 min, Déc −23° 02'"
+ },
+ "images": [
+  {
+   "file": "M20_Trifide_LRGB.jpg",
+   "kind": "image",
+   "label": "LRGB",
+   "width": 9576,
+   "height": 6388,
+   "thumb": "/galerie/m20-trifide/m20-trifide-lrgb-900.webp",
+   "web": "/galerie/m20-trifide/m20-trifide-lrgb-2200.jpg",
+   "large": "/galerie/m20-trifide/m20-trifide-lrgb-4000.jpg",
+   "largeWidth": 4000
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : cœur de la Trifide",
+   "width": 2000,
+   "height": 1500,
+   "thumb": "/galerie/m20-trifide/detail-c-ur-de-la-trifide-4506-3083-2000x1500-900.webp",
+   "web": "/galerie/m20-trifide/detail-c-ur-de-la-trifide-4506-3083-2000x1500.jpg",
+   "large": "/galerie/m20-trifide/detail-c-ur-de-la-trifide-4506-3083-2000x1500.jpg",
+   "largeWidth": 2000
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : globules et bandes sombres",
+   "width": 1600,
+   "height": 1200,
+   "thumb": "/galerie/m20-trifide/detail-globules-et-bandes-sombres-3701-3935-1600x1200-900.webp",
+   "web": "/galerie/m20-trifide/detail-globules-et-bandes-sombres-3701-3935-1600x1200.jpg",
+   "large": "/galerie/m20-trifide/detail-globules-et-bandes-sombres-3701-3935-1600x1200.jpg",
+   "largeWidth": 1600
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : nébuleuse par réflexion",
+   "width": 2400,
+   "height": 1800,
+   "thumb": "/galerie/m20-trifide/detail-nebuleuse-par-reflexion-3780-889-2400x1800-900.webp",
+   "web": "/galerie/m20-trifide/detail-nebuleuse-par-reflexion-3780-889-2400x1800.jpg",
+   "large": "/galerie/m20-trifide/detail-nebuleuse-par-reflexion-3780-889-2400x1800.jpg",
+   "largeWidth": 2400
+  }
+ ],
+ "reperage": null,
+ "sections": [
+  {
+   "title": "Description",
+   "html": "<p>La nébuleuse Trifide, à environ 4 100 années-lumière, réunit trois sortes de nébuleuses dans le même champ. Le gaz rose est de l'hydrogène ionisé par les étoiles chaudes du centre ; il est découpé en trois lobes par des bandes de poussière sombre, d'où son nom. Au nord, la nébuleuse bleue est de la poussière qui réfléchit la lumière des étoiles voisines.</p>\n<p>À 0,29\"/pixel, l'image montre le détail des bandes sombres et des globules de poussière en bordure du gaz ionisé, sur le fond étoilé dense de la Voie lactée du Sagittaire.</p>\n<p>Les couleurs sont proches des couleurs réelles : elles ont été calibrées sur les étoiles du champ (SpectrophotometricColorCalibration, catalogue Gaia).</p>"
+  },
+  {
+   "title": "Acquisition",
+   "html": "<dl><div><dt>Lieu</dt><dd>site distant en Namibie (23°28' S, 18°01' E), ciel très noir</dd></div><div><dt>Période</dt><dd>du 2 au 6 août 2024</dd></div><div><dt>Caméra</dt><dd>capteur monochrome 9576 × 6388 pixels de 3,76 µm (type IMX455)</dd></div><div><dt>Optique</dt><dd>focale 2666 mm</dd></div><div><dt>Échantillonnage</dt><dd>0,29\"/pixel</dd></div><div><dt>Filtres</dt><dd>L, R, G, B</dd></div></dl>\n<p>Poses empilées :</p>\n<div class=\"tableau\"><table><thead><tr><th>Filtre</th><th>Poses</th><th>Pose unitaire</th><th>Total</th></tr></thead><tbody><tr><td>L</td><td>131</td><td>180 s</td><td>6,6 h</td></tr><tr><td>R</td><td>16</td><td>240 s</td><td>1,1 h</td></tr><tr><td>G</td><td>16</td><td>240 s</td><td>1,1 h</td></tr><tr><td>B</td><td>16</td><td>240 s</td><td>1,1 h</td></tr></tbody></table></div>\n<dl><div><dt>Temps d'intégration</dt><dd>9,8 h (179 poses).</dd></div></dl>"
+  },
+  {
+   "title": "Image finale",
+   "html": "<dl><div><dt>Dimensions</dt><dd>9576 × 6388 pixels (61,2 mégapixels), non recadrée</dd></div><div><dt>Champ</dt><dd>environ 46′ × 31′</dd></div><div><dt>Centre du champ</dt><dd>AR 18 h 02 min, Déc −23° 02'</dd></div></dl>"
+  },
+  {
+   "title": "Traitement",
+   "html": "<p>Réalisé dans PixInsight 1.9.6, à partir des masters empilés de chaque filtre.</p>\n<h4>Préparation</h4><ul><li>Combinaison RGB et résolution astrométrique.</li><li>Calibration des couleurs sur les étoiles du champ (SpectrophotometricColorCalibration, catalogue Gaia DR3/SP).</li><li>BlurXTerminator en correction seule (forme des étoiles).</li><li>StarXTerminator : séparation des étoiles et des nébuleuses, sur la couleur et sur la luminance.</li><li>GradientCorrection douce sur la couleur et la luminance sans étoiles, en conservant le niveau du fond de ciel.</li></ul>\n<h4>Traitement non linéaire</h4><ul><li>Étirement de la couleur et de la luminance (HistogramTransformation).</li><li>Combinaison de la luminance avec la couleur (LRGBCombination, réduction du bruit de chrominance).</li><li>Réintégration des étoiles, étirées à part, par une combinaison en mode écran (PixelMath).</li><li>DarkStructureEnhance, deux courbes de contraste de la luminance.</li><li>HDRMultiscaleTransform (6 couches) pour le cœur de la nébuleuse.</li><li>Saturation des couleurs (ColorSaturation).</li></ul>"
+  }
+ ]
+}
