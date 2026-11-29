@@ -5,8 +5,8 @@
  "subtitle": "Single-image broadband, LRGB",
  "integration": "9.8 h",
  "facts": {
-  "Optique": "2666 mm focal length",
-  "Caméra": "monochrome sensor, 9576 × 6388 pixels of 3.76 µm (IMX455 type)",
+  "Optique": "ASA 600 telescope (600 mm aperture), 2666 mm focal length (f/4.4), on an ASA DDM200 mount",
+  "Caméra": "Moravian C3-61000 (monochrome, IMX455 sensor, 9576 × 6388 pixels of 3.76 µm)",
   "Champ": "about 46′ × 31′",
   "Période": "2 to 6 August 2024"
  },
@@ -22,7 +22,7 @@
   },
   {
    "title": "Acquisition",
-   "html": "<dl><div><dt>Location</dt><dd>Tivoli astronomy farm, Namibia (23°28' S, 18°01' E)</dd></div><div><dt>Period</dt><dd>2 to 6 August 2024</dd></div><div><dt>Camera</dt><dd>monochrome sensor, 9576 × 6388 pixels of 3.76 µm (IMX455 type)</dd></div><div><dt>Optics</dt><dd>2666 mm focal length</dd></div><div><dt>Image scale</dt><dd>0.29\"/pixel</dd></div><div><dt>Filters</dt><dd>L, R, G, B</dd></div></dl>\n<p>Stacked frames:</p>\n<div class=\"tableau\"><table><thead><tr><th>Filter</th><th>Frames</th><th>Sub-exposure</th><th>Total</th></tr></thead><tbody><tr><td>L</td><td>131</td><td>180 s</td><td>6.6 h</td></tr><tr><td>R</td><td>16</td><td>240 s</td><td>1.1 h</td></tr><tr><td>G</td><td>16</td><td>240 s</td><td>1.1 h</td></tr><tr><td>B</td><td>16</td><td>240 s</td><td>1.1 h</td></tr></tbody></table></div>\n<dl><div><dt>Integration time</dt><dd>9.8 h (179 frames).</dd></div></dl>"
+   "html": "<dl><div><dt>Location</dt><dd>Tivoli astronomy farm, Namibia (23°28' S, 18°01' E)</dd></div><div><dt>Period</dt><dd>2 to 6 August 2024</dd></div><div><dt>Camera</dt><dd>Moravian C3-61000 (monochrome, IMX455 sensor, 9576 × 6388 pixels of 3.76 µm)</dd></div><div><dt>Optics</dt><dd>ASA 600 telescope (600 mm aperture), 2666 mm focal length (f/4.4), on an ASA DDM200 mount</dd></div><div><dt>Image scale</dt><dd>0.29\"/pixel</dd></div><div><dt>Filters</dt><dd>L, R, G, B</dd></div></dl>\n<p>Stacked frames:</p>\n<div class=\"tableau\"><table><thead><tr><th>Filter</th><th>Frames</th><th>Sub-exposure</th><th>Total</th></tr></thead><tbody><tr><td>L</td><td>131</td><td>180 s</td><td>6.6 h</td></tr><tr><td>R</td><td>16</td><td>240 s</td><td>1.1 h</td></tr><tr><td>G</td><td>16</td><td>240 s</td><td>1.1 h</td></tr><tr><td>B</td><td>16</td><td>240 s</td><td>1.1 h</td></tr></tbody></table></div>\n<dl><div><dt>Integration time</dt><dd>9.8 h (179 frames).</dd></div></dl>"
   },
   {
    "title": "Final image",
@@ -33,5 +33,5 @@
    "html": "<p>Done in PixInsight 1.9.6, starting from the stacked masters of each filter.</p>\n<h4>Preparation</h4><ul><li>RGB combination and astrometric solution.</li><li>Colour calibration on the stars in the field (SpectrophotometricColorCalibration, Gaia DR3/SP catalogue).</li><li>BlurXTerminator in correct-only mode (star shapes).</li><li>StarXTerminator: separation of stars and nebulae, on the colour and on the luminance.</li><li>Gentle GradientCorrection on the starless colour and luminance, keeping the sky background level.</li></ul>\n<h4>Non-linear processing</h4><ul><li>Stretch of the colour and of the luminance (HistogramTransformation).</li><li>Combination of the luminance with the colour (LRGBCombination, chrominance noise reduction).</li><li>Reintegration of the stars, stretched separately, by a screen-mode combination (PixelMath).</li><li>DarkStructureEnhance, two luminance contrast curves.</li><li>HDRMultiscaleTransform (6 layers) for the heart of the nebula.</li><li>Colour saturation (ColorSaturation).</li></ul>"
   }
  ],
- "source": "82494d22a51e"
+ "source": "1b2734be9e10"
 }

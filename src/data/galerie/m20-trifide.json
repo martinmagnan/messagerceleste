@@ -11,8 +11,8 @@
  "facts": {
   "Lieu": "ferme astronomique Tivoli, Namibie (23°28' S, 18°01' E)",
   "Période": "du 2 au 6 août 2024",
-  "Caméra": "capteur monochrome 9576 × 6388 pixels de 3,76 µm (type IMX455)",
-  "Optique": "focale 2666 mm",
+  "Caméra": "Moravian C3-61000 (monochrome, capteur IMX455, 9576 × 6388 pixels de 3,76 µm)",
+  "Optique": "télescope ASA 600 (600 mm d'ouverture), focale 2666 mm (f/4,4), sur monture ASA DDM200",
   "Échantillonnage": "0,29\"/pixel",
   "Filtres": "L, R, G, B",
   "Temps d'intégration": "9,8 h (179 poses).",
@@ -87,7 +87,7 @@
   },
   {
    "title": "Acquisition",
-   "html": "<dl><div><dt>Lieu</dt><dd>ferme astronomique Tivoli, Namibie (23°28' S, 18°01' E)</dd></div><div><dt>Période</dt><dd>du 2 au 6 août 2024</dd></div><div><dt>Caméra</dt><dd>capteur monochrome 9576 × 6388 pixels de 3,76 µm (type IMX455)</dd></div><div><dt>Optique</dt><dd>focale 2666 mm</dd></div><div><dt>Échantillonnage</dt><dd>0,29\"/pixel</dd></div><div><dt>Filtres</dt><dd>L, R, G, B</dd></div></dl>\n<p>Poses empilées :</p>\n<div class=\"tableau\"><table><thead><tr><th>Filtre</th><th>Poses</th><th>Pose unitaire</th><th>Total</th></tr></thead><tbody><tr><td>L</td><td>131</td><td>180 s</td><td>6,6 h</td></tr><tr><td>R</td><td>16</td><td>240 s</td><td>1,1 h</td></tr><tr><td>G</td><td>16</td><td>240 s</td><td>1,1 h</td></tr><tr><td>B</td><td>16</td><td>240 s</td><td>1,1 h</td></tr></tbody></table></div>\n<dl><div><dt>Temps d'intégration</dt><dd>9,8 h (179 poses).</dd></div></dl>"
+   "html": "<dl><div><dt>Lieu</dt><dd>ferme astronomique Tivoli, Namibie (23°28' S, 18°01' E)</dd></div><div><dt>Période</dt><dd>du 2 au 6 août 2024</dd></div><div><dt>Caméra</dt><dd>Moravian C3-61000 (monochrome, capteur IMX455, 9576 × 6388 pixels de 3,76 µm)</dd></div><div><dt>Optique</dt><dd>télescope ASA 600 (600 mm d'ouverture), focale 2666 mm (f/4,4), sur monture ASA DDM200</dd></div><div><dt>Échantillonnage</dt><dd>0,29\"/pixel</dd></div><div><dt>Filtres</dt><dd>L, R, G, B</dd></div></dl>\n<p>Poses empilées :</p>\n<div class=\"tableau\"><table><thead><tr><th>Filtre</th><th>Poses</th><th>Pose unitaire</th><th>Total</th></tr></thead><tbody><tr><td>L</td><td>131</td><td>180 s</td><td>6,6 h</td></tr><tr><td>R</td><td>16</td><td>240 s</td><td>1,1 h</td></tr><tr><td>G</td><td>16</td><td>240 s</td><td>1,1 h</td></tr><tr><td>B</td><td>16</td><td>240 s</td><td>1,1 h</td></tr></tbody></table></div>\n<dl><div><dt>Temps d'intégration</dt><dd>9,8 h (179 poses).</dd></div></dl>"
   },
   {
    "title": "Image finale",
