@@ -2,10 +2,45 @@
 import Base from '../layouts/Base.astro';
 import Carte from '../components/Carte.astro';
 import { u, galeriePour, traducteur } from '../lib/site.js';
+import TYPES_PUBLICS from '../data/galerie-types.json';
 
 const { lang = 'fr' } = Astro.props;
 const t = traducteur(lang);
 const galerie = galeriePour(lang);
+// Types des fiches DSW : fichier hors git, présent seulement sur la machine de développement.
+const TYPES = { ...TYPES_PUBLICS, ...(Object.values(import.meta.glob('../data/galerie-types-dsw.json', { eager: true, import: 'default' }))[0] ?? {}) };
+
+// Facettes de filtrage tirées des fiches (palette des versions, lieu, optique, caméra, type d'image)
+const PALETTES = ['SHO', 'HOO', 'HaLRGB', 'LRGB', 'HaRGB', 'RGB', 'Ha'];
+const facettes = (g) => {
+  const f = g.facts || {};
+  const lieu = f['Lieu'] || f['Location'] || '';
+  const optique = f['Télescope'] || f['Optique'] || f['Telescope'] || f['Optics'] || '';
+  const cam = f['Caméra'] || f['Camera'] || '';
+  const pal = [...new Set(g.images.filter((i) => i.kind === 'image').map((i) => (i.label.match(/^(SHO|HOO|HaLRGB|HaRGB|LRGB|RGB|Ha)\b/i) || [])[1]).filter(Boolean))];
+  return {
+    palette: pal,
+    site: /Starfront/i.test(lieu) ? 'Starfront' : /Deep Sky West/i.test(lieu) ? 'DSW' : 'autre',
+    optique: /TOA-150/i.test(optique) ? 'TOA150' : /94EDPH/i.test(optique) ? 'EDPH94' : 'autre',
+    camera: /FLI/i.test(cam) ? 'FLI' : /QHY268/i.test(cam) ? 'QHY268M' : 'autre',
+    objet: TYPES[g.slug] || 'autre',
+    type: /mosa[iï]que|mosaic/i.test(g.subtitle || '') ? 'mosaique' : 'simple',
+    // années couvertes par la période d'acquisition
+    annee: g.periode ? Array.from({ length: g.periode[1].getFullYear() - g.periode[0].getFullYear() + 1 }, (_, k) => String(g.periode[0].getFullYear() + k)) : [],
+  };
+};
+const items = galerie.map((g) => ({ g, f: facettes(g) }));
+const libelles = lang === 'en'
+  ? { objet: 'Object', emission: 'Emission nebula', planetaire: 'Planetary nebula', remanent: 'Supernova remnant', wolfrayet: 'Wolf-Rayet bubble', sombre: 'Dark and reflection nebula', galaxie: 'Galaxy', amas: 'Star cluster', palette: 'Palette', site: 'Observatory', optique: 'Telescope', camera: 'Camera', type: 'Image', annee: 'Year acquired', tout: 'Show all', n: 'images shown',
+      Starfront: 'Starfront (Texas)', DSW: 'Deep Sky West (Chile)', TOA150: 'Takahashi TOA-150', EDPH94: 'SharpStar 94EDPH', FLI: 'FLI CCD', QHY268M: 'QHY268M', mosaique: 'Mosaic', simple: 'Single frame' }
+  : { objet: 'Objet', emission: "Nébuleuse d'émission", planetaire: 'Nébuleuse planétaire', remanent: 'Rémanent de supernova', wolfrayet: 'Bulle Wolf-Rayet', sombre: 'Nébuleuse obscure ou de réflexion', galaxie: 'Galaxie', amas: "Amas d'étoiles", palette: 'Palette', site: 'Observatoire', optique: 'Télescope', camera: 'Caméra', type: 'Image', annee: "Année d'acquisition", tout: 'Tout afficher', n: 'images affichées',
+      Starfront: 'Starfront (Texas)', DSW: 'Deep Sky West (Chili)', TOA150: 'Takahashi TOA-150', EDPH94: 'SharpStar 94EDPH', FLI: 'CCD FLI', QHY268M: 'QHY268M', mosaique: 'Mosaïque', simple: 'Image simple' };
+const groupes = ['objet', 'palette', 'site', 'optique', 'camera', 'type', 'annee'].map((k) => {
+  const vals = [...new Set(items.flatMap(({ f }) => [].concat(f[k])))].filter((v) => v !== 'autre');
+  if (k === 'palette') vals.sort((a, b) => PALETTES.indexOf(a) - PALETTES.indexOf(b));
+  if (k === 'annee') vals.sort((a, b) => b - a);
+  return { k, vals: vals.map((v) => ({ v, n: items.filter(({ f }) => [].concat(f[k]).includes(v)).length })) };
+}).filter((gr) => gr.vals.length > 1);
 ---
 <Base title={t('nav.galerie')} description={t('galerie.meta')} image={galerie[0]?.cover.web} lang={lang}>
   <div class="page">
@@ -15,8 +50,36 @@ const galerie = galeriePour(lang);
       <p class="sous-titre">{t('galerie.intro', { n: galerie.length })}</p>
       <p><a href={u('/galerie/carte/', lang)}>{t('galerie.carte')}</a></p>
     </header>
-    <div class="grille">
-      {galerie.map((item, i) => <Carte item={item} eager={i < 3} lang={lang} />)}
+    <form class="filtres" id="filtres" aria-label={lang === 'en' ? 'Filter the images' : 'Filtrer les images'}>
+      {groupes.map((gr) => (
+        <fieldset>
+          <legend>{libelles[gr.k]}</legend>
+          {gr.vals.map(({ v, n }) => (
+            <label><input type="checkbox" name={gr.k} value={v} /><span>{libelles[v] ?? v} <small>{n}</small></span></label>
+          ))}
+        </fieldset>
+      ))}
+      <p class="filtres-etat"><span id="filtres-n">{galerie.length}</span> {libelles.n} · <button type="reset">{libelles.tout}</button></p>
+    </form>
+    <div class="grille" id="grille">
+      {items.map(({ g, f }, i) => <Carte item={g} eager={i < 3} lang={lang} filtres={f} />)}
     </div>
   </div>
+  <script>
+    const form = document.getElementById('filtres');
+    const cartes = [...document.querySelectorAll('#grille .carte')];
+    const n = document.getElementById('filtres-n');
+    function appliquer() {
+      const choix = {};
+      for (const c of form.querySelectorAll('input:checked')) (choix[c.name] ||= []).push(c.value);
+      let vus = 0;
+      for (const el of cartes) {
+        const ok = Object.entries(choix).every(([k, vals]) => (el.dataset[k] || '').split('|').some((v) => vals.includes(v)));
+        el.hidden = !ok; if (ok) vus++;
+      }
+      n.textContent = String(vus);
+    }
+    form?.addEventListener('change', appliquer);
+    form?.addEventListener('reset', () => setTimeout(appliquer));
+  </script>
 </Base>

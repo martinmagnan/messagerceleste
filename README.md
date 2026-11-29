@@ -35,6 +35,7 @@ La page `/galerie/carte/` montre le champ de chaque image sur le ciel entier ; o
 
 - Le fond (étoiles jusqu'à la magnitude 5, constellations, Voie lactée) est dans `src/data/ciel.json`, tiré de [d3-celestial](https://github.com/ofrohn/d3-celestial) (licence BSD, copie dans `src/data/ciel-LICENSE-d3-celestial.txt`) par `scripts/preparer-ciel.mjs`. Il n'a pas à être refait.
 - Les champs sont dans `src/data/galerie-champs.json` : centre, quatre coins (haut-gauche, haut-droit, bas-droit, bas-gauche de l'image) et contour, en degrés. Une image sans champ n'apparaît pas sur la carte. Les champs marqués `"provisoire": true` ont été posés d'après le centre approximatif et le champ nominal, sans rotation.
+- `node scripts/champs-provisoires.mjs` pose un champ provisoire (centre et échelle de la liste `CIBLES` de `carte_solve.js`, sans rotation) pour chaque fiche qui n'en a pas. Les champs des fiches DSW, visibles seulement en développement, vont dans `src/data/galerie-champs-dsw.json`, hors git.
 - Pour les contours exacts : lancer `scripts/pixinsight/champs_galerie.js` dans PixInsight (copié sur Cassini ; il lit les images résolues par `carte_solve.js`), puis `node scripts/importer-champs.mjs`. À refaire pour toute nouvelle image, après sa carte de repérage.
 
 ### Écrire un nouveau carnet

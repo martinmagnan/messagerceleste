@@ -1,13 +1,12 @@
 ---
-import { u, asset, traducteur } from '../lib/site.js';
-const { item, eager = false, lang = 'fr' } = Astro.props;
+import { u, asset, traducteur, formaterPeriode } from '../lib/site.js';
+const { item, eager = false, lang = 'fr', filtres = {} } = Astro.props;
+const data = Object.fromEntries(Object.entries(filtres).map(([k, v]) => [`data-${k}`, Array.isArray(v) ? v.join('|') : v]));
 const t = traducteur(lang);
 const meta = [item.constellation, item.integration && t('pose', { x: item.integration })].filter(Boolean).join(' · ');
-// Période d'acquisition : « 22–27 avril 2020 », « 25 décembre 2019 – 5 janvier 2020 ».
-const periode = item.periode && new Intl.DateTimeFormat(lang === 'en' ? 'en-CA' : 'fr-CA', { day: 'numeric', month: 'long', year: 'numeric' })
-  .formatRange(item.periode[0], item.periode[1]);
+const periode = formaterPeriode(item.periode, lang);
 ---
-<a class="carte" href={u(item.url, lang)}>
+<a class="carte" href={u(item.url, lang)} {...data}>
   <img src={asset(item.cover.thumb)} alt={`${item.designation} — ${item.name}`} width="900" height="600" loading={eager ? 'eager' : 'lazy'} />
   <div class="corps">
     <p class="surtitre">{item.designation}</p>

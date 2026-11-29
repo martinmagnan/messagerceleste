@@ -116,6 +116,7 @@ h4 { font-size: 1.02rem; font-family: var(--sans); font-weight: 600; color: var(
 .fiche-titre { padding: 2.5rem 0 1.5rem; }
 .fiche-titre h1 { margin-bottom: 0.4rem; }
 .fiche-titre .sous-titre { color: var(--discret); margin: 0; }
+.fiche-titre .fiche-periode { color: var(--discret); font-size: 0.9rem; margin: 0.35rem 0 0; }
 
 .vue { margin: 0 0 2rem; }
 .vue a { display: block; background: #000; }
@@ -260,6 +261,22 @@ h4 { font-size: 1.02rem; font-family: var(--sans); font-weight: 600; color: var(
 #recherche .pagefind-ui__result-link { color: var(--lien); }
 #recherche .pagefind-ui__result-excerpt { color: var(--discret); }
 #recherche mark { background: rgba(220, 180, 106, 0.25); color: var(--texte); padding: 0 0.1em; border-radius: 2px; }
+
+/* Filtres de la galerie */
+.filtres { display: flex; flex-wrap: wrap; gap: 0.8rem 1.6rem; margin: 0 0 1.6rem; padding: 0.9rem 1rem; background: var(--surface); border: 1px solid var(--trait); border-radius: 6px; }
+.filtres fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+.filtres legend { float: left; margin-right: 0.5rem; color: var(--discret); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.filtres label { cursor: pointer; }
+.filtres input { position: absolute; opacity: 0; pointer-events: none; }
+.filtres label span { display: inline-block; padding: 0.22rem 0.65rem; border: 1px solid var(--trait); border-radius: 999px; font-size: 0.86rem; color: var(--texte); background: var(--surface-2); }
+.filtres label span small { color: var(--discret); font-size: 0.75rem; margin-left: 0.2rem; }
+.filtres input:checked + span { border-color: var(--accent); color: var(--fond); background: var(--accent); }
+.filtres input:checked + span small { color: var(--fond); }
+.filtres input:focus-visible + span { outline: 2px solid var(--lien); outline-offset: 2px; }
+.filtres-etat { flex-basis: 100%; margin: 0; color: var(--discret); font-size: 0.86rem; }
+.filtres-etat button { background: none; border: 0; color: var(--lien); cursor: pointer; font: inherit; padding: 0; }
+.grille .carte[hidden] { display: none; }
+.marque .dev { color: #e8796a; }
 
 /* Schéma de flux en étapes (billets) : <ol class="flux">, une boîte par étape, flèche entre les boîtes.
    flux-mac = étape exécutée dans PixInsight (accent), flux-hubble = étape menée depuis le serveur (gris). */

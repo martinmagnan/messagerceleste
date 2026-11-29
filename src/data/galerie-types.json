@@ -1,0 +1,21 @@
+{
+ "//": "Type d'objet de chaque fiche (filtre « Objet » de la galerie) : emission, planetaire, remanent, wolfrayet, sombre (nébuleuses obscures et de réflexion), galaxie, amas.",
+ "coeur-et-ame": "emission",
+ "ic4604-rho-ophiuchi": "sombre",
+ "m16-aigle": "emission",
+ "m20-m8-trifide-lagune": "emission",
+ "m31-andromede": "galaxie",
+ "m33-triangle": "galaxie",
+ "m45-pleiades": "amas",
+ "m78": "sombre",
+ "m81-m82": "galaxie",
+ "ngc1333": "sombre",
+ "ngc1909-tete-de-sorciere": "sombre",
+ "ngc6888-croissant": "wolfrayet",
+ "ngc7023-iris": "sombre",
+ "sh2-132-lion": "emission",
+ "sh2-184-pacman": "emission",
+ "wr134": "wolfrayet",
+ "elephant-trompe": "emission",
+ "m20-trifide": "emission"
+}

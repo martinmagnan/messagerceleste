@@ -17,9 +17,15 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = path.resolve(process.argv[2] || path.join(ROOT, '..', 'images_finales'));
 const OUT = path.join(ROOT, 'src/data/galerie');
 const PUB = path.join(ROOT, 'public/galerie');
-const TITRES = JSON.parse(await readFile(path.join(ROOT, 'src/data/galerie-titres.json'), 'utf8'));
-const DETAILS = JSON.parse(await readFile(path.join(ROOT, 'src/data/galerie-details.json'), 'utf8'));
-const CARTES = JSON.parse(await readFile(path.join(ROOT, 'src/data/galerie-cartes.json'), 'utf8'));
+// Les fichiers *-dsw.json (hors git) ajoutent les fiches DSW, visibles seulement sur le site de développement.
+const lireAvecDev = async (nom) => {
+  const base = JSON.parse(await readFile(path.join(ROOT, `src/data/${nom}.json`), 'utf8'));
+  const dev = await readFile(path.join(ROOT, `src/data/${nom}-dsw.json`), 'utf8').then(JSON.parse, () => ({}));
+  return { ...base, ...dev };
+};
+const TITRES = await lireAvecDev('galerie-titres');
+const DETAILS = await lireAvecDev('galerie-details');
+const CARTES = await lireAvecDev('galerie-cartes');
 const MENTIONS = JSON.parse(await readFile(path.join(ROOT, 'src/data/galerie-mentions.json'), 'utf8'));
 
 const THUMB = 900, WEB = 2200, LARGE = 4000;
@@ -272,6 +278,7 @@ for (const fiche of fiches) {
   const entry = {
     slug: meta.slug,
     source: fiche,
+    ...(base.startsWith('DSW_') ? { dev: true } : {}),
     designation: meta.designation,
     name: meta.name,
     constellation: meta.constellation,

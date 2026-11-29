@@ -4,8 +4,7 @@
 // entier, puis, en zoomant, un champ sans déformation où chaque image est posée à sa place.
 // Fond : src/data/ciel.json (scripts/preparer-ciel.mjs). Champs : src/data/galerie-champs.json.
 import Base from '../layouts/Base.astro';
-import { u, asset, galeriePour, traducteur } from '../lib/site.js';
-import champs from '../data/galerie-champs.json';
+import { u, asset, galeriePour, traducteur, champsGalerie as champs } from '../lib/site.js';
 
 const { lang = 'fr' } = Astro.props;
 const t = traducteur(lang);
@@ -82,7 +81,9 @@ const donnees = { lang, champs: items };
 
       // État de la vue : centre (ascension droite, déclinaison en degrés) et facteur de zoom.
       let survol = null, choisi = null;
-      const DEPART = { ad: 20, dec: 12, z: 1 };
+      // Sans champ austral, la vue d'ensemble agrandit le ciel du nord ; sinon elle montre le ciel entier.
+      const austral = champs.some((c) => c.centre[1] < -35);
+      const DEPART = { ad: 20, dec: austral ? 0 : 12, z: 1 };
       let vue = { ...DEPART };
       let L = 0, H = 0, dpr = 1, base = 1;
       const ZMAX = 70;
@@ -211,7 +212,7 @@ const donnees = { lang, champs: items };
         L = canvas.clientWidth; H = canvas.clientHeight; dpr = window.devicePixelRatio || 1;
         canvas.width = Math.round(L * dpr); canvas.height = Math.round(H * dpr);
         // Sur un écran étroit, le ciel entier déborde un peu à gauche et à droite : on le fait glisser.
-        base = Math.min(L / (4 * Math.SQRT2) * (L < 600 ? 1.45 : 0.98), H / (2 * Math.SQRT2) * 1.3);
+        base = Math.min(L / (4 * Math.SQRT2) * (L < 600 ? 1.45 : 0.98), H / (2 * Math.SQRT2) * (austral ? 0.98 : 1.3));
         dessiner();
       };
       new ResizeObserver(redimensionner).observe(canvas);

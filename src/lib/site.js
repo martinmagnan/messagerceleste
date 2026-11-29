@@ -2,6 +2,7 @@
 import { createHash } from 'node:crypto';
 import { traducteur } from './i18n.js';
 import etiquettesEn from '../data/etiquettes-en.json';
+import champsPublics from '../data/galerie-champs.json';
 
 export const SITE = {
   title: 'Messager Céleste',
@@ -88,6 +89,8 @@ const avecModifs = (g) => {
 export const galerie = Object.values(import.meta.glob('../data/galerie/*.json', { eager: true, import: 'default' }))
   .map(avecModifs)
   .filter((g) => !g.hidden)
+  // fiches DSW : site de développement seulement (jamais dans une construction de production)
+  .filter((g) => !g.dev || import.meta.env.DEV)
   .map((g) => ({ ...g, date: new Date(g.date), url: `/galerie/${g.slug}/`, cover: couverture(g), periode: lirePeriode(g.facts?.['Période']) }))
   .sort((a, b) => b.date - a.date);
 
@@ -101,6 +104,14 @@ function lirePeriode(texte) {
   if (mois1 < 0 || mois2 < 0) return null;
   return [new Date(+(a1 || a2), mois1, +j1), new Date(+a2, mois2, +j2)];
 }
+
+// Période d'acquisition lisible : « 22–27 avril 2020 », « 25 décembre 2019 – 5 janvier 2020 », « April 22–27, 2020 ».
+export const formaterPeriode = (periode, lang = 'fr') => periode
+  && new Intl.DateTimeFormat(lang === 'en' ? 'en-CA' : 'fr-CA', { day: 'numeric', month: 'long', year: 'numeric' }).formatRange(periode[0], periode[1]);
+
+// Champs de la carte du ciel ; ceux des fiches DSW (hors git) seulement sur le site de développement.
+const champsDsw = Object.values(import.meta.glob('../data/galerie-champs-dsw.json', { eager: true, import: 'default' }))[0] ?? {};
+export const champsGalerie = import.meta.env.DEV ? { ...champsPublics, ...champsDsw } : champsPublics;
 
 const galerieAnglaise = galerie.map((g) => {
   const e = galerieEn[g.slug];
