@@ -66,8 +66,24 @@ var VARIANTS = {
       cat(engine, "Barnard", 0xffdcdcdc, 12, { lineColor: 0xa0dcdcdc });
       cat(engine, "VdB", 0xffb4c6ff, 12, { lineColor: 0xa0b4c6ff });
       cat(engine, "NamedStars", 0xffffffff, 12, { magMax: 5.5 });
-   }
+   },
+   // V, V2 (2026-12-04, NGC 6888 AP-175 : « l'annotation n'est pas très apparente » sur un champ dense de la Voie lactée) :
+   // mêmes catalogues que H, texte et traits plus grands, couleurs opaques, grille un peu plus visible.
+   V: function (engine) { visible(engine, 3.0, 1.8); },
+   V2: function (engine) { visible(engine, 3.6, 2.2); }
 };
+function visible(engine, ts, gs) {
+   engine.layers = [];
+   engine.dropShadow = true; engine.shadowOffset = 3;
+   engine.textScale = ts; engine.graphicsScale = gs;
+   cat(engine, "Grid", 0xccffffff, 11, { lineColor: 0x40ffffff, density: 4 });
+   cat(engine, "Messier", 0xffffe08a, 18, { bold: true, lineColor: 0xf0ffe08a });
+   cat(engine, "NGC-IC", 0xffbfe6ff, 15, { bold: true, lineColor: 0xe0bfe6ff });
+   cat(engine, "Sharpless", 0xffffb4b4, 15, { bold: true, lineColor: 0xc0ffb4b4 });
+   cat(engine, "Barnard", 0xffeeeeee, 13, { lineColor: 0xe0eeeeee });
+   cat(engine, "VdB", 0xffc8d4ff, 13, { lineColor: 0xe0c8d4ff });
+   cat(engine, "NamedStars", 0xffffffff, 13, { magMax: 5.5 });
+}
 
 function saveJpeg(win, path, quality) {
    if (File.exists(path)) File.remove(path);
