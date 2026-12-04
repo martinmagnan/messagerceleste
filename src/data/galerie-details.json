@@ -81,5 +81,10 @@
     { "nom": "la galaxie entière", "cx": 0.34, "cy": 0.455, "largeur": 1800, "hauteur": 2300 },
     { "nom": "le cœur de M33", "cx": 0.336, "cy": 0.443, "largeur": 1300, "hauteur": 975 },
     { "nom": "NGC 604", "cx": 0.386, "cy": 0.507, "largeur": 900, "hauteur": 675 }
+  ],
+  "DSP_NGC6888": [
+    {"nom":  "NGC 6888, le Croissant (SHO)", "cx":  0.355, "cy":  0.585, "largeur":  1400, "hauteur":  1400},
+    {"nom":  "NGC 6888, le Croissant (HaRGB)", "image":  "DSP_NGC6888_HaRGB.jpg", "cx":  0.355, "cy":  0.585, "largeur":  1400, "hauteur":  1400},
+    { "nom": "Bulle de savon (PN G75.5+1.7) et nébuleuses obscures", "cx": 0.83, "cy": 0.36, "largeur": 1400, "hauteur": 1100 }
   ]
 }

@@ -1,0 +1,41 @@
+{
+ "name": "The Crescent Nebula",
+ "designation": "NGC 6888",
+ "constellation": "Cygnus",
+ "subtitle": "Single field in two versions: narrowband (SHO) and broadband (HaRGB)",
+ "integration": "26.5 h",
+ "facts": {
+  "Version HaRGB": "broadband close to true colours, with hydrogen added to the red; colours calibrated on the field stars (SPCC, Gaia catalogue), white balance kept as is.",
+  "Lieu": "Deep Sky West remote observatory, Rowe (New Mexico)",
+  "Période": "29 August 2026 to 19 November 2026",
+  "Télescope": "Astro-Physics AP-175 refractor, 1400 mm focal length",
+  "Caméra": "FLI MicroLine 16803 monochrome CCD, 4096 × 4096 pixels of 9 µm (−10 °C)",
+  "Champ": "about 1.5° × 1.5°",
+  "Temps d'intégration": "26.5 h (125 frames)",
+  "Centre du champ": "RA 20h 13m 15s, Dec +38° 13′ 49″"
+ },
+ "details": {
+  "Détail : NGC 6888, le Croissant (SHO)": "Detail: NGC 6888, the Crescent (SHO)",
+  "Détail : NGC 6888, le Croissant (HaRGB)": "Detail: NGC 6888, the Crescent (HaRGB)",
+  "Détail : Bulle de savon (PN G75.5+1.7) et nébuleuses obscures": "Detail: Soap Bubble (PN G75.5+1.7) and dark nebulae"
+ },
+ "sections": [
+  {
+   "title": "Description",
+   "html": "<p>NGC 6888, the Crescent Nebula, is a bubble of gas blown by the wind of the Wolf-Rayet star WR 136, about 5,000 light-years away in Cygnus. Near the end of its life, the star sheds its matter at high speed; this wind catches up with the layers it ejected earlier and compresses them into a shell of filaments. The field, one and a half degrees across, also shows the hydrogen clouds and dark nebulae of the Cygnus Milky Way around it.</p>\n<p>SHO version (Hubble palette): sulphur (SII) in red, hydrogen (Ha) in green, oxygen (OIII) in blue; the green is toned down. The shell stands out in blue, a sign of strong oxygen emission, against a background of golden gas. The colours of the nebulae are not real; the stars come from the R, G and B frames.</p>\n<dl><div><dt>HaRGB version</dt><dd>broadband close to true colours, with hydrogen added to the red; colours calibrated on the field stars (SPCC, Gaia catalogue), white balance kept as is.</dd></div></dl>\n<p>Raw data from the Deep Sky West observatory's All-Access DeepSkyPass subscription (autumn 2026), processed in December 2026.</p>"
+  },
+  {
+   "title": "Acquisition",
+   "html": "<dl><div><dt>Location</dt><dd>Deep Sky West remote observatory, Rowe (New Mexico)</dd></div><div><dt>Period</dt><dd>29 August 2026 to 19 November 2026</dd></div><div><dt>Telescope</dt><dd>Astro-Physics AP-175 refractor, 1400 mm focal length</dd></div><div><dt>Camera</dt><dd>FLI MicroLine 16803 monochrome CCD, 4096 × 4096 pixels of 9 µm (−10 °C)</dd></div><div><dt>Image scale</dt><dd>1.33\"/pixel</dd></div><div><dt>Field</dt><dd>about 1.5° × 1.5°</dd></div></dl>\n<div class=\"tableau\"><table><thead><tr><th>Filter</th><th>Frames</th><th>Sub-exposure</th><th>Total</th></tr></thead><tbody><tr><td>R</td><td>18</td><td>600 s</td><td>3.0 h</td></tr><tr><td>G</td><td>22</td><td>600 s</td><td>3.7 h</td></tr><tr><td>B</td><td>17</td><td>600 s</td><td>2.8 h</td></tr><tr><td>Ha</td><td>19</td><td>900 s</td><td>4.8 h</td></tr><tr><td>OIII</td><td>34</td><td>900 s</td><td>8.5 h</td></tr><tr><td>SII</td><td>15</td><td>900 s</td><td>3.8 h</td></tr></tbody></table></div>\n<dl><div><dt>Integration time</dt><dd>26.5 h (125 frames)</dd></div></dl>\n<p>The HaRGB version uses the R, G, B and Ha frames (14.3 h). Set aside: 16 frames pointed several arcminutes off target and 17 Ha and SII frames from two hazy nights (1 and 2 September).</p>"
+  },
+  {
+   "title": "Final image",
+   "html": "<dl><div><dt>Dimensions</dt><dd>4068 × 4050 pixels</dd></div><div><dt>Field centre</dt><dd>RA 20h 13m 15s, Dec +38° 13′ 49″</dd></div></dl>"
+  },
+  {
+   "title": "Processing",
+   "html": "<h4>Done in PixInsight 1.9.6, with scripts driven by Claude, starting from the raw frames.</h4><ul><li>Calibration masters rebuilt from the subscription's raw frames (bias, 600 and 900 s darks, flats per filter); the SII is calibrated with the Ha flat.</li><li>Alignment, local normalization, stacking, astrometric solution.</li><li>No gradient correction: a Milky Way field covered with nebulosity.</li><li>BlurXTerminator, NoiseXTerminator, StarXTerminator.</li><li>Moderate HDRMultiscaleTransform on the nebula, DarkStructureEnhance (two passes).</li><li>Stretching, curves, stars added back, more prominent than usual.</li></ul>"
+  }
+ ],
+ "source": "c8faa9b4715b"
+}

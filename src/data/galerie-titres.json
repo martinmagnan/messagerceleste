@@ -110,5 +110,11 @@
     "designation": "M20 (NGC 6514)",
     "nom": "La nébuleuse Trifide",
     "constellation": "Sagittaire"
+  },
+  "DSP_NGC6888": {
+    "slug": "ngc6888-croissant-ap175",
+    "designation": "NGC 6888",
+    "nom": "La nébuleuse du Croissant",
+    "constellation": "Cygne"
   }
 }

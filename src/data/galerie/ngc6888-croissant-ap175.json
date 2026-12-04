@@ -1,0 +1,112 @@
+{
+ "slug": "ngc6888-croissant-ap175",
+ "source": "DSP_NGC6888.txt",
+ "designation": "NGC 6888",
+ "name": "La nébuleuse du Croissant",
+ "constellation": "Cygne",
+ "subtitle": "Image simple en deux versions : bande étroite (SHO) et large bande (HaRGB)",
+ "author": "Martin Magnan",
+ "date": "2026-11-19T12:00:00.000Z",
+ "integration": "26,5 h",
+ "facts": {
+  "Version HaRGB": "large bande proche des couleurs réelles, avec l'hydrogène ajouté au rouge ; couleurs calibrées sur les étoiles du champ (SPCC, catalogue Gaia), balance des blancs gardée telle quelle.",
+  "Lieu": "observatoire distant Deep Sky West, Rowe (Nouveau-Mexique)",
+  "Période": "du 29 août 2026 au 19 novembre 2026",
+  "Télescope": "lunette Astro-Physics AP-175, focale 1400 mm",
+  "Caméra": "CCD FLI MicroLine 16803 monochrome 4096 × 4096 pixels de 9 µm (−10 °C)",
+  "Échantillonnage": "1,33\"/pixel",
+  "Champ": "environ 1,5° × 1,5°",
+  "Temps d'intégration": "26,5 h (125 poses)",
+  "Dimensions": "4068 × 4050 pixels",
+  "Centre du champ": "AR 20 h 13 min 15 s, Déc +38° 13′ 49″"
+ },
+ "images": [
+  {
+   "file": "DSP_NGC6888_SHO.jpg",
+   "kind": "image",
+   "label": "SHO",
+   "width": 4068,
+   "height": 4050,
+   "thumb": "/galerie/ngc6888-croissant-ap175/dsp-ngc6888-sho-900.webp",
+   "web": "/galerie/ngc6888-croissant-ap175/dsp-ngc6888-sho-2200.jpg",
+   "large": "/galerie/ngc6888-croissant-ap175/dsp-ngc6888-sho-4000.jpg",
+   "largeWidth": 4000
+  },
+  {
+   "file": "DSP_NGC6888_HaRGB.jpg",
+   "kind": "image",
+   "label": "HaRGB",
+   "width": 4068,
+   "height": 4050,
+   "thumb": "/galerie/ngc6888-croissant-ap175/dsp-ngc6888-hargb-900.webp",
+   "web": "/galerie/ngc6888-croissant-ap175/dsp-ngc6888-hargb-2200.jpg",
+   "large": "/galerie/ngc6888-croissant-ap175/dsp-ngc6888-hargb-4000.jpg",
+   "largeWidth": 4000
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : NGC 6888, le Croissant (SHO)",
+   "width": 1400,
+   "height": 1400,
+   "thumb": "/galerie/ngc6888-croissant-ap175/detail-ngc-6888-le-croissant-sho-744-1669-1400x1400-900.webp",
+   "web": "/galerie/ngc6888-croissant-ap175/detail-ngc-6888-le-croissant-sho-744-1669-1400x1400.jpg",
+   "large": "/galerie/ngc6888-croissant-ap175/detail-ngc-6888-le-croissant-sho-744-1669-1400x1400.jpg",
+   "largeWidth": 1400
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : NGC 6888, le Croissant (HaRGB)",
+   "width": 1400,
+   "height": 1400,
+   "thumb": "/galerie/ngc6888-croissant-ap175/detail-ngc-6888-le-croissant-hargb-744-1669-1400x1400-900.webp",
+   "web": "/galerie/ngc6888-croissant-ap175/detail-ngc-6888-le-croissant-hargb-744-1669-1400x1400.jpg",
+   "large": "/galerie/ngc6888-croissant-ap175/detail-ngc-6888-le-croissant-hargb-744-1669-1400x1400.jpg",
+   "largeWidth": 1400
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : Bulle de savon (PN G75.5+1.7) et nébuleuses obscures",
+   "width": 1400,
+   "height": 1100,
+   "thumb": "/galerie/ngc6888-croissant-ap175/detail-bulle-de-savon-pn-g75-5-1-7-et-nebuleuses-obscures-2668-908-1400x1100-900.webp",
+   "web": "/galerie/ngc6888-croissant-ap175/detail-bulle-de-savon-pn-g75-5-1-7-et-nebuleuses-obscures-2668-908-1400x1100.jpg",
+   "large": "/galerie/ngc6888-croissant-ap175/detail-bulle-de-savon-pn-g75-5-1-7-et-nebuleuses-obscures-2668-908-1400x1100.jpg",
+   "largeWidth": 1400
+  }
+ ],
+ "reperage": {
+  "annotee": {
+   "full": "/galerie/ngc6888-croissant-ap175/annotee.jpg",
+   "thumb": "/galerie/ngc6888-croissant-ap175/annotee-1100.webp",
+   "width": 2200,
+   "height": 2190
+  },
+  "carte": {
+   "full": "/galerie/ngc6888-croissant-ap175/carte-reperage.png",
+   "thumb": "/galerie/ngc6888-croissant-ap175/carte-reperage-900.webp",
+   "width": 1600,
+   "height": 1600
+  }
+ },
+ "sections": [
+  {
+   "title": "Description",
+   "html": "<p>NGC 6888, la nébuleuse du Croissant, est une bulle de gaz soufflée par le vent de l'étoile Wolf-Rayet WR 136, à environ 5000 années-lumière dans le Cygne. L'étoile, en fin de vie, perd sa matière à grande vitesse ; ce vent rattrape les couches qu'elle avait rejetées plus tôt et les comprime en une coquille de filaments. Le champ d'un degré et demi montre aussi les nuages d'hydrogène et les nébuleuses obscures de la Voie lactée du Cygne qui l'entourent.</p>\n<p>Version SHO (palette Hubble) : soufre (SII) en rouge, hydrogène (Ha) en vert, oxygène (OIII) en bleu ; le vert est atténué. La coquille ressort en bleu, signe d'une forte émission d'oxygène, sur un fond de gaz doré. Les couleurs des nébuleuses ne sont pas réelles ; les étoiles viennent des poses R, G et B.</p>\n<dl><div><dt>Version HaRGB</dt><dd>large bande proche des couleurs réelles, avec l'hydrogène ajouté au rouge ; couleurs calibrées sur les étoiles du champ (SPCC, catalogue Gaia), balance des blancs gardée telle quelle.</dd></div></dl>\n<p>Données brutes de l'abonnement All-Access DeepSkyPass de l'observatoire Deep Sky West (automne 2026), traitées en décembre 2026.</p>"
+  },
+  {
+   "title": "Acquisition",
+   "html": "<dl><div><dt>Lieu</dt><dd>observatoire distant Deep Sky West, Rowe (Nouveau-Mexique)</dd></div><div><dt>Période</dt><dd>du 29 août 2026 au 19 novembre 2026</dd></div><div><dt>Télescope</dt><dd>lunette Astro-Physics AP-175, focale 1400 mm</dd></div><div><dt>Caméra</dt><dd>CCD FLI MicroLine 16803 monochrome 4096 × 4096 pixels de 9 µm (−10 °C)</dd></div><div><dt>Échantillonnage</dt><dd>1,33\"/pixel</dd></div><div><dt>Champ</dt><dd>environ 1,5° × 1,5°</dd></div></dl>\n<div class=\"tableau\"><table><thead><tr><th>Filtre</th><th>Poses</th><th>Pose unitaire</th><th>Total</th></tr></thead><tbody><tr><td>R</td><td>18</td><td>600 s</td><td>3,0 h</td></tr><tr><td>G</td><td>22</td><td>600 s</td><td>3,7 h</td></tr><tr><td>B</td><td>17</td><td>600 s</td><td>2,8 h</td></tr><tr><td>Ha</td><td>19</td><td>900 s</td><td>4,8 h</td></tr><tr><td>OIII</td><td>34</td><td>900 s</td><td>8,5 h</td></tr><tr><td>SII</td><td>15</td><td>900 s</td><td>3,8 h</td></tr></tbody></table></div>\n<dl><div><dt>Temps d'intégration</dt><dd>26,5 h (125 poses)</dd></div></dl>\n<p>La version HaRGB utilise les poses R, G, B et Ha (14,3 h). Ont été écartées 16 poses pointées à plusieurs minutes d'arc de la cible et 17 poses Ha et SII de deux nuits voilées (1er et 2 septembre).</p>"
+  },
+  {
+   "title": "Image finale",
+   "html": "<dl><div><dt>Dimensions</dt><dd>4068 × 4050 pixels</dd></div><div><dt>Centre du champ</dt><dd>AR 20 h 13 min 15 s, Déc +38° 13′ 49″</dd></div></dl>"
+  },
+  {
+   "title": "Traitement",
+   "html": "<h4>Réalisé dans PixInsight 1.9.6, par des scripts pilotés par Claude, depuis les brutes.</h4><ul><li>Masters de calibration refaits à partir des brutes de l'abonnement (bias, darks 600 et 900 s, flats par filtre) ; le SII est calibré avec le flat Ha.</li><li>Alignement, normalisation locale, empilement, résolution astrométrique.</li><li>Aucune correction de gradient : champ de Voie lactée couvert de nébulosité.</li><li>BlurXTerminator, NoiseXTerminator, StarXTerminator.</li><li>HDRMultiscaleTransform modéré sur la nébuleuse, DarkStructureEnhance (deux passes).</li><li>Étirement, courbes, retour des étoiles, plus présentes que d'habitude.</li></ul>"
+  }
+ ]
+}
