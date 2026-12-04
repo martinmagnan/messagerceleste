@@ -67,10 +67,13 @@ var VARIANTS = {
       cat(engine, "VdB", 0xffb4c6ff, 12, { lineColor: 0xa0b4c6ff });
       cat(engine, "NamedStars", 0xffffffff, 12, { magMax: 5.5 });
    },
-   // V, V2 (2026-12-04, NGC 6888 AP-175 : « l'annotation n'est pas très apparente » sur un champ dense de la Voie lactée) :
-   // mêmes catalogues que H, texte et traits plus grands, couleurs opaques, grille un peu plus visible.
+   // V, V2, V3, V4 (2026-12-04, NGC 6888 AP-175 : « l'annotation n'est pas très apparente » sur un champ dense de la Voie lactée) :
+   // mêmes catalogues que H, libellés en gras et couleurs opaques. V et V3 ont été jugées trop grosses ; retenue V4
+   // (même taille de texte que H). Pour un champ dense où H se perd, essayer V4.
    V: function (engine) { visible(engine, 3.0, 1.8); },
-   V2: function (engine) { visible(engine, 3.6, 2.2); }
+   V2: function (engine) { visible(engine, 3.6, 2.2); },
+   V3: function (engine) { visible(engine, 2.4, 1.4); },
+   V4: function (engine) { visible(engine, 2.0, 1.2); }
 };
 function visible(engine, ts, gs) {
    engine.layers = [];
