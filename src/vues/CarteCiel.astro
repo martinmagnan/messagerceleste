@@ -202,8 +202,16 @@ const donnees = { lang, champs: items };
           contour.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
           ctx.closePath();
           if (!im) { ctx.fillStyle = actif ? 'rgba(220, 180, 106, 0.45)' : 'rgba(220, 180, 106, 0.22)'; ctx.fill(); }
-          ctx.lineWidth = actif ? 1.8 : 1.2; ctx.strokeStyle = actif ? '#ffffff' : '#dcb46a'; ctx.stroke();
           formes.push({ c, contour, haut: Math.min(...ys), cx: (Math.min(...xs) + Math.max(...xs)) / 2, actif });
+        }
+        // Contours après toutes les images : celui d'un champ recouvert reste visible
+        // (liseré sombre dessous pour qu'il se lise sur une nébuleuse claire ; champ actif en dernier).
+        for (const f of [...formes.filter((f) => !f.actif), ...formes.filter((f) => f.actif)]) {
+          ctx.beginPath();
+          f.contour.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+          ctx.closePath();
+          ctx.lineWidth = f.actif ? 3.4 : 2.6; ctx.strokeStyle = 'rgba(5, 7, 11, 0.55)'; ctx.stroke();
+          ctx.lineWidth = f.actif ? 1.8 : 1.2; ctx.strokeStyle = f.actif ? '#ffffff' : '#dcb46a'; ctx.stroke();
         }
         ctx.font = `600 ${etroit ? 9.5 : 11}px system-ui, sans-serif`;
         ctx.textBaseline = 'bottom'; ctx.lineJoin = 'round';
