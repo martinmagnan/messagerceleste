@@ -149,6 +149,9 @@ function label(file, base) {
   const stem = file.replace(/\.[^.]+$/, '');
   const d = stem.match(/_detail(?:_(.+))?$/i);
   if (d) return { kind: 'detail', label: 'Détail : ' + (d[1] || stem.replace(/_detail$/i, '')).replace(/_/g, ' ').replace(/\bcoeur\b/g, 'cœur') };
+  // Champ complet d'une image recadrée (NOM_HOO_plein_champ.jpg) : montré avec les agrandis.
+  const c = stem.match(/(SHO|HOO|HaLRGB|HaRGB|LRGB|RGB)_plein_champ$/i);
+  if (c) return { kind: 'detail', label: `Champ complet (${c[1]})` };
   const p = stem.match(/(SHO|HOO|HaLRGB|HaRGB|LRGB|RGB)(?:_(v\d+))?$/i);
   return { kind: 'image', label: p ? p[1] + (p[2] ? ' ' + p[2] : '') : stem.replace(/_/g, ' ') };
 }

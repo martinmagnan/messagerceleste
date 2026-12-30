@@ -1,0 +1,44 @@
+{
+ "name": "The Helix Nebula",
+ "designation": "NGC 7293",
+ "constellation": "Aquarius",
+ "subtitle": "Single image in two versions: narrowband (HOO) and broadband (HaLRGB)",
+ "integration": "44.0 h",
+ "facts": {
+  "Optique": "SharpStar 94EDPH refractor (94 mm aperture) with its dedicated reducer, 409 mm focal length (f/4.4)",
+  "Caméra": "QHY268M (monochrome), gain 56, offset 25, High Gain 2CMS mode, cooled to 0 °C, 1×1 binning",
+  "Champ": "about 1.3° × 0.8° (cropped); 3.3° × 2.2° (full field)",
+  "Période": "12 September to 28 October 2026"
+ },
+ "details": {
+  "Champ complet (HOO)": "Full field (HOO)",
+  "Champ complet (HaLRGB)": "Full field (HaLRGB)",
+  "Détail : l'anneau et ses filaments (HOO)": "Detail: the ring and its filaments (HOO)",
+  "Détail : coquilles externes et arc détaché (HOO)": "Detail: outer shells and detached arc (HOO)"
+ },
+ "detailsTextes": {
+  "Champ complet (HOO)": "The telescope's entire field, 3.3° by 2.2°: the nebula fills only a small part of it.",
+  "Champ complet (HaLRGB)": "The same field in broadband.",
+  "Détail : l'anneau et ses filaments (HOO)": "Oxygen, in turquoise, fills the cavity; hydrogen, in red, marks the outer edge of the ring, from which thin rays extend. The point at the centre is the white dwarf whose ultraviolet radiation makes the gas glow.",
+  "Détail : coquilles externes et arc détaché (HOO)": "On the left, the streaked shell that runs along the ring; on the right, an isolated and much paler arc. This gas shows mainly in hydrogen, and the arc is barely perceptible in the HaLRGB version."
+ },
+ "sections": [
+  {
+   "title": "Description",
+   "html": "<p>NGC 7293, the Helix Nebula, in Aquarius, is one of the planetary nebulae closest to Earth, at about 650 light-years. It is the envelope of gas cast off by a Sun-like star at the end of its life. The central star, now a white dwarf, ionizes this gas and makes it glow.</p>\n<p>Much fainter shells extend around the ring, in loops on the left and at lower right, with a detached arc farther to the right. This is material cast off before the main ring.</p>\n<p>In the HOO version, hydrogen (Ha) is red and oxygen (OIII) is turquoise; the colours of the nebula are therefore a convention. Oxygen fills the centre, hydrogen outlines the ring, streaked with filaments. The stars come from R, G and B frames and have colours close to reality.</p>\n<p>The HaLRGB version, in broadband, is close to the real colours: it is calibrated on the stars in the field, with hydrogen added to the red. The outer shells are more subdued in it.</p>\n<p>This image was acquired in collaboration with Renaud Venne-Landry.</p>"
+  },
+  {
+   "title": "Acquisition",
+   "html": "<dl><div><dt>Location</dt><dd>Starfront remote site, Texas (31°32'51\" N, 99°22'55\" W)</dd></div><div><dt>Period</dt><dd>12 September to 28 October 2026</dd></div><div><dt>Camera</dt><dd>QHY268M (monochrome), gain 56, offset 25, High Gain 2CMS mode, cooled to 0 °C, 1×1 binning</dd></div><div><dt>Optics</dt><dd>SharpStar 94EDPH refractor (94 mm aperture) with its dedicated reducer, 409 mm focal length (f/4.4)</dd></div><div><dt>Image scale</dt><dd>1.90\"/pixel (3.76 µm pixels)</dd></div><div><dt>Filters</dt><dd>L, R, G, B, Ha and OIII</dd></div><div><dt>Software</dt><dd>Voyager (RoboTarget)</dd></div></dl>\n<p>Frames used:</p>\n<div class=\"tableau\"><table><thead><tr><th>Filter</th><th>Frames</th><th>Sub-exposure</th><th>Total</th><th>Period</th></tr></thead><tbody><tr><td>L</td><td>100</td><td>180 s</td><td>5.0 h</td><td>12 to 14 September 2026</td></tr><tr><td>Ha</td><td>89</td><td>600 s</td><td>14.8 h</td><td>13 September to 27 October 2026</td></tr><tr><td>OIII</td><td>100</td><td>600 s</td><td>16.7 h</td><td>20 September to 28 October 2026</td></tr><tr><td>R</td><td>50</td><td>180 s</td><td>2.5 h</td><td>14 September to 6 October 2026</td></tr><tr><td>G</td><td>50</td><td>180 s</td><td>2.5 h</td><td>6 October 2026</td></tr><tr><td>B</td><td>50</td><td>180 s</td><td>2.5 h</td><td>6 and 7 October 2026</td></tr></tbody></table></div>\n<dl><div><dt>Integration time</dt><dd>12.5 h in LRGB + 31.5 h in Ha and OIII = 44.0 h (439 frames).</dd></div></dl>\n<p>The HOO version uses the Ha, OIII, R, G and B frames (39.0 h); the HaLRGB version uses the L, R, G, B and Ha frames (27.3 h).</p>"
+  },
+  {
+   "title": "Final image",
+   "html": "<dl><div><dt>Dimensions</dt><dd>2400 × 1600 pixels (cropped); 6216 × 4146 pixels (full field, 25.8 megapixels)</dd></div><div><dt>Field</dt><dd>about 1.3° × 0.8° (cropped); 3.3° × 2.2° (full field)</dd></div><div><dt>Field centre</dt><dd>RA 22h 29m 37s, Dec −20° 51' (telescope pointing)</dd></div></dl>"
+  },
+  {
+   "title": "Processing",
+   "html": "<p>Done entirely in PixInsight 1.9.6, starting from the raw frames.</p>\n<h4>Preprocessing (per filter)</h4><ul><li>Calibration: 180 s and 600 s master darks at 0 °C; master flats at −15 °C, except for Ha (0 °C, July 2026).</li><li>Frame alignment (all successful), local normalization, stacking.</li><li>Astrometric solution of each stack.</li></ul>\n<h4>Preparation</h4><ul><li>Common cropping of the edges.</li><li>BlurXTerminator in correct-only mode (star shapes).</li><li>Gradient correction with GradientCorrection.</li><li>HOO: Ha in the red, OIII in the green and blue.</li><li>RGB combination (stars of the HOO version, colour of the HaLRGB version), calibrated with ColorCalibration (white taken on the stars in the field).</li></ul>\n<h4>Linear processing</h4><ul><li>BlurXTerminator (deconvolution), NoiseXTerminator (noise reduction), StarXTerminator (separation of stars and nebula).</li><li>HaLRGB: continuum subtraction from the Ha (Ha − k × R) and addition of the net Ha to the red.</li></ul>\n<h4>Non-linear processing</h4><ul><li>Logarithmic stretch, target background level 0.19: it keeps the detail of the ring while showing the outer shells, which are much fainter.</li><li>HaLRGB: combination of the luminance with the colour.</li><li>Compression of the core: HDRMultiscaleTransform (8 then 6 layers, applied at 75%).</li><li>Contrast curves; HOO: saturation of the bright areas.</li><li>Sky background desaturated.</li><li>Reintegration of the stars, stretched less than the nebula.</li></ul>\n<h4>Notes</h4><ul><li>MultiscaleGradientCorrection did not work on this field; GradientCorrection replaced it for all filters.</li><li>The frames were calibrated with flats at −15 °C (except for Ha), whereas the camera was at 0 °C.</li></ul>"
+  }
+ ],
+ "source": "d117502f131d"
+}

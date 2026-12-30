@@ -1,0 +1,128 @@
+{
+ "slug": "ngc7293-helice-starfront",
+ "source": "NGC7293_Helice_Starfront.txt",
+ "designation": "NGC 7293",
+ "name": "La nébuleuse de l'Hélice",
+ "constellation": "Verseau",
+ "subtitle": "Image simple en deux versions : bande étroite (HOO) et large bande (HaLRGB)",
+ "author": "Martin Magnan",
+ "date": "2026-10-28T12:00:00.000Z",
+ "integration": "44,0 h",
+ "facts": {
+  "Lieu": "site distant Starfront, Texas (31°32'51\" N, 99°22'55\" O)",
+  "Période": "du 12 septembre au 28 octobre 2026",
+  "Caméra": "QHY268M (monochrome), gain 56, offset 25, mode High Gain 2CMS, refroidie à 0 °C, binning 1×1",
+  "Optique": "lunette SharpStar 94EDPH (94 mm d'ouverture) avec son réducteur dédié, focale 409 mm (f/4,4)",
+  "Échantillonnage": "1,90\"/pixel (pixels de 3,76 µm)",
+  "Filtres": "L, R, G, B, Ha et OIII",
+  "Logiciel": "Voyager (RoboTarget)",
+  "Temps d'intégration": "12,5 h en LRGB + 31,5 h en Ha et OIII = 44,0 h (439 poses).",
+  "Dimensions": "2400 × 1600 pixels (recadrée) ; 6216 × 4146 pixels (champ complet, 25,8 mégapixels)",
+  "Champ": "environ 1,3° × 0,8° (recadrée) ; 3,3° × 2,2° (champ complet)",
+  "Centre du champ": "AR 22 h 29 min 37 s, Déc −20° 51' (pointage du télescope)"
+ },
+ "images": [
+  {
+   "file": "NGC7293_Helice_Starfront_HOO.jpg",
+   "kind": "image",
+   "label": "HOO",
+   "width": 2400,
+   "height": 1600,
+   "thumb": "/galerie/ngc7293-helice-starfront/ngc7293-helice-starfront-hoo-900.webp",
+   "web": "/galerie/ngc7293-helice-starfront/ngc7293-helice-starfront-hoo-2200.jpg",
+   "large": "/galerie/ngc7293-helice-starfront/ngc7293-helice-starfront-hoo-2400.jpg",
+   "largeWidth": 2400
+  },
+  {
+   "file": "NGC7293_Helice_Starfront_HaLRGB.jpg",
+   "kind": "image",
+   "label": "HaLRGB",
+   "width": 2400,
+   "height": 1600,
+   "thumb": "/galerie/ngc7293-helice-starfront/ngc7293-helice-starfront-halrgb-900.webp",
+   "web": "/galerie/ngc7293-helice-starfront/ngc7293-helice-starfront-halrgb-2200.jpg",
+   "large": "/galerie/ngc7293-helice-starfront/ngc7293-helice-starfront-halrgb-2400.jpg",
+   "largeWidth": 2400
+  },
+  {
+   "file": "NGC7293_Helice_Starfront_HOO_plein_champ.jpg",
+   "kind": "detail",
+   "label": "Champ complet (HOO)",
+   "texte": "Le champ entier du télescope, 3,3° sur 2,2° : la nébuleuse n'en occupe qu'une petite partie.",
+   "width": 6216,
+   "height": 4146,
+   "thumb": "/galerie/ngc7293-helice-starfront/ngc7293-helice-starfront-hoo-plein-champ-900.webp",
+   "web": "/galerie/ngc7293-helice-starfront/ngc7293-helice-starfront-hoo-plein-champ-2200.jpg",
+   "large": "/galerie/ngc7293-helice-starfront/ngc7293-helice-starfront-hoo-plein-champ-4000.jpg",
+   "largeWidth": 4000
+  },
+  {
+   "file": "NGC7293_Helice_Starfront_HaLRGB_plein_champ.jpg",
+   "kind": "detail",
+   "label": "Champ complet (HaLRGB)",
+   "texte": "Le même champ en large bande.",
+   "width": 6216,
+   "height": 4146,
+   "thumb": "/galerie/ngc7293-helice-starfront/ngc7293-helice-starfront-halrgb-plein-champ-900.webp",
+   "web": "/galerie/ngc7293-helice-starfront/ngc7293-helice-starfront-halrgb-plein-champ-2200.jpg",
+   "large": "/galerie/ngc7293-helice-starfront/ngc7293-helice-starfront-halrgb-plein-champ-4000.jpg",
+   "largeWidth": 4000
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : l'anneau et ses filaments (HOO)",
+   "texte": "L'oxygène, en turquoise, remplit la cavité ; l'hydrogène, en rouge, marque le bord extérieur de l'anneau, d'où partent de fins rayons. Le point au centre est la naine blanche dont le rayonnement ultraviolet fait briller le gaz.",
+   "width": 800,
+   "height": 600,
+   "thumb": "/galerie/ngc7293-helice-starfront/detail-l-anneau-et-ses-filaments-hoo-793-532-800x600-900.webp",
+   "web": "/galerie/ngc7293-helice-starfront/detail-l-anneau-et-ses-filaments-hoo-793-532-800x600.jpg",
+   "large": "/galerie/ngc7293-helice-starfront/detail-l-anneau-et-ses-filaments-hoo-793-532-800x600.jpg",
+   "largeWidth": 800
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : coquilles externes et arc détaché (HOO)",
+   "texte": "À gauche, la coquille striée qui longe l'anneau ; à droite, un arc isolé et beaucoup plus pâle. Ce gaz est surtout visible en hydrogène, et l'arc est à peine perceptible dans la version HaLRGB.",
+   "width": 800,
+   "height": 600,
+   "thumb": "/galerie/ngc7293-helice-starfront/detail-coquilles-externes-et-arc-detache-hoo-1184-660-800x600-900.webp",
+   "web": "/galerie/ngc7293-helice-starfront/detail-coquilles-externes-et-arc-detache-hoo-1184-660-800x600.jpg",
+   "large": "/galerie/ngc7293-helice-starfront/detail-coquilles-externes-et-arc-detache-hoo-1184-660-800x600.jpg",
+   "largeWidth": 800
+  }
+ ],
+ "reperage": {
+  "annotee": {
+   "full": "/galerie/ngc7293-helice-starfront/annotee.jpg",
+   "thumb": "/galerie/ngc7293-helice-starfront/annotee-1100.webp",
+   "width": 2200,
+   "height": 1467
+  },
+  "carte": {
+   "full": "/galerie/ngc7293-helice-starfront/carte-reperage.png",
+   "thumb": "/galerie/ngc7293-helice-starfront/carte-reperage-900.webp",
+   "width": 1600,
+   "height": 1600
+  }
+ },
+ "sections": [
+  {
+   "title": "Description",
+   "html": "<p>NGC 7293, la nébuleuse de l'Hélice, dans le Verseau, est l'une des nébuleuses planétaires les plus proches de la Terre, à environ 650 années-lumière. C'est l'enveloppe de gaz éjectée par une étoile semblable au Soleil en fin de vie. L'étoile centrale, devenue naine blanche, ionise ce gaz et le fait briller.</p>\n<p>Autour de l'anneau s'étendent des coquilles beaucoup plus faibles, en boucles à gauche et en bas à droite, et un arc détaché plus loin à droite. C'est de la matière rejetée avant l'anneau principal.</p>\n<p>Dans la version HOO, l'hydrogène (Ha) est en rouge et l'oxygène (OIII) en turquoise ; les couleurs de la nébuleuse sont donc une convention. L'oxygène remplit le centre, l'hydrogène dessine l'anneau, strié de filaments. Les étoiles viennent de poses R, G et B et ont des couleurs proches de la réalité.</p>\n<p>La version HaLRGB, en large bande, est proche des couleurs réelles : elle est calibrée sur les étoiles du champ, avec l'hydrogène ajouté au rouge. Les coquilles externes y sont plus discrètes.</p>\n<p>Cette image a été acquise en collaboration avec Renaud Venne-Landry.</p>"
+  },
+  {
+   "title": "Acquisition",
+   "html": "<dl><div><dt>Lieu</dt><dd>site distant Starfront, Texas (31°32'51\" N, 99°22'55\" O)</dd></div><div><dt>Période</dt><dd>du 12 septembre au 28 octobre 2026</dd></div><div><dt>Caméra</dt><dd>QHY268M (monochrome), gain 56, offset 25, mode High Gain 2CMS, refroidie à 0 °C, binning 1×1</dd></div><div><dt>Optique</dt><dd>lunette SharpStar 94EDPH (94 mm d'ouverture) avec son réducteur dédié, focale 409 mm (f/4,4)</dd></div><div><dt>Échantillonnage</dt><dd>1,90\"/pixel (pixels de 3,76 µm)</dd></div><div><dt>Filtres</dt><dd>L, R, G, B, Ha et OIII</dd></div><div><dt>Logiciel</dt><dd>Voyager (RoboTarget)</dd></div></dl>\n<p>Poses utilisées :</p>\n<div class=\"tableau\"><table><thead><tr><th>Filtre</th><th>Poses</th><th>Pose unitaire</th><th>Total</th><th>Période</th></tr></thead><tbody><tr><td>L</td><td>100</td><td>180 s</td><td>5,0 h</td><td>12 au 14 septembre 2026</td></tr><tr><td>Ha</td><td>89</td><td>600 s</td><td>14,8 h</td><td>13 septembre au 27 octobre 2026</td></tr><tr><td>OIII</td><td>100</td><td>600 s</td><td>16,7 h</td><td>20 septembre au 28 octobre 2026</td></tr><tr><td>R</td><td>50</td><td>180 s</td><td>2,5 h</td><td>14 septembre au 6 octobre 2026</td></tr><tr><td>G</td><td>50</td><td>180 s</td><td>2,5 h</td><td>6 octobre 2026</td></tr><tr><td>B</td><td>50</td><td>180 s</td><td>2,5 h</td><td>6 et 7 octobre 2026</td></tr></tbody></table></div>\n<dl><div><dt>Temps d'intégration</dt><dd>12,5 h en LRGB + 31,5 h en Ha et OIII = 44,0 h (439 poses).</dd></div></dl>\n<p>La version HOO utilise les poses Ha, OIII, R, G et B (39,0 h) ; la version HaLRGB, les poses L, R, G, B et Ha (27,3 h).</p>"
+  },
+  {
+   "title": "Image finale",
+   "html": "<dl><div><dt>Dimensions</dt><dd>2400 × 1600 pixels (recadrée) ; 6216 × 4146 pixels (champ complet, 25,8 mégapixels)</dd></div><div><dt>Champ</dt><dd>environ 1,3° × 0,8° (recadrée) ; 3,3° × 2,2° (champ complet)</dd></div><div><dt>Centre du champ</dt><dd>AR 22 h 29 min 37 s, Déc −20° 51' (pointage du télescope)</dd></div></dl>"
+  },
+  {
+   "title": "Traitement",
+   "html": "<p>Entièrement réalisé dans PixInsight 1.9.6, à partir des brutes.</p>\n<h4>Prétraitement (par filtre)</h4><ul><li>Calibration : master darks 180 s et 600 s à 0 °C ; master flats à −15 °C, sauf le Ha (0 °C, juillet 2026).</li><li>Alignement des poses (toutes réussies), normalisation locale, empilement.</li><li>Résolution astrométrique de chaque empilement.</li></ul>\n<h4>Préparation</h4><ul><li>Recadrage commun des bords.</li><li>BlurXTerminator en correction seule (forme des étoiles).</li><li>Correction des gradients par GradientCorrection.</li><li>HOO : Ha dans le rouge, OIII dans le vert et le bleu.</li><li>Combinaison RGB (étoiles de la version HOO, couleur de la version HaLRGB), calibrée avec ColorCalibration (blanc pris sur les étoiles du champ).</li></ul>\n<h4>Traitement linéaire</h4><ul><li>BlurXTerminator (déconvolution), NoiseXTerminator (réduction du bruit), StarXTerminator (séparation des étoiles et de la nébuleuse).</li><li>HaLRGB : soustraction du continu du Ha (Ha − k × R) et ajout du Ha net au rouge.</li></ul>\n<h4>Traitement non linéaire</h4><ul><li>Étirement logarithmique, niveau de fond visé 0,19 : il garde les détails de l'anneau tout en montrant les coquilles externes, beaucoup plus faibles.</li><li>HaLRGB : combinaison de la luminance avec la couleur.</li><li>Compression du cœur : HDRMultiscaleTransform (8 puis 6 couches, appliqué à 75 %).</li><li>Courbes de contraste ; HOO : saturation des zones brillantes.</li><li>Fond de ciel désaturé.</li><li>Réintégration des étoiles, moins étirées que la nébuleuse.</li></ul>\n<h4>Remarques</h4><ul><li>MultiscaleGradientCorrection n'a pas fonctionné sur ce champ ; GradientCorrection l'a remplacé pour tous les filtres.</li><li>Les poses ont été calibrées avec des flats à −15 °C (sauf le Ha), alors que la caméra était à 0 °C.</li></ul>"
+  }
+ ]
+}

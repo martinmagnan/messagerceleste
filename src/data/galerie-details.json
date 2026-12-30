@@ -140,6 +140,12 @@
     { "nom": "NGC 604", "cx": 0.386, "cy": 0.507, "largeur": 900, "hauteur": 675,
       "texte": "NGC 604 est la tache rose la plus vive, au centre. Ce nuage d'hydrogène mesure plus de mille années-lumière, bien plus que la nébuleuse d'Orion, et environ deux cents étoiles massives et chaudes l'éclairent. Le bras spiral qui y passe est jalonné de nuages semblables, mais plus petits." }
   ],
+  "NGC7293_Helice_Starfront": [
+    {"nom": "l'anneau et ses filaments (HOO)", "image": "NGC7293_Helice_Starfront_HOO.jpg", "cx": 0.497, "cy": 0.52, "largeur": 800, "hauteur": 600, "texte": "L'oxygène, en turquoise, remplit la cavité ; l'hydrogène, en rouge, marque le bord extérieur de l'anneau, d'où partent de fins rayons. Le point au centre est la naine blanche dont le rayonnement ultraviolet fait briller le gaz."},
+    {"nom": "coquilles externes et arc détaché (HOO)", "image": "NGC7293_Helice_Starfront_HOO.jpg", "cx": 0.66, "cy": 0.6, "largeur": 800, "hauteur": 600, "texte": "À gauche, la coquille striée qui longe l'anneau ; à droite, un arc isolé et beaucoup plus pâle. Ce gaz est surtout visible en hydrogène, et l'arc est à peine perceptible dans la version HaLRGB."},
+    {"fichier": "NGC7293_Helice_Starfront_HOO_plein_champ.jpg", "texte": "Le champ entier du télescope, 3,3° sur 2,2° : la nébuleuse n'en occupe qu'une petite partie."},
+    {"fichier": "NGC7293_Helice_Starfront_HaLRGB_plein_champ.jpg", "texte": "Le même champ en large bande."}
+  ],
   "NGC2264_Sapin_mosaique_SHO": [
     { "nom": "le Sapin de Noël et la nébuleuse du Cône", "cx": 0.585, "cy": 0.835, "largeur": 2400, "hauteur": 1800,
       "texte": "Le Sapin est à l'envers : son pied est marqué par S Monocerotis, l'étoile la plus brillante de l'amas, en haut, et sa pointe touche la nébuleuse du Cône, en bas. À droite de S Monocerotis, le gaz froissé en mèches forme la nébuleuse de la Fourrure de Renard. Le sommet du Cône brille parce que le rayonnement des étoiles voisines y ionise le gaz." },

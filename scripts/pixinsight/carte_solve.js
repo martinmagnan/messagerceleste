@@ -48,6 +48,7 @@ var CIBLES = [
    { slug: "ngc6888-croissant-ap175", ra: 303.31, dec: 38.23, res: 0.00068364 },
    { slug: "ngc2264-sapin-cone", ra: 100.72, dec: 10.92, res: 0.0027591 },
    { slug: "ngc7023-iris", ra: 313, dec: 67.933, res: 0.0015000 },
+   { slug: "ngc7293-helice-starfront", ra: 337.4027, dec: -20.8442, res: 0.0005746 },
    { slug: "sh2-132-lion", ra: 335.25, dec: 55.8, res: 0.0015000 },
    { slug: "sh2-184-pacman", ra: 13.25, dec: 56.617, res: 0.0015000 },
    { slug: "wr134", ra: 302.5, dec: 36.167, res: 0.0015000 }

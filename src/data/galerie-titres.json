@@ -87,6 +87,7 @@
     "nom": "La nébuleuse de l'Iris et les poussières de Céphée",
     "constellation": "Céphée"
   },
+  "NGC7293_Helice_Starfront": {"slug": "ngc7293-helice-starfront", "designation": "NGC 7293", "nom": "La nébuleuse de l'Hélice", "constellation": "Verseau"},
   "M78_HaLRGB": {
     "slug": "m78",
     "designation": "M78",
