@@ -79,11 +79,24 @@
    "largeWidth": 1000
   }
  ],
- "reperage": null,
+ "reperage": {
+  "annotee": {
+   "full": "/galerie/ngc2264-sapin-cone/annotee.jpg",
+   "thumb": "/galerie/ngc2264-sapin-cone/annotee-1100.webp",
+   "width": 2200,
+   "height": 1365
+  },
+  "carte": {
+   "full": "/galerie/ngc2264-sapin-cone/carte-reperage.png",
+   "thumb": "/galerie/ngc2264-sapin-cone/carte-reperage-900.webp",
+   "width": 1600,
+   "height": 1600
+  }
+ },
  "sections": [
   {
    "title": "Description",
-   "html": "<p>Ce champ de 6,1° sur 3,8° couvre le nord de la constellation de la Licorne, en pleine Voie lactée. En bas, légèrement à droite du centre, NGC 2264 rassemble l'amas du Sapin de Noël et la nébuleuse qui l'entoure, à environ 2 400 années-lumière. À la pointe du Sapin se dresse la nébuleuse du Cône : un pilier de gaz froid et de poussière dont le sommet est rongé par le rayonnement des jeunes étoiles voisines.</p>\n<p>Le gaz visible sur cette mosaïque déborde largement de l'amas. Une vaste enveloppe d'hydrogène et de soufre (tons dorés et orangés) entoure une région plus riche en oxygène (tons bleus), sillonnée de voiles et de filaments. À droite, des nébuleuses obscures se découpent en silhouettes devant le fond lumineux, sous une petite nébuleuse bleue creusée par la poussière.</p>\n<p>En haut à droite, de grands nuages bleu-violet sont dominés par l'oxygène (OIII). À gauche, une petite coquille ronde brille elle aussi surtout dans l'oxygène. Près du bord droit, NGC 2245 et NGC 2247 sont deux petites nébuleuses par réflexion.</p>\n<p>En palette SHO, le soufre (SII) est affecté au rouge, l'hydrogène (Ha) au vert et l'oxygène (OIII) au bleu ; le vert dominant de l'hydrogène est ensuite atténué, ce qui donne les teintes or et bleu de l'image. Les couleurs ne sont donc pas celles que verrait l'œil : elles montrent la répartition des gaz.</p>\n<p>Cette image a été acquise en collaboration avec Renaud Venne-Landry.</p>"
+   "html": "<p>Ce champ de 6,1° sur 3,8° couvre le nord de la constellation de la Licorne et déborde sur les Gémeaux, en pleine Voie lactée. En bas, légèrement à droite du centre, NGC 2264 rassemble l'amas du Sapin de Noël et la nébuleuse qui l'entoure, à environ 2 400 années-lumière. À la pointe du Sapin se dresse la nébuleuse du Cône : un pilier de gaz froid et de poussière dont le sommet est rongé par le rayonnement des jeunes étoiles voisines.</p>\n<p>Le gaz visible sur cette mosaïque déborde largement de l'amas. Une vaste enveloppe d'hydrogène et de soufre, Sh2-273 (tons dorés et orangés), entoure une région plus riche en oxygène (tons bleus), sillonnée de voiles et de filaments. À droite, les nébuleuses obscures de Barnard 39 se découpent en silhouettes devant le fond lumineux, sous une petite nébuleuse bleue creusée par la poussière.</p>\n<p>En haut à droite, de grands nuages bleu-violet sont dominés par l'oxygène (OIII). À gauche, une petite coquille ronde brille elle aussi surtout dans l'oxygène. Près du bord droit, NGC 2245 et NGC 2247 sont deux petites nébuleuses par réflexion.</p>\n<p>En palette SHO, le soufre (SII) est affecté au rouge, l'hydrogène (Ha) au vert et l'oxygène (OIII) au bleu ; le vert dominant de l'hydrogène est ensuite atténué, ce qui donne les teintes or et bleu de l'image. Les couleurs ne sont donc pas celles que verrait l'œil : elles montrent la répartition des gaz.</p>\n<p>Cette image a été acquise en collaboration avec Renaud Venne-Landry.</p>"
   },
   {
    "title": "Acquisition",
