@@ -42,6 +42,7 @@ for (const f of files) {
     });
     for (const k of ['Optique', 'Caméra', 'Champ', 'Période']) if (fr.facts[k] && !(en.facts && en.facts[k])) fail(f, `facts["${k}"] manquant`);
     for (const d of fr.images.filter((i) => i.kind === 'detail')) if (!(en.details && en.details[d.label])) fail(f, `details["${d.label}"] manquant`);
+    for (const d of fr.images.filter((i) => i.texte)) if (!en.detailsTextes?.[d.label]) fail(f, `detailsTextes["${d.label}"] manquant`);
   }
   if (erreurs === avant) ok++;
 }

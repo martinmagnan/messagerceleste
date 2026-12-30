@@ -37,46 +37,62 @@
   {
    "file": null,
    "kind": "detail",
-   "label": "Détail : le Sapin et la nébuleuse du Cône",
+   "label": "Détail : le Sapin de Noël et la nébuleuse du Cône",
+   "texte": "Le Sapin est à l'envers : son pied est marqué par S Monocerotis, l'étoile la plus brillante de l'amas, en haut, et sa pointe touche la nébuleuse du Cône, en bas. À droite de S Monocerotis, le gaz froissé en mèches forme la nébuleuse de la Fourrure de Renard. Le sommet du Cône brille parce que le rayonnement des étoiles voisines y ionise le gaz.",
    "width": 2400,
    "height": 1800,
-   "thumb": "/galerie/ngc2264-sapin-cone/detail-le-sapin-et-la-nebuleuse-du-cone-5529-5057-2400x1800-900.webp",
-   "web": "/galerie/ngc2264-sapin-cone/detail-le-sapin-et-la-nebuleuse-du-cone-5529-5057-2400x1800.jpg",
-   "large": "/galerie/ngc2264-sapin-cone/detail-le-sapin-et-la-nebuleuse-du-cone-5529-5057-2400x1800.jpg",
+   "thumb": "/galerie/ngc2264-sapin-cone/detail-le-sapin-de-noel-et-la-nebuleuse-du-cone-5529-5057-2400x1800-900.webp",
+   "web": "/galerie/ngc2264-sapin-cone/detail-le-sapin-de-noel-et-la-nebuleuse-du-cone-5529-5057-2400x1800.jpg",
+   "large": "/galerie/ngc2264-sapin-cone/detail-le-sapin-de-noel-et-la-nebuleuse-du-cone-5529-5057-2400x1800.jpg",
    "largeWidth": 2400
   },
   {
    "file": null,
    "kind": "detail",
-   "label": "Détail : nébuleuse bleue creusée par la poussière",
+   "label": "Détail : LBN 902",
+   "texte": "Petite nébuleuse en émission du catalogue de Lynds, encastrée dans le bord d'un nuage sombre. La poussière en ronge le contour et dessine de fins filaments devant le gaz bleu ; un liseré doré souligne le bord inférieur gauche. Sa distance n'est pas connue avec certitude.",
    "width": 1200,
    "height": 900,
-   "thumb": "/galerie/ngc2264-sapin-cone/detail-nebuleuse-bleue-creusee-par-la-poussiere-8337-3367-1200x900-900.webp",
-   "web": "/galerie/ngc2264-sapin-cone/detail-nebuleuse-bleue-creusee-par-la-poussiere-8337-3367-1200x900.jpg",
-   "large": "/galerie/ngc2264-sapin-cone/detail-nebuleuse-bleue-creusee-par-la-poussiere-8337-3367-1200x900.jpg",
+   "thumb": "/galerie/ngc2264-sapin-cone/detail-lbn-902-8337-3367-1200x900-900.webp",
+   "web": "/galerie/ngc2264-sapin-cone/detail-lbn-902-8337-3367-1200x900.jpg",
+   "large": "/galerie/ngc2264-sapin-cone/detail-lbn-902-8337-3367-1200x900.jpg",
    "largeWidth": 1200
   },
   {
    "file": null,
    "kind": "detail",
-   "label": "Détail : nébuleuses obscures",
+   "label": "Détail : Barnard 39",
+   "texte": "Des nuages de poussière froide masquent le gaz lumineux situé derrière eux. Les plus denses, à gauche, sont presque noirs et effilochés ; celui de droite, plus diffus, laisse passer une partie de la lumière. LBN 902 dépasse en haut du cadre.",
    "width": 1800,
    "height": 1350,
-   "thumb": "/galerie/ngc2264-sapin-cone/detail-nebuleuses-obscures-7496-3926-1800x1350-900.webp",
-   "web": "/galerie/ngc2264-sapin-cone/detail-nebuleuses-obscures-7496-3926-1800x1350.jpg",
-   "large": "/galerie/ngc2264-sapin-cone/detail-nebuleuses-obscures-7496-3926-1800x1350.jpg",
+   "thumb": "/galerie/ngc2264-sapin-cone/detail-barnard-39-7496-3926-1800x1350-900.webp",
+   "web": "/galerie/ngc2264-sapin-cone/detail-barnard-39-7496-3926-1800x1350.jpg",
+   "large": "/galerie/ngc2264-sapin-cone/detail-barnard-39-7496-3926-1800x1350.jpg",
    "largeWidth": 1800
   },
   {
    "file": null,
    "kind": "detail",
-   "label": "Détail : coquille d'oxygène",
+   "label": "Détail : K 2-2, la nébuleuse bleue circulaire",
+   "texte": "K 2-2 (Kohoutek 2-2, PN G204.1+04.7) mesure environ 7 minutes d'arc. Le bleu vient de l'oxygène ionisé ; le bord inférieur droit, plus vif, est teinté de rose et d'orangé par l'hydrogène et le soufre. Longtemps classée nébuleuse planétaire, elle serait plutôt un nuage de gaz interstellaire ionisé par une naine blanche très chaude.",
    "width": 1000,
    "height": 750,
-   "thumb": "/galerie/ngc2264-sapin-cone/detail-coquille-d-oxygene-834-4811-1000x750-900.webp",
-   "web": "/galerie/ngc2264-sapin-cone/detail-coquille-d-oxygene-834-4811-1000x750.jpg",
-   "large": "/galerie/ngc2264-sapin-cone/detail-coquille-d-oxygene-834-4811-1000x750.jpg",
+   "thumb": "/galerie/ngc2264-sapin-cone/detail-k-2-2-la-nebuleuse-bleue-circulaire-834-4811-1000x750-900.webp",
+   "web": "/galerie/ngc2264-sapin-cone/detail-k-2-2-la-nebuleuse-bleue-circulaire-834-4811-1000x750.jpg",
+   "large": "/galerie/ngc2264-sapin-cone/detail-k-2-2-la-nebuleuse-bleue-circulaire-834-4811-1000x750.jpg",
    "largeWidth": 1000
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : CaVa 1",
+   "texte": "Ce disque très pâle, d'environ 8 minutes d'arc, est une nébuleuse planétaire : l'enveloppe rejetée par une étoile en fin de vie. Les astronomes amateurs français Jean-Paul Cales et Michael Vanhuysse l'ont découverte en 2017. L'oxygène, en bleu, en remplit le centre ; un arc plus net borde le côté sud, là où l'enveloppe rencontre le gaz interstellaire.",
+   "width": 900,
+   "height": 675,
+   "thumb": "/galerie/ngc2264-sapin-cone/detail-cava-1-610-6440-900x675-900.webp",
+   "web": "/galerie/ngc2264-sapin-cone/detail-cava-1-610-6440-900x675.jpg",
+   "large": "/galerie/ngc2264-sapin-cone/detail-cava-1-610-6440-900x675.jpg",
+   "largeWidth": 900
   }
  ],
  "reperage": {
@@ -96,7 +112,7 @@
  "sections": [
   {
    "title": "Description",
-   "html": "<p>Ce champ de 6,1° sur 3,8° couvre le nord de la constellation de la Licorne et déborde sur les Gémeaux, en pleine Voie lactée. En bas, légèrement à droite du centre, NGC 2264 rassemble l'amas du Sapin de Noël et la nébuleuse qui l'entoure, à environ 2 400 années-lumière. À la pointe du Sapin se dresse la nébuleuse du Cône : un pilier de gaz froid et de poussière dont le sommet est rongé par le rayonnement des jeunes étoiles voisines.</p>\n<p>Le gaz visible sur cette mosaïque déborde largement de l'amas. Une vaste enveloppe d'hydrogène et de soufre, Sh2-273 (tons dorés et orangés), entoure une région plus riche en oxygène (tons bleus), sillonnée de voiles et de filaments. À droite, les nébuleuses obscures de Barnard 39 se découpent en silhouettes devant le fond lumineux, sous une petite nébuleuse bleue creusée par la poussière.</p>\n<p>En haut à droite, de grands nuages bleu-violet sont dominés par l'oxygène (OIII). À gauche, une petite coquille ronde brille elle aussi surtout dans l'oxygène. Près du bord droit, NGC 2245 et NGC 2247 sont deux petites nébuleuses par réflexion.</p>\n<p>En palette SHO, le soufre (SII) est affecté au rouge, l'hydrogène (Ha) au vert et l'oxygène (OIII) au bleu ; le vert dominant de l'hydrogène est ensuite atténué, ce qui donne les teintes or et bleu de l'image. Les couleurs ne sont donc pas celles que verrait l'œil : elles montrent la répartition des gaz.</p>\n<p>Cette image a été acquise en collaboration avec Renaud Venne-Landry.</p>"
+   "html": "<p>Ce champ de 6,1° sur 3,8° couvre le nord de la constellation de la Licorne et déborde sur les Gémeaux, en pleine Voie lactée. En bas, légèrement à droite du centre, NGC 2264 rassemble l'amas du Sapin de Noël et la nébuleuse qui l'entoure, à environ 2 400 années-lumière. À la pointe du Sapin se dresse la nébuleuse du Cône : un pilier de gaz froid et de poussière dont le sommet est rongé par le rayonnement des jeunes étoiles voisines.</p>\n<p>Le gaz visible sur cette mosaïque déborde largement de l'amas. Une vaste enveloppe d'hydrogène et de soufre, Sh2-273 (tons dorés et orangés), entoure une région plus riche en oxygène (tons bleus), sillonnée de voiles et de filaments. À droite, les nébuleuses obscures de Barnard 39 se découpent en silhouettes devant le fond lumineux, sous LBN 902, une petite nébuleuse bleue creusée par la poussière.</p>\n<p>En haut à droite, de grands nuages bleu-violet sont dominés par l'oxygène (OIII). À gauche, la petite nébuleuse bleue circulaire est K 2-2, qui brille elle aussi surtout dans l'oxygène. Au-dessous, près du bord inférieur, le disque très pâle de CaVa 1 est une nébuleuse planétaire découverte en 2017 par deux astronomes amateurs français, Jean-Paul Cales et Michael Vanhuysse. Près du bord droit, NGC 2245 et NGC 2247 sont deux petites nébuleuses par réflexion.</p>\n<p>En palette SHO, le soufre (SII) est affecté au rouge, l'hydrogène (Ha) au vert et l'oxygène (OIII) au bleu ; le vert dominant de l'hydrogène est ensuite atténué, ce qui donne les teintes or et bleu de l'image. Les couleurs ne sont donc pas celles que verrait l'œil : elles montrent la répartition des gaz.</p>\n<p>Cette image a été acquise en collaboration avec Renaud Venne-Landry.</p>"
   },
   {
    "title": "Acquisition",

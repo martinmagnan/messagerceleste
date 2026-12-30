@@ -116,7 +116,7 @@ export const champsGalerie = import.meta.env.DEV ? { ...champsPublics, ...champs
 const galerieAnglaise = galerie.map((g) => {
   const e = galerieEn[g.slug];
   if (!e) return { ...g, traduit: false };
-  const images = g.images.map((i) => (i.kind === 'detail' && e.details?.[i.labelBase ?? i.label] ? { ...i, label: e.details[i.labelBase ?? i.label] } : i));
+  const images = g.images.map((i) => (i.kind === 'detail' && e.details?.[i.labelBase ?? i.label] ? { ...i, label: e.details[i.labelBase ?? i.label], texte: e.detailsTextes?.[i.labelBase ?? i.label] ?? i.texte } : i));
   return {
     ...g,
     name: e.name, designation: e.designation, constellation: e.constellation, subtitle: e.subtitle,

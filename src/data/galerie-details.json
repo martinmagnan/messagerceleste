@@ -1,5 +1,5 @@
 {
-  "//": "Agrandis à pleine résolution ajoutés aux fiches de la galerie, par nom de fiche .txt. cx, cy : centre de la zone en fraction de la largeur et de la hauteur de l'image (0 à 1) ; largeur, hauteur : taille de l'extrait en pixels de l'image d'origine. « image » (facultatif) désigne le fichier à découper quand la fiche en a plusieurs.",
+  "//": "Agrandis à pleine résolution ajoutés aux fiches de la galerie, par nom de fiche .txt. cx, cy : centre de la zone en fraction de la largeur et de la hauteur de l'image (0 à 1) ; largeur, hauteur : taille de l'extrait en pixels de l'image d'origine. « texte » (facultatif) : phrase de description affichée sous l'agrandi (traduction dans galerie-en, champ « detailsTextes »). « image » (facultatif) désigne le fichier à découper quand la fiche en a plusieurs.",
   "HeartAndSoul_mosaique": [
     { "nom": "Melotte 15, au centre du Cœur", "cx": 0.325, "cy": 0.43, "largeur": 2000, "hauteur": 1500 },
     { "nom": "IC 1795 et NGC 896, la Tête de Poisson", "cx": 0.175, "cy": 0.63, "largeur": 2000, "hauteur": 1500 },
@@ -83,10 +83,16 @@
     { "nom": "NGC 604", "cx": 0.386, "cy": 0.507, "largeur": 900, "hauteur": 675 }
   ],
   "NGC2264_Sapin_mosaique_SHO": [
-    { "nom": "le Sapin et la nébuleuse du Cône", "cx": 0.585, "cy": 0.835, "largeur": 2400, "hauteur": 1800 },
-    { "nom": "nébuleuse bleue creusée par la poussière", "cx": 0.777, "cy": 0.535, "largeur": 1200, "hauteur": 900 },
-    { "nom": "nébuleuses obscures", "cx": 0.73, "cy": 0.645, "largeur": 1800, "hauteur": 1350 },
-    { "nom": "coquille d'oxygène", "cx": 0.116, "cy": 0.727, "largeur": 1000, "hauteur": 750 }
+    { "nom": "le Sapin de Noël et la nébuleuse du Cône", "cx": 0.585, "cy": 0.835, "largeur": 2400, "hauteur": 1800,
+      "texte": "Le Sapin est à l'envers : son pied est marqué par S Monocerotis, l'étoile la plus brillante de l'amas, en haut, et sa pointe touche la nébuleuse du Cône, en bas. À droite de S Monocerotis, le gaz froissé en mèches forme la nébuleuse de la Fourrure de Renard. Le sommet du Cône brille parce que le rayonnement des étoiles voisines y ionise le gaz." },
+    { "nom": "LBN 902", "cx": 0.777, "cy": 0.535, "largeur": 1200, "hauteur": 900,
+      "texte": "Petite nébuleuse en émission du catalogue de Lynds, encastrée dans le bord d'un nuage sombre. La poussière en ronge le contour et dessine de fins filaments devant le gaz bleu ; un liseré doré souligne le bord inférieur gauche. Sa distance n'est pas connue avec certitude." },
+    { "nom": "Barnard 39", "cx": 0.73, "cy": 0.645, "largeur": 1800, "hauteur": 1350,
+      "texte": "Des nuages de poussière froide masquent le gaz lumineux situé derrière eux. Les plus denses, à gauche, sont presque noirs et effilochés ; celui de droite, plus diffus, laisse passer une partie de la lumière. LBN 902 dépasse en haut du cadre." },
+    { "nom": "K 2-2, la nébuleuse bleue circulaire", "cx": 0.116, "cy": 0.727, "largeur": 1000, "hauteur": 750,
+      "texte": "K 2-2 (Kohoutek 2-2, PN G204.1+04.7) mesure environ 7 minutes d'arc. Le bleu vient de l'oxygène ionisé ; le bord inférieur droit, plus vif, est teinté de rose et d'orangé par l'hydrogène et le soufre. Longtemps classée nébuleuse planétaire, elle serait plutôt un nuage de gaz interstellaire ionisé par une naine blanche très chaude." },
+    { "nom": "CaVa 1", "cx": 0.0922, "cy": 0.95, "largeur": 900, "hauteur": 675,
+      "texte": "Ce disque très pâle, d'environ 8 minutes d'arc, est une nébuleuse planétaire : l'enveloppe rejetée par une étoile en fin de vie. Les astronomes amateurs français Jean-Paul Cales et Michael Vanhuysse l'ont découverte en 2017. L'oxygène, en bleu, en remplit le centre ; un arc plus net borde le côté sud, là où l'enveloppe rencontre le gaz interstellaire." }
   ],
   "DSP_NGC6888": [
     {"nom":  "NGC 6888, le Croissant (SHO)", "cx":  0.355, "cy":  0.585, "largeur":  1400, "hauteur":  1400},

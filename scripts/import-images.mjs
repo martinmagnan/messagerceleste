@@ -204,7 +204,7 @@ async function extrait(srcFile, dir, urlBase, d) {
   };
   const web = await make(`${name}.jpg`, (dst) => zone().jpeg({ quality: 88, mozjpeg: true }).toFile(dst));
   const thumb = await make(`${name}-${THUMB}.webp`, (dst) => zone().resize({ width: Math.min(THUMB, width) }).webp({ quality: 80 }).toFile(dst));
-  return { file: null, kind: 'detail', label: 'Détail : ' + d.nom, width, height, thumb, web, large: web, largeWidth: width };
+  return { file: null, kind: 'detail', label: 'Détail : ' + d.nom, ...(d.texte ? { texte: d.texte } : {}), width, height, thumb, web, large: web, largeWidth: width };
 }
 
 await mkdir(OUT, { recursive: true });

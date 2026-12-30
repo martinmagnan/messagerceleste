@@ -131,6 +131,7 @@ h4 { font-size: 1.02rem; font-family: var(--sans); font-weight: 600; color: var(
 
 .details { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 34rem)); gap: 1.5rem; margin: 0 0 2.5rem; }
 .details .vue { margin: 0; }
+.details figcaption p { flex-basis: 100%; margin: 0; line-height: 1.5; }
 
 .prose { max-width: var(--texte-max); }
 .prose h2 { margin-top: 2.6rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--trait); }

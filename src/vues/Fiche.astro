@@ -70,7 +70,7 @@ const description = `${item.subtitle}. ${[item.constellation, item.integration &
         {details.map((d) => (
           <figure class="vue">
             <a href={asset(d.large)} title={t('fiche.pleine.titre')} data-visionneuse={asset(d.large)}><img src={asset(d.thumb)} alt={`${titre} (${d.label})`} width={d.width} height={d.height} loading="lazy" /></a>
-            <figcaption><span><strong>{d.label}</strong></span><a href={asset(d.large)}>{t('fiche.pleine', { w: d.width, h: d.height })}</a></figcaption>
+            <figcaption><span><strong>{d.label}</strong></span><a href={asset(d.large)}>{t('fiche.pleine', { w: d.width, h: d.height })}</a>{d.texte && <p>{d.texte}</p>}</figcaption>
           </figure>
         ))}
       </div>
