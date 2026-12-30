@@ -1,0 +1,101 @@
+{
+ "slug": "ngc2264-sapin-cone",
+ "source": "NGC2264_Sapin_mosaique_SHO.txt",
+ "designation": "NGC 2264",
+ "name": "Le Sapin de Noël et la nébuleuse du Cône",
+ "constellation": "Licorne",
+ "subtitle": "Mosaïque de 4 panneaux en bande étroite, palette SHO (Hubble)",
+ "author": "Martin Magnan",
+ "date": "2026-12-17T12:00:00.000Z",
+ "integration": "206,5 h",
+ "facts": {
+  "Lieu": "site distant Starfront, Texas (31°32'51\" N, 99°22'55\" O)",
+  "Période": "du 30 décembre 2025 au 17 décembre 2026",
+  "Caméra": "QHY268M (monochrome), gain 56, offset 25, mode High Gain 2CMS, refroidie à 0, −10 ou −15 °C selon les nuits, binning 1×1",
+  "Optique": "lunette SharpStar 94EDPH (94 mm d'ouverture) avec son réducteur dédié, focale 409 mm (f/4,4)",
+  "Échantillonnage": "1,90\"/pixel (pixels de 3,76 µm)",
+  "Filtres": "Ha, OIII, SII",
+  "Pose unitaire": "600 s",
+  "Logiciel": "Voyager (RoboTarget)",
+  "Temps d'intégration": "Ha 70,5 h + OIII 68,0 h + SII 68,0 h = 206,5 h (1239 poses de 600 s), soit environ 52 h par panneau.",
+  "Dimensions": "11502 × 7134 pixels (82,1 mégapixels)",
+  "Champ": "environ 6,1° × 3,8°",
+  "Centre du champ": "AR 6 h 43 min, Déc +10,9° (approximatif) Panneau unitaire: 6252 × 4176 pixels, soit 3,3° × 2,2°"
+ },
+ "images": [
+  {
+   "file": "NGC2264_Sapin_mosaique_SHO.jpg",
+   "kind": "image",
+   "label": "SHO",
+   "width": 11502,
+   "height": 7134,
+   "thumb": "/galerie/ngc2264-sapin-cone/ngc2264-sapin-mosaique-sho-900.webp",
+   "web": "/galerie/ngc2264-sapin-cone/ngc2264-sapin-mosaique-sho-2200.jpg",
+   "large": "/galerie/ngc2264-sapin-cone/ngc2264-sapin-mosaique-sho-4000.jpg",
+   "largeWidth": 4000
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : le Sapin et la nébuleuse du Cône",
+   "width": 2400,
+   "height": 1800,
+   "thumb": "/galerie/ngc2264-sapin-cone/detail-le-sapin-et-la-nebuleuse-du-cone-5529-5057-2400x1800-900.webp",
+   "web": "/galerie/ngc2264-sapin-cone/detail-le-sapin-et-la-nebuleuse-du-cone-5529-5057-2400x1800.jpg",
+   "large": "/galerie/ngc2264-sapin-cone/detail-le-sapin-et-la-nebuleuse-du-cone-5529-5057-2400x1800.jpg",
+   "largeWidth": 2400
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : nébuleuse bleue creusée par la poussière",
+   "width": 1200,
+   "height": 900,
+   "thumb": "/galerie/ngc2264-sapin-cone/detail-nebuleuse-bleue-creusee-par-la-poussiere-8337-3367-1200x900-900.webp",
+   "web": "/galerie/ngc2264-sapin-cone/detail-nebuleuse-bleue-creusee-par-la-poussiere-8337-3367-1200x900.jpg",
+   "large": "/galerie/ngc2264-sapin-cone/detail-nebuleuse-bleue-creusee-par-la-poussiere-8337-3367-1200x900.jpg",
+   "largeWidth": 1200
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : nébuleuses obscures",
+   "width": 1800,
+   "height": 1350,
+   "thumb": "/galerie/ngc2264-sapin-cone/detail-nebuleuses-obscures-7496-3926-1800x1350-900.webp",
+   "web": "/galerie/ngc2264-sapin-cone/detail-nebuleuses-obscures-7496-3926-1800x1350.jpg",
+   "large": "/galerie/ngc2264-sapin-cone/detail-nebuleuses-obscures-7496-3926-1800x1350.jpg",
+   "largeWidth": 1800
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : coquille d'oxygène",
+   "width": 1000,
+   "height": 750,
+   "thumb": "/galerie/ngc2264-sapin-cone/detail-coquille-d-oxygene-834-4811-1000x750-900.webp",
+   "web": "/galerie/ngc2264-sapin-cone/detail-coquille-d-oxygene-834-4811-1000x750.jpg",
+   "large": "/galerie/ngc2264-sapin-cone/detail-coquille-d-oxygene-834-4811-1000x750.jpg",
+   "largeWidth": 1000
+  }
+ ],
+ "reperage": null,
+ "sections": [
+  {
+   "title": "Description",
+   "html": "<p>Ce champ de 6,1° sur 3,8° couvre le nord de la constellation de la Licorne, en pleine Voie lactée. En bas, légèrement à droite du centre, NGC 2264 rassemble l'amas du Sapin de Noël et la nébuleuse qui l'entoure, à environ 2 400 années-lumière. À la pointe du Sapin se dresse la nébuleuse du Cône : un pilier de gaz froid et de poussière dont le sommet est rongé par le rayonnement des jeunes étoiles voisines.</p>\n<p>Le gaz visible sur cette mosaïque déborde largement de l'amas. Une vaste enveloppe d'hydrogène et de soufre (tons dorés et orangés) entoure une région plus riche en oxygène (tons bleus), sillonnée de voiles et de filaments. À droite, des nébuleuses obscures se découpent en silhouettes devant le fond lumineux, sous une petite nébuleuse bleue creusée par la poussière.</p>\n<p>En haut à droite, de grands nuages bleu-violet sont dominés par l'oxygène (OIII). À gauche, une petite coquille ronde brille elle aussi surtout dans l'oxygène. Près du bord droit, NGC 2245 et NGC 2247 sont deux petites nébuleuses par réflexion.</p>\n<p>En palette SHO, le soufre (SII) est affecté au rouge, l'hydrogène (Ha) au vert et l'oxygène (OIII) au bleu ; le vert dominant de l'hydrogène est ensuite atténué, ce qui donne les teintes or et bleu de l'image. Les couleurs ne sont donc pas celles que verrait l'œil : elles montrent la répartition des gaz.</p>\n<p>Cette image a été acquise en collaboration avec Renaud Venne-Landry.</p>"
+  },
+  {
+   "title": "Acquisition",
+   "html": "<dl><div><dt>Lieu</dt><dd>site distant Starfront, Texas (31°32'51\" N, 99°22'55\" O)</dd></div><div><dt>Période</dt><dd>du 30 décembre 2025 au 17 décembre 2026</dd></div><div><dt>Caméra</dt><dd>QHY268M (monochrome), gain 56, offset 25, mode High Gain 2CMS, refroidie à 0, −10 ou −15 °C selon les nuits, binning 1×1</dd></div><div><dt>Optique</dt><dd>lunette SharpStar 94EDPH (94 mm d'ouverture) avec son réducteur dédié, focale 409 mm (f/4,4)</dd></div><div><dt>Échantillonnage</dt><dd>1,90\"/pixel (pixels de 3,76 µm)</dd></div><div><dt>Filtres</dt><dd>Ha, OIII, SII</dd></div><div><dt>Pose unitaire</dt><dd>600 s</dd></div><div><dt>Logiciel</dt><dd>Voyager (RoboTarget)</dd></div></dl>\n<p>Poses retenues par panneau (toutes les brutes disponibles ont été empilées) :</p>\n<pre>  Panneau     Ha    OIII    SII    Période\n  1          100    100     100    23 mars au 17 décembre 2026\n  2          111    108     108    5 janvier au 23 mars 2026\n  4          100    100     100    1er mars au 22 octobre 2026\n  5          112    100     100    30 décembre 2025 au 24 février 2026\n  Total      423    408     408</pre>\n<dl><div><dt>Temps d'intégration</dt><dd>Ha 70,5 h + OIII 68,0 h + SII 68,0 h = 206,5 h (1239 poses de 600 s), soit environ 52 h par panneau.</dd></div></dl>"
+  },
+  {
+   "title": "Image finale",
+   "html": "<dl><div><dt>Dimensions</dt><dd>11502 × 7134 pixels (82,1 mégapixels)</dd></div><div><dt>Champ</dt><dd>environ 6,1° × 3,8°</dd></div><div><dt>Centre du champ</dt><dd>AR 6 h 43 min, Déc +10,9° (approximatif) Panneau unitaire: 6252 × 4176 pixels, soit 3,3° × 2,2°</dd></div></dl>"
+  },
+  {
+   "title": "Traitement",
+   "html": "<p>Entièrement réalisé dans PixInsight 1.9.6, à partir des brutes.</p>\n<h4>Prétraitement (par panneau et par filtre)</h4><ul><li>Calibration : master darks 600 s à 0 °C et à −15 °C (ce dernier sert aussi aux poses à −10 °C) ; master flats Ha, OIII et SII à −15 °C, et master flat Ha du 28 juillet 2026 pour une partie des poses Ha.</li><li>Alignement des poses, normalisation locale, empilement.</li><li>Résolution astrométrique de chaque empilement.</li></ul>\n<h4>Assemblage</h4><ul><li>BlurXTerminator en correction seule (forme des étoiles), sans accentuation, avant la calibration de flux.</li><li>Correction des gradients pour chaque filtre : SpectrophotometricFluxCalibration puis MultiscaleGradientCorrection avec la base de référence MARS pour le Ha et l'OIII ; GradientCorrection pour le SII, absent de la base MARS.</li><li>Combinaison SHO de chaque panneau (R = SII, V = Ha, B = OIII).</li><li>Mosaïque par AstrometricRegistration : normalisation photométrique, égalisation des fonds de ciel dans les recouvrements, fusion multi-échelle.</li></ul>\n<h4>Traitement linéaire</h4><ul><li>BlurXTerminator (déconvolution), NoiseXTerminator (réduction du bruit), StarXTerminator (séparation des étoiles et des nébuleuses).</li></ul>\n<h4>Traitement non linéaire</h4><ul><li>Étirement canal par canal, niveau de fond visé 0,22.</li><li>HDRMultiscaleTransform modéré pour garder du détail dans les zones brillantes.</li><li>Atténuation du vert et courbes de contraste et de saturation.</li><li>DarkStructureEnhance, deux passes, pour renforcer les nébuleuses obscures.</li><li>Réintégration des étoiles, moins étirées que les nébuleuses.</li></ul>\n<h4>Remarques</h4><ul><li>Les étoiles sont blanches : elles viennent des filtres à bande étroite et leur couleur, qui ne serait pas réelle, a été retirée.</li></ul>"
+  }
+ ]
+}

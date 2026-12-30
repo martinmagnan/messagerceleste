@@ -82,6 +82,12 @@
     { "nom": "le cœur de M33", "cx": 0.336, "cy": 0.443, "largeur": 1300, "hauteur": 975 },
     { "nom": "NGC 604", "cx": 0.386, "cy": 0.507, "largeur": 900, "hauteur": 675 }
   ],
+  "NGC2264_Sapin_mosaique_SHO": [
+    { "nom": "le Sapin et la nébuleuse du Cône", "cx": 0.585, "cy": 0.835, "largeur": 2400, "hauteur": 1800 },
+    { "nom": "nébuleuse bleue creusée par la poussière", "cx": 0.777, "cy": 0.535, "largeur": 1200, "hauteur": 900 },
+    { "nom": "nébuleuses obscures", "cx": 0.73, "cy": 0.645, "largeur": 1800, "hauteur": 1350 },
+    { "nom": "coquille d'oxygène", "cx": 0.116, "cy": 0.727, "largeur": 1000, "hauteur": 750 }
+  ],
   "DSP_NGC6888": [
     {"nom":  "NGC 6888, le Croissant (SHO)", "cx":  0.355, "cy":  0.585, "largeur":  1400, "hauteur":  1400},
     {"nom":  "NGC 6888, le Croissant (HaRGB)", "image":  "DSP_NGC6888_HaRGB.jpg", "cx":  0.355, "cy":  0.585, "largeur":  1400, "hauteur":  1400},

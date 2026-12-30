@@ -1,0 +1,38 @@
+{
+ "name": "The Christmas Tree and the Cone Nebula",
+ "designation": "NGC 2264",
+ "constellation": "Monoceros",
+ "subtitle": "4-panel narrowband mosaic, SHO (Hubble) palette",
+ "integration": "206.5 h",
+ "facts": {
+  "Optique": "SharpStar 94EDPH refractor (94 mm aperture) with its dedicated reducer, 409 mm focal length (f/4.4)",
+  "Caméra": "QHY268M (monochrome), gain 56, offset 25, High Gain 2CMS mode, cooled to 0, −10 or −15 °C depending on the night, 1×1 binning",
+  "Champ": "about 6.1° × 3.8°",
+  "Période": "30 December 2025 to 17 December 2026"
+ },
+ "details": {
+  "Détail : le Sapin et la nébuleuse du Cône": "Detail: the Christmas Tree and the Cone Nebula",
+  "Détail : nébuleuse bleue creusée par la poussière": "Detail: blue nebula carved by dust",
+  "Détail : nébuleuses obscures": "Detail: dark nebulae",
+  "Détail : coquille d'oxygène": "Detail: oxygen shell"
+ },
+ "sections": [
+  {
+   "title": "Description",
+   "html": "<p>This 6.1° by 3.8° field covers the north of the constellation Monoceros, right in the Milky Way. At the bottom, slightly right of centre, NGC 2264 brings together the Christmas Tree Cluster and the nebula around it, about 2,400 light-years away. At the tip of the Tree stands the Cone Nebula: a pillar of cold gas and dust whose top is being eroded by the radiation of the young stars nearby.</p>\n<p>The gas visible in this mosaic extends far beyond the cluster. A vast envelope of hydrogen and sulphur (golden and orange tones) surrounds a region richer in oxygen (blue tones), streaked with veils and filaments. On the right, dark nebulae are silhouetted against the luminous background, below a small blue nebula carved by dust.</p>\n<p>At upper right, large blue-violet clouds are dominated by oxygen (OIII). On the left, a small round shell also shines mostly in oxygen. Near the right edge, NGC 2245 and NGC 2247 are two small reflection nebulae.</p>\n<p>In the SHO palette, sulphur (SII) is assigned to red, hydrogen (Ha) to green and oxygen (OIII) to blue; the dominant green of the hydrogen is then toned down, which gives the gold and blue tones of the image. The colours are therefore not those the eye would see: they show the distribution of the gases.</p>\n<p>This image was acquired in collaboration with Renaud Venne-Landry.</p>"
+  },
+  {
+   "title": "Acquisition",
+   "html": "<dl><div><dt>Location</dt><dd>Starfront remote site, Texas (31°32'51\" N, 99°22'55\" W)</dd></div><div><dt>Period</dt><dd>30 December 2025 to 17 December 2026</dd></div><div><dt>Camera</dt><dd>QHY268M (monochrome), gain 56, offset 25, High Gain 2CMS mode, cooled to 0, −10 or −15 °C depending on the night, 1×1 binning</dd></div><div><dt>Optics</dt><dd>SharpStar 94EDPH refractor (94 mm aperture) with its dedicated reducer, 409 mm focal length (f/4.4)</dd></div><div><dt>Image scale</dt><dd>1.90\"/pixel (3.76 µm pixels)</dd></div><div><dt>Filters</dt><dd>Ha, OIII, SII</dd></div><div><dt>Sub-exposure</dt><dd>600 s</dd></div><div><dt>Software</dt><dd>Voyager (RoboTarget)</dd></div></dl>\n<p>Frames kept per panel (all available raw frames were stacked):</p>\n<pre>  Panel       Ha    OIII    SII    Period\n  1          100    100     100    23 March to 17 December 2026\n  2          111    108     108    5 January to 23 March 2026\n  4          100    100     100    1 March to 22 October 2026\n  5          112    100     100    30 December 2025 to 24 February 2026\n  Total      423    408     408</pre>\n<dl><div><dt>Integration time</dt><dd>Ha 70.5 h + OIII 68.0 h + SII 68.0 h = 206.5 h (1,239 frames of 600 s), or about 52 h per panel.</dd></div></dl>"
+  },
+  {
+   "title": "Final image",
+   "html": "<dl><div><dt>Dimensions</dt><dd>11502 × 7134 pixels (82.1 megapixels)</dd></div><div><dt>Field</dt><dd>about 6.1° × 3.8°</dd></div><div><dt>Field centre</dt><dd>RA 6h 43m, Dec +10.9° (approximate) Single panel: 6252 × 4176 pixels, or 3.3° × 2.2°</dd></div></dl>"
+  },
+  {
+   "title": "Processing",
+   "html": "<p>Done entirely in PixInsight 1.9.6, starting from the raw frames.</p>\n<h4>Preprocessing (per panel and per filter)</h4><ul><li>Calibration: 600 s master darks at 0 °C and −15 °C (the latter also used for the frames at −10 °C); Ha, OIII and SII master flats at −15 °C, and the Ha master flat from 28 July 2026 for some of the Ha frames.</li><li>Frame alignment, local normalization, stacking.</li><li>Astrometric solution of each stack.</li></ul>\n<h4>Assembly</h4><ul><li>BlurXTerminator in correct-only mode (star shapes), without sharpening, before flux calibration.</li><li>Gradient correction for each filter: SpectrophotometricFluxCalibration then MultiscaleGradientCorrection with the MARS reference database for Ha and OIII; GradientCorrection for SII, which the MARS database lacks.</li><li>SHO combination of each panel (R = SII, G = Ha, B = OIII).</li><li>Mosaic with AstrometricRegistration: photometric normalization, equalization of the sky backgrounds in the overlaps, multi-scale blending.</li></ul>\n<h4>Linear processing</h4><ul><li>BlurXTerminator (deconvolution), NoiseXTerminator (noise reduction), StarXTerminator (separation of stars and nebulae).</li></ul>\n<h4>Non-linear processing</h4><ul><li>Channel-by-channel stretch, target background level 0.22.</li><li>Moderate HDRMultiscaleTransform to keep detail in the bright areas.</li><li>Green toned down and contrast and saturation curves.</li><li>DarkStructureEnhance, two passes, to strengthen the dark nebulae.</li><li>Reintegration of the stars, stretched less than the nebulae.</li></ul>\n<h4>Notes</h4><ul><li>The stars are white: they come from the narrowband filters, and their colour, which would not be real, was removed.</li></ul>"
+  }
+ ],
+ "source": "49ef22722f55"
+}

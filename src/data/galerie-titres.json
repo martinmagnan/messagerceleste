@@ -33,6 +33,12 @@
     "nom": "La Trifide et la Lagune",
     "constellation": "Sagittaire"
   },
+  "NGC2264_Sapin_mosaique_SHO": {
+    "slug": "ngc2264-sapin-cone",
+    "designation": "NGC 2264",
+    "nom": "Le Sapin de Noël et la nébuleuse du Cône",
+    "constellation": "Licorne"
+  },
   "NGC6888_mosaique_SHO_v3": {
     "slug": "ngc6888-croissant",
     "designation": "NGC 6888",
