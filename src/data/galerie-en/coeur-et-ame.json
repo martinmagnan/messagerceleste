@@ -16,6 +16,12 @@
   "Détail : piliers de l'Âme": "Detail: pillars of the Soul",
   "Détail : bord supérieur de l'Âme": "Detail: upper edge of the Soul"
  },
+ "detailsTextes": {
+  "Détail : Melotte 15, au centre du Cœur": "Melotte 15 is the young cluster of massive stars that hollows out and lights the Heart Nebula. Near the centre, columns of dust withstand its radiation; their bright edges face the cluster. The blue of ionised oxygen fills almost the entire cavity.",
+  "Détail : IC 1795 et NGC 896, la Tête de Poisson": "This is the brightest part of the Heart complex. A dust lane splits the main cloud, which is outlined in gold; just below it, a second bright spot shows through dark filaments. Stars are still forming in the neighbouring clouds.",
+  "Détail : piliers de l'Âme": "At the centre, a ridge of gas and dust juts out between two blue cavities. Radiation from massive stars erodes the cloud and leaves only its densest parts, edged in gold. At the bottom of the image, the rim of the nebula gives way to a much darker cloud.",
+  "Détail : bord supérieur de l'Âme": "The golden rim marks the boundary between the cavity and the surrounding cloud. Near the top, small pillars hang inwards: their dense tips shield the material behind them, which gives them their elongated shape."
+ },
  "sections": [
   {
    "title": "Description",

@@ -16,6 +16,12 @@
   "Détail : vdB 13 et Barnard 203": "Detail: vdB 13 and Barnard 203",
   "Détail : vdB 12": "Detail: vdB 12"
  },
+ "detailsTextes": {
+  "Détail : NGC 1333": "The bright star lights the surrounding dust and gives it its blue colour. Above it, in the darkest part of the cloud, the red patches are shocks, where jets launched by newborn stars strike the gas. The cluster contains more than a hundred stars less than a few million years old.",
+  "Détail : vdB 16": "Here a blue star lights a cloud of dust crumpled into folds and wisps. Farther from the star, the dust turns from blue to grey, then to brown. The dark clouds on the left and at the bottom are too dense to let light through.",
+  "Détail : vdB 13 et Barnard 203": "To the lower right of centre, vdB 13 is a reflection nebula lit by a blue star. At the top, the brown mass is Barnard 203, also called LDN 1448. At its edge, the small red arc is gas struck by the jet of a forming star, a Herbig-Haro object.",
+  "Détail : vdB 12": "Unlike its neighbours, this nebula is not blue: the star that lights it, HD 21110, is an orange giant, and the dust reflects its yellowish light. The pale wisps curl around the star, then merge into the veils of the Perseus cloud."
+ },
  "sections": [
   {
    "title": "Description",

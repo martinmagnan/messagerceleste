@@ -15,6 +15,11 @@
   "Détail : M82": "Detail: M82",
   "Détail : NGC 3077": "Detail: NGC 3077"
  },
+ "detailsTextes": {
+  "Détail : M81": "The blue and pink arms of M81, rich in young stars, wind around a large yellow bulge. The small blue patch on the left is Holmberg IX, a neighbouring dwarf galaxy full of young stars. The grey veils in the background are dust in our own Galaxy.",
+  "Détail : M82": "The disc of M82, seen edge-on, is cut by dust lanes. The red plumes on either side are hydrogen driven out by the burst of star formation at the centre. They extend over thousands of light-years.",
+  "Détail : NGC 3077": "NGC 3077 looks elliptical, but its centre contains dust and young stars. Like M82, it has felt the pull of M81. The small blue patches at lower left are groups of young stars, born in gas torn away during that encounter."
+ },
  "sections": [
   {
    "title": "Description",

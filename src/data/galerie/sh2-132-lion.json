@@ -37,6 +37,7 @@
    "file": null,
    "kind": "detail",
    "label": "Détail : cœur de la nébuleuse",
+   "texte": "Le gaz bleu est ionisé par les étoiles massives de la région ; les crêtes dorées et rosées marquent les bords des cavités qu'elles creusent. À gauche et à droite, des nuages de poussière noire et déchiquetée passent devant la nébuleuse.",
    "width": 2000,
    "height": 1500,
    "thumb": "/galerie/sh2-132-lion/detail-c-ur-de-la-nebuleuse-2471-805-2000x1500-900.webp",
@@ -48,6 +49,7 @@
    "file": null,
    "kind": "detail",
    "label": "Détail : partie violette",
+   "texte": "La couleur vient du mélange des gaz : le bleu de l'oxygène se superpose au rouge du soufre, avec peu de vert de l'hydrogène. L'ensemble forme une large bulle, au bord plus rouge. En bas à gauche, le gaz s'arrête contre un nuage plus sombre.",
    "width": 2000,
    "height": 1500,
    "thumb": "/galerie/sh2-132-lion/detail-partie-violette-3091-2033-2000x1500-900.webp",
@@ -58,12 +60,13 @@
   {
    "file": null,
    "kind": "detail",
-   "label": "Détail : petite nébuleuse en bas du champ",
+   "label": "Détail : Abell 79",
+   "texte": "Abell 79 (PN G102.9-02.3) est une nébuleuse planétaire : le gaz rejeté par une étoile en fin de vie. Elle mesure environ une minute d'arc. On y distingue un anneau bleu, riche en oxygène, et deux arcs plus clairs de part et d'autre. Située à environ 5 900 années-lumière, elle n'a pas de lien avec la nébuleuse du Lion, plus lointaine.",
    "width": 800,
    "height": 600,
-   "thumb": "/galerie/sh2-132-lion/detail-petite-nebuleuse-en-bas-du-champ-1150-3492-800x600-900.webp",
-   "web": "/galerie/sh2-132-lion/detail-petite-nebuleuse-en-bas-du-champ-1150-3492-800x600.jpg",
-   "large": "/galerie/sh2-132-lion/detail-petite-nebuleuse-en-bas-du-champ-1150-3492-800x600.jpg",
+   "thumb": "/galerie/sh2-132-lion/detail-abell-79-1150-3492-800x600-900.webp",
+   "web": "/galerie/sh2-132-lion/detail-abell-79-1150-3492-800x600.jpg",
+   "large": "/galerie/sh2-132-lion/detail-abell-79-1150-3492-800x600.jpg",
    "largeWidth": 800
   }
  ],

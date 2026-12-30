@@ -19,6 +19,11 @@
   "Détail : NGC 6888, le Croissant (HaRGB)": "Detail: NGC 6888, the Crescent (HaRGB)",
   "Détail : Bulle de savon (PN G75.5+1.7) et nébuleuses obscures": "Detail: Soap Bubble (PN G75.5+1.7) and dark nebulae"
  },
+ "detailsTextes": {
+  "Détail : NGC 6888, le Croissant (SHO)": "WR 136, the star that produced the bubble, lies near the centre. Its fast wind compresses the gas it lost earlier and shapes it into a network of filaments. All around, a thin dark blue envelope, visible mostly in oxygen, extends beyond the main shell.",
+  "Détail : NGC 6888, le Croissant (HaRGB)": "The same area in near-natural colours. Hydrogen dominates and gives the filaments their pink tint; oxygen now shows only as a bluish veil along the edges. The Cygnus Milky Way fills the background with stars.",
+  "Détail : Bulle de savon (PN G75.5+1.7) et nébuleuses obscures": "The Soap Bubble is the very faint circle left of centre, about 4 arcminutes across. This planetary nebula is so dim that it was only discovered in 2008, by amateur astronomers. To its right, small dust clouds stand out against the golden gas."
+ },
  "sections": [
   {
    "title": "Description",

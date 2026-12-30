@@ -15,6 +15,11 @@
   "Détail : le cœur de M33": "Detail: the core of M33",
   "Détail : NGC 604": "Detail: NGC 604"
  },
+ "detailsTextes": {
+  "Détail : la galaxie entière": "The arms of M33 do not form two clean, sweeping spirals: they break up into blue clusters and pink patches. Around the bright disc, a fainter glow shows that the galaxy extends well beyond its arms. NGC 604 is the large pink patch on the right, slightly below the centre.",
+  "Détail : le cœur de M33": "The centre is yellower, a sign of older stars, but it has no large bulge like that of Andromeda. Thin lanes of brown dust follow the inner arms. The graininess of the blue areas comes from the brightest stars and clusters in the galaxy.",
+  "Détail : NGC 604": "NGC 604 is the brightest pink patch, at the centre. This hydrogen cloud is more than a thousand light-years across, far larger than the Orion Nebula, and is lit by about two hundred hot, massive stars. The spiral arm it lies in is dotted with similar but smaller clouds."
+ },
  "sections": [
   {
    "title": "Description",

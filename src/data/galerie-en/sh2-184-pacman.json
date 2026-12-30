@@ -14,6 +14,10 @@
   "Détail : cœur": "Detail: core",
   "Détail : la nébuleuse entière": "Detail: the whole nebula"
  },
+ "detailsTextes": {
+  "Détail : cœur": "A frayed band of dust passes in front of gas lit by the cluster IC 1590. Above it and to the left, the small, sharp black spots are Bok globules, compact clouds where stars can form. The golden edge on the left is the wall of the cloud, eroded by radiation.",
+  "Détail : la nébuleuse entière": "Pacman's “mouth” is the dark notch at lower right, where dust hides the glowing gas. The blue of oxygen dominates near the hot stars, and the gold of hydrogen and sulphur around the rim. In the upper right corner, an isolated filament stretches away from the nebula."
+ },
  "sections": [
   {
    "title": "Description",

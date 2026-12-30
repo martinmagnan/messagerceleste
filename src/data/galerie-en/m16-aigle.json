@@ -14,6 +14,10 @@
   "Détail : Piliers de la Création": "Detail: Pillars of Creation",
   "Détail : la nébuleuse de l'Aigle": "Detail: the Eagle Nebula"
  },
+ "detailsTextes": {
+  "Détail : Piliers de la Création": "The Pillars stand to the right of centre and slightly below it, almost drowned in the light of ionised oxygen. These columns of cold gas and dust are a few light-years long. At upper left, another long column reaches horizontally towards the centre of the cavity.",
+  "Détail : la nébuleuse de l'Aigle": "An overall view: the blue cavity opened by the cluster NGC 6611, then the golden clouds dominated by hydrogen and sulphur. At the top, a thick band of black dust borders the brightest part. The Pillars of Creation lie at the heart of the bright area."
+ },
  "sections": [
   {
    "title": "Description",

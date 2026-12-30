@@ -231,10 +231,12 @@ for (const fiche of fiches) {
     const st = await info(srcFile);
     if (!st) { console.warn(`  ${fiche} : ${file} introuvable, ignoré`); continue; }
     newest = Math.max(newest, st.mtimeMs);
-    images.push({ file, ...label(file, base), ...(await derive(srcFile, dir, `/galerie/${meta.slug}`)) });
+    const texte = (DETAILS[base] || []).find((d) => d.fichier === file)?.texte;
+    images.push({ file, ...label(file, base), ...(texte ? { texte } : {}), ...(await derive(srcFile, dir, `/galerie/${meta.slug}`)) });
   }
   if (!images.length) { console.warn(`${fiche} : aucune image, fiche ignorée`); continue; }
   for (const d of DETAILS[base] || []) {
+    if (d.fichier) continue; // description d'un agrandi déjà listé dans la fiche
     const source = d.image || images.find((i) => i.kind === 'image')?.file;
     if (!source || !(await info(path.join(SRC, source)))) { console.warn(`  ${fiche} : image introuvable pour le détail « ${d.nom} »`); continue; }
     images.push(await extrait(path.join(SRC, source), dir, `/galerie/${meta.slug}`, d));

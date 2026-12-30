@@ -14,6 +14,10 @@
   "Détail : arc de WR 134": "Detail: WR 134 arc",
   "Détail : nébuleuses obscures": "Detail: dark nebulae"
  },
+ "detailsTextes": {
+  "Détail : arc de WR 134": "The blue arc is the wall of the bubble blown by WR 134, the lowest star in the small row of three left of centre. It is sharp and bright on the right, where the star's wind hits the neighbouring gas, and fades on the left. Its colour comes from ionised oxygen.",
+  "Détail : nébuleuses obscures": "Elongated dust clouds stand out in front of the golden gas. The thinnest, on the right, ends in a compact head; the widest, at the bottom, is almost black. At upper right, two nearly straight orange filaments cross the star field."
+ },
  "sections": [
   {
    "title": "Description",

@@ -13,7 +13,12 @@
  "details": {
   "Détail : cœur de la nébuleuse": "Detail: core of the nebula",
   "Détail : partie violette": "Detail: purple part",
-  "Détail : petite nébuleuse en bas du champ": "Detail: small nebula at the bottom of the field"
+  "Détail : Abell 79": "Detail: Abell 79"
+ },
+ "detailsTextes": {
+  "Détail : cœur de la nébuleuse": "The blue gas is ionised by the region's massive stars; the golden and pinkish ridges mark the edges of the cavities they carve. On the left and right, ragged black dust clouds pass in front of the nebula.",
+  "Détail : partie violette": "The colour comes from the mixture of gases: the blue of oxygen overlaps the red of sulphur, with little of the green of hydrogen. Together they form a wide bubble with a redder edge. At lower left, the gas ends against a darker cloud.",
+  "Détail : Abell 79": "Abell 79 (PN G102.9-02.3) is a planetary nebula: gas shed by a star at the end of its life. It is about one arcminute across. It shows a blue ring, rich in oxygen, with two paler arcs on either side. At about 5,900 light-years, it is unrelated to the Lion Nebula, which lies farther away."
  },
  "sections": [
   {

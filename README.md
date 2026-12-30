@@ -18,7 +18,7 @@ Site statique de [messagerceleste.com](https://www.messagerceleste.com) : une ga
 
 ### Ajouter des agrandis à une image
 
-Chaque fiche peut montrer de 1 à 5 agrandis à pleine résolution. Ils sont décrits dans `src/data/galerie-details.json` : pour chaque fiche, une liste de zones avec un nom, le centre de la zone en fraction de l'image (`cx`, `cy`, de 0 à 1) et sa taille en pixels (`largeur`, `hauteur`). Un champ `texte` facultatif donne une courte description, affichée sous l'agrandi (en anglais : `detailsTextes` dans `src/data/galerie-en/<image>.json`). `npm run import:images` découpe ces zones dans l'image d'origine ; si l'image est retraitée avec le même cadrage, les agrandis se refont tout seuls. Les extraits listés dans la fiche `.txt` elle-même (`NOM_detail_xxx.jpg`) sont repris aussi.
+Chaque fiche peut montrer de 1 à 5 agrandis à pleine résolution. Ils sont décrits dans `src/data/galerie-details.json` : pour chaque fiche, une liste de zones avec un nom, le centre de la zone en fraction de l'image (`cx`, `cy`, de 0 à 1) et sa taille en pixels (`largeur`, `hauteur`). Un champ `texte` facultatif donne une courte description, affichée sous l'agrandi (en anglais : `detailsTextes` dans `src/data/galerie-en/<image>.json`). `npm run import:images` découpe ces zones dans l'image d'origine ; si l'image est retraitée avec le même cadrage, les agrandis se refont tout seuls. Les extraits listés dans la fiche `.txt` elle-même (`NOM_detail_xxx.jpg`) sont repris aussi. Pour décrire l'un d'eux, ajouter une entrée `{ "fichier": "NOM_detail_xxx.jpg", "texte": "…" }`.
 
 ### Carte de repérage et image annotée
 

@@ -1,86 +1,144 @@
 {
-  "//": "Agrandis à pleine résolution ajoutés aux fiches de la galerie, par nom de fiche .txt. cx, cy : centre de la zone en fraction de la largeur et de la hauteur de l'image (0 à 1) ; largeur, hauteur : taille de l'extrait en pixels de l'image d'origine. « texte » (facultatif) : phrase de description affichée sous l'agrandi (traduction dans galerie-en, champ « detailsTextes »). « image » (facultatif) désigne le fichier à découper quand la fiche en a plusieurs.",
+  "//": "Agrandis à pleine résolution ajoutés aux fiches de la galerie, par nom de fiche .txt. cx, cy : centre de la zone en fraction de la largeur et de la hauteur de l'image (0 à 1) ; largeur, hauteur : taille de l'extrait en pixels de l'image d'origine. « texte » (facultatif) : phrase de description affichée sous l'agrandi (traduction dans galerie-en, champ « detailsTextes »). Une entrée { « fichier », « texte » } décrit un agrandi déjà listé dans la fiche .txt (NOM_detail_xxx.jpg). « image » (facultatif) désigne le fichier à découper quand la fiche en a plusieurs.",
   "HeartAndSoul_mosaique": [
-    { "nom": "Melotte 15, au centre du Cœur", "cx": 0.325, "cy": 0.43, "largeur": 2000, "hauteur": 1500 },
-    { "nom": "IC 1795 et NGC 896, la Tête de Poisson", "cx": 0.175, "cy": 0.63, "largeur": 2000, "hauteur": 1500 },
-    { "nom": "piliers de l'Âme", "cx": 0.8, "cy": 0.27, "largeur": 2200, "hauteur": 1650 },
-    { "nom": "bord supérieur de l'Âme", "cx": 0.71, "cy": 0.1, "largeur": 1800, "hauteur": 1350 }
+    { "nom": "Melotte 15, au centre du Cœur", "cx": 0.325, "cy": 0.43, "largeur": 2000, "hauteur": 1500,
+      "texte": "Melotte 15 est le jeune amas d'étoiles massives qui creuse et illumine la nébuleuse du Cœur. Près du centre, des colonnes de poussière résistent à son rayonnement ; leurs bords clairs sont tournés vers l'amas. Le bleu, dû à l'oxygène ionisé, remplit presque toute la cavité." },
+    { "nom": "IC 1795 et NGC 896, la Tête de Poisson", "cx": 0.175, "cy": 0.63, "largeur": 2000, "hauteur": 1500,
+      "texte": "C'est la partie la plus brillante du complexe du Cœur. Une bande de poussière coupe en deux le nuage principal, cerné d'un liseré doré ; juste au-dessous, un second foyer lumineux perce entre des filaments sombres. Des étoiles continuent de naître dans les nuages voisins." },
+    { "nom": "piliers de l'Âme", "cx": 0.8, "cy": 0.27, "largeur": 2200, "hauteur": 1650,
+      "texte": "Au centre, une crête de gaz et de poussière s'avance entre deux cavités bleues. Le rayonnement des étoiles massives ronge le nuage et ne laisse que les parties les plus denses, bordées d'or. Au bas de l'image, le bord de la nébuleuse cède la place à un nuage beaucoup plus sombre." },
+    { "nom": "bord supérieur de l'Âme", "cx": 0.71, "cy": 0.1, "largeur": 1800, "hauteur": 1350,
+      "texte": "Le bord doré marque la limite entre la cavité et le nuage qui l'entoure. Près du haut, de petits piliers pendent vers l'intérieur : leur pointe dense protège la matière placée derrière elle, d'où leur forme allongée." }
   ],
   "IC4604_Rho_Ophiuchi_LRGB": [
-    { "nom": "Rho Ophiuchi", "cx": 0.28, "cy": 0.72, "largeur": 1600, "hauteur": 1200 },
-    { "nom": "IC 4603", "cx": 0.27, "cy": 0.25, "largeur": 1500, "hauteur": 1125 },
-    { "nom": "nébuleuses obscures", "cx": 0.5, "cy": 0.34, "largeur": 1500, "hauteur": 1125 }
+    { "nom": "Rho Ophiuchi", "cx": 0.28, "cy": 0.72, "largeur": 1600, "hauteur": 1200,
+      "texte": "Rho Ophiuchi est un système multiple : l'étoile la plus brillante est elle-même une double serrée, et deux compagnes l'accompagnent. Leur lumière, réfléchie par la poussière, donne à IC 4604 sa couleur bleue. À gauche, un long filament sombre passe devant la nébuleuse." },
+    { "nom": "IC 4603", "cx": 0.27, "cy": 0.25, "largeur": 1500, "hauteur": 1125,
+      "texte": "Cette nébuleuse par réflexion est éclairée surtout par HD 147889, l'étoile la plus brillante au centre. La poussière environnante est si épaisse que la lumière y paraît grise plutôt que bleue. Plus bas, un petit nuage opaque dessine une arche." },
+    { "nom": "nébuleuses obscures", "cx": 0.5, "cy": 0.34, "largeur": 1500, "hauteur": 1125,
+      "texte": "Ces nuages sont assez denses pour cacher les étoiles situées derrière eux ; dans le coin supérieur droit, là où la poussière s'amincit, elles réapparaissent en grand nombre. La teinte brune vient de la poussière, qui arrête davantage la lumière bleue que la rouge." }
   ],
   "M20_Trifide_LRGB": [
-    { "nom": "cœur de la Trifide", "cx": 0.575, "cy": 0.6, "largeur": 2000, "hauteur": 1500 },
-    { "nom": "globules et bandes sombres", "cx": 0.47, "cy": 0.71, "largeur": 1600, "hauteur": 1200 },
-    { "nom": "nébuleuse par réflexion", "cx": 0.52, "cy": 0.28, "largeur": 2400, "hauteur": 1800 }
+    { "nom": "cœur de la Trifide", "cx": 0.575, "cy": 0.6, "largeur": 2000, "hauteur": 1500,
+      "texte": "L'étoile brillante au centre fait partie du petit groupe de jeunes étoiles chaudes qui ionise toute la partie rose. Les bandes sombres sont de la poussière située devant le gaz lumineux ; leurs bords effilochés montrent qu'elle est rongée par le rayonnement." },
+    { "nom": "globules et bandes sombres", "cx": 0.47, "cy": 0.71, "largeur": 1600, "hauteur": 1200,
+      "texte": "À gauche du centre, un doigt de poussière se dresse dans le gaz rose, la tête sombre et le bord éclairé. À droite, d'autres crêtes sont soulignées d'un liseré vif, là où le rayonnement des étoiles centrales frappe le nuage. Plus haut, un petit nuage sombre et déchiqueté se découpe devant le fond." },
+    { "nom": "nébuleuse par réflexion", "cx": 0.52, "cy": 0.28, "largeur": 2400, "hauteur": 1800,
+      "texte": "Ici, le gaz n'est pas ionisé : la poussière réfléchit la lumière des étoiles, et le bleu y est mieux diffusé que le rouge. Le voile s'éclaircit et s'assombrit selon l'épaisseur de la poussière. Au bas de l'image commencent les bandes sombres qui le séparent de la partie rose." }
   ],
   "M16_SHO": [
-    { "nom": "Piliers de la Création", "cx": 0.478, "cy": 0.5, "largeur": 1200, "hauteur": 900 },
-    { "nom": "la nébuleuse de l'Aigle", "cx": 0.5, "cy": 0.56, "largeur": 2400, "hauteur": 1800 }
+    { "nom": "Piliers de la Création", "cx": 0.478, "cy": 0.5, "largeur": 1200, "hauteur": 900,
+      "texte": "Les Piliers se dressent à droite et un peu au-dessous du centre, presque noyés dans la lumière de l'oxygène ionisé. Ces colonnes de gaz froid et de poussière mesurent quelques années-lumière. En haut à gauche, une autre longue colonne s'avance à l'horizontale vers le centre de la cavité." },
+    { "nom": "la nébuleuse de l'Aigle", "cx": 0.5, "cy": 0.56, "largeur": 2400, "hauteur": 1800,
+      "texte": "Vue d'ensemble : la cavité bleue ouverte par l'amas NGC 6611, puis les nuages dorés où dominent l'hydrogène et le soufre. En haut, une épaisse bande de poussière noire borde la partie la plus brillante. Les Piliers de la Création se trouvent au cœur de la zone claire." }
   ],
   "NGC6514_M20_M8_HaLRGB": [
-    { "nom": "Lagune", "cx": 0.63, "cy": 0.84, "largeur": 2000, "hauteur": 1500 },
-    { "nom": "NGC 6559, IC 1274 et IC 4685", "cx": 0.2, "cy": 0.57, "largeur": 1600, "hauteur": 2000 }
+    { "nom": "Lagune", "cx": 0.63, "cy": 0.84, "largeur": 2000, "hauteur": 1500,
+      "texte": "Le cœur, presque blanc, est la partie la plus fortement ionisée de la nébuleuse. À sa gauche se détachent les étoiles de l'amas NGC 6530, né de ce nuage. De petites taches sombres parsèment le gaz rose : ce sont des globules de poussière dense." },
+    { "nom": "NGC 6559, IC 1274 et IC 4685", "cx": 0.2, "cy": 0.57, "largeur": 1600, "hauteur": 2000,
+      "texte": "La petite bulle rose en haut est IC 1274, creusée par ses étoiles chaudes. Au centre s'étend le grand voile rouge d'IC 4685. En bas à gauche de ce voile, NGC 6559 associe une tache bleue, où la poussière réfléchit la lumière, et un arc d'hydrogène rouge. À gauche, des nuages sombres masquent les étoiles." },
+    { "fichier": "NGC6514_detail_Trifide.jpg",
+      "texte": "Les bandes de poussière qui partagent la partie rose en lobes se rejoignent près de l'étoile centrale, celle qui ionise l'hydrogène. Au-dessus, la nébuleuse bleue ne produit pas sa propre lumière : sa poussière réfléchit celle des étoiles." }
   ],
   "M45_mosaique_LRGB": [
-    { "nom": "cœur de l'amas", "cx": 0.7, "cy": 0.62, "largeur": 2400, "hauteur": 1800 },
-    { "nom": "nébuleuse de Mérope (NGC 1435)", "cx": 0.718, "cy": 0.685, "largeur": 1500, "hauteur": 1125 },
-    { "nom": "nébuleuse de Maïa (NGC 1432)", "cx": 0.735, "cy": 0.55, "largeur": 1500, "hauteur": 1125 }
+    { "nom": "cœur de l'amas", "cx": 0.7, "cy": 0.62, "largeur": 2400, "hauteur": 1800,
+      "texte": "Alcyone, la plus brillante des Pléiades, est à gauche du centre ; Maïa est en haut à droite, Mérope en bas à droite, Électre près du bord droit. À gauche, Atlas et Pléione forment une paire verticale. Les fines stries sont de la poussière que l'amas rencontre sur son chemin : il n'est pas né dans ce nuage." },
+    { "nom": "nébuleuse de Mérope (NGC 1435)", "cx": 0.718, "cy": 0.685, "largeur": 1500, "hauteur": 1125,
+      "texte": "Mérope est l'étoile brillante au bord gauche du voile, en haut. Sa nébuleuse est la plus étendue et la plus visible de l'amas. Les stries presque parallèles sont des filaments de poussière, étirés au passage près de l'étoile." },
+    { "nom": "nébuleuse de Maïa (NGC 1432)", "cx": 0.735, "cy": 0.55, "largeur": 1500, "hauteur": 1125,
+      "texte": "Maïa brille au centre de sa nébuleuse, découverte sur des photographies en 1885 parce qu'elle est difficile à voir à l'oculaire. Taygète est en haut à droite, Électre en bas à droite, et la paire d'Astérope un peu au-dessus de Maïa. Les filaments partent dans plusieurs directions autour de l'étoile." }
   ],
   "M81-M82_HaLRGB": [
-    { "nom": "NGC 3077", "cx": 0.05, "cy": 0.79, "largeur": 800, "hauteur": 800 }
+    { "nom": "NGC 3077", "cx": 0.05, "cy": 0.79, "largeur": 800, "hauteur": 800,
+      "texte": "NGC 3077 paraît elliptique, mais son centre contient de la poussière et de jeunes étoiles. Elle a subi, comme M82, l'attraction de M81. Les petites taches bleues en bas à gauche sont des groupes d'étoiles jeunes, nées dans le gaz arraché lors de cette rencontre." },
+    { "fichier": "M81-M82_detail_M81.jpg",
+      "texte": "Les bras bleus et roses de M81, riches en étoiles jeunes, s'enroulent autour d'un grand bulbe jaune. La petite tache bleue à gauche est Holmberg IX, une galaxie naine voisine, remplie d'étoiles jeunes. Les voiles gris du fond sont des poussières de notre propre Galaxie." },
+    { "fichier": "M81-M82_detail_M82.jpg",
+      "texte": "Le disque de M82, vu par la tranche, est coupé par des bandes de poussière. Les panaches rouges qui en sortent de part et d'autre sont de l'hydrogène chassé par la flambée de formation d'étoiles du centre. Ils s'étendent sur des milliers d'années-lumière." }
   ],
   "NGC1333_HaLRGB": [
-    { "nom": "NGC 1333", "cx": 0.49, "cy": 0.765, "largeur": 1500, "hauteur": 1125 },
-    { "nom": "vdB 16", "cx": 0.44, "cy": 0.07, "largeur": 1300, "hauteur": 975 },
-    { "nom": "vdB 13 et Barnard 203", "cx": 0.26, "cy": 0.56, "largeur": 1500, "hauteur": 1125 },
-    { "nom": "vdB 12", "cx": 0.245, "cy": 0.945, "largeur": 1100, "hauteur": 825 }
+    { "nom": "NGC 1333", "cx": 0.49, "cy": 0.765, "largeur": 1500, "hauteur": 1125,
+      "texte": "L'étoile brillante éclaire la poussière qui l'entoure et lui donne sa couleur bleue. Au-dessus, dans la partie la plus sombre du nuage, les taches rouges sont des chocs : des jets lancés par des étoiles naissantes y frappent le gaz. L'amas compte plus d'une centaine d'étoiles âgées de moins de quelques millions d'années." },
+    { "nom": "vdB 16", "cx": 0.44, "cy": 0.07, "largeur": 1300, "hauteur": 975,
+      "texte": "Une étoile bleue éclaire ici un nuage de poussière froissé en plis et en mèches. À mesure qu'on s'en éloigne, la poussière passe du bleu au gris, puis au brun. Les nuages sombres à gauche et en bas sont trop denses pour laisser passer la lumière." },
+    { "nom": "vdB 13 et Barnard 203", "cx": 0.26, "cy": 0.56, "largeur": 1500, "hauteur": 1125,
+      "texte": "En bas à droite du centre, vdB 13 est une nébuleuse par réflexion éclairée par une étoile bleue. En haut, la masse brune est Barnard 203, aussi appelée LDN 1448. À son bord, le petit arc rouge est du gaz heurté par le jet d'une étoile en formation, un objet de Herbig-Haro." },
+    { "nom": "vdB 12", "cx": 0.245, "cy": 0.945, "largeur": 1100, "hauteur": 825,
+      "texte": "Contrairement à ses voisines, cette nébuleuse n'est pas bleue : l'étoile qui l'éclaire, HD 21110, est une géante orangée, et la poussière en réfléchit la lumière jaunâtre. Les mèches claires s'enroulent autour de l'étoile, puis se fondent dans les voiles du nuage de Persée." }
   ],
   "NGC1909_Tete_de_Sorciere_LRGB": [
-    { "nom": "le visage", "cx": 0.77, "cy": 0.78, "largeur": 2400, "hauteur": 2400 },
-    { "nom": "nuage supérieur", "cx": 0.42, "cy": 0.385, "largeur": 1600, "hauteur": 1600 },
-    { "nom": "nuage détaché", "cx": 0.64, "cy": 0.505, "largeur": 1200, "hauteur": 1200 },
-    { "nom": "galaxies lointaines", "cx": 0.24, "cy": 0.04, "largeur": 900, "hauteur": 900 }
+    { "nom": "le visage", "cx": 0.77, "cy": 0.78, "largeur": 2400, "hauteur": 2400,
+      "texte": "Le nez crochu pointe en haut à droite et le menton, en bas à droite. Le contour du visage est net du côté droit, celui de Rigel, et s'effiloche du côté opposé. Dans la partie claire, on distingue les plis et les creux du nuage de poussière." },
+    { "nom": "nuage supérieur", "cx": 0.42, "cy": 0.385, "largeur": 1600, "hauteur": 1600,
+      "texte": "Ce nuage prolonge la Tête de Sorcière vers le haut du champ. Son bord inférieur droit est net et ourlé de rouge, la couleur de l'hydrogène ionisé. À gauche du centre, une petite galaxie lointaine brille à travers la poussière." },
+    { "nom": "nuage détaché", "cx": 0.64, "cy": 0.505, "largeur": 1200, "hauteur": 1200,
+      "texte": "Ce petit nuage aux allures de comète semble séparé de la nébuleuse principale, visible en bas à gauche. Sa tête, compacte et claire, est tournée vers la droite, du côté de Rigel. Au-dessus de lui, l'ovale blanc est une galaxie spirale située très loin derrière." },
+    { "nom": "galaxies lointaines", "cx": 0.24, "cy": 0.04, "largeur": 900, "hauteur": 900,
+      "texte": "La galaxie aux longs bras est NGC 1723, une spirale barrée située à environ 160 millions d'années-lumière. Les autres, coupées par le bord supérieur, appartiennent au groupe de NGC 1721, NGC 1725 et NGC 1728. Le voile bleuté à gauche est tout proche en comparaison : c'est de la poussière de notre Galaxie." }
   ],
   "NGC6888_mosaique_SHO_v3": [
-    { "nom": "NGC 6888, le Croissant", "cx": 0.583, "cy": 0.823, "largeur": 1400, "hauteur": 1400 },
-    { "nom": "IC 1318, le Papillon", "cx": 0.17, "cy": 0.22, "largeur": 2400, "hauteur": 1800 },
-    { "nom": "filaments", "cx": 0.55, "cy": 0.38, "largeur": 2000, "hauteur": 1500 },
-    { "nom": "Bulle de savon (PN G75.5+1.7)", "cx": 0.4742, "cy": 0.8867, "largeur": 800, "hauteur": 600 }
+    { "nom": "NGC 6888, le Croissant", "cx": 0.583, "cy": 0.823, "largeur": 1400, "hauteur": 1400,
+      "texte": "La coquille de filaments est le gaz comprimé par le vent de l'étoile Wolf-Rayet WR 136. L'enveloppe bleue et lisse qui la déborde brille dans la raie de l'oxygène ionisé. Le nuage qui entoure le Croissant est beaucoup plus faible et surtout visible dans l'hydrogène et le soufre." },
+    { "nom": "IC 1318, le Papillon", "cx": 0.17, "cy": 0.22, "largeur": 2400, "hauteur": 1800,
+      "texte": "Les deux ailes du Papillon sont de grands nuages de gaz ionisé, séparés par une épaisse bande de poussière placée devant eux. Des filaments noirs s'en détachent et se ramifient sur le fond lumineux. L'étoile Sadr est juste à droite du cadre." },
+    { "nom": "filaments", "cx": 0.55, "cy": 0.38, "largeur": 2000, "hauteur": 1500,
+      "texte": "De longs filaments dorés s'entrecroisent à la limite entre une région riche en hydrogène et en soufre, en haut, et une région bleu-violet où l'oxygène est plus présent, en bas. Des nuages de poussière noire masquent le gaz par endroits." },
+    { "nom": "Bulle de savon (PN G75.5+1.7)", "cx": 0.4742, "cy": 0.8867, "largeur": 800, "hauteur": 600,
+      "texte": "Un cercle presque parfait, d'environ 4 minutes d'arc : c'est l'enveloppe rejetée par une étoile en fin de vie, une nébuleuse planétaire. Très faible et mêlée aux nuages du Cygne, elle est passée inaperçue jusqu'en 2008, quand des astronomes amateurs l'ont repérée." }
   ],
   "SH2-132_SHO": [
-    { "nom": "cœur de la nébuleuse", "cx": 0.56, "cy": 0.38, "largeur": 2000, "hauteur": 1500 },
-    { "nom": "partie violette", "cx": 0.66, "cy": 0.68, "largeur": 2000, "hauteur": 1500 },
-    { "nom": "petite nébuleuse en bas du champ", "cx": 0.25, "cy": 0.955, "largeur": 800, "hauteur": 600 }
+    { "nom": "cœur de la nébuleuse", "cx": 0.56, "cy": 0.38, "largeur": 2000, "hauteur": 1500,
+      "texte": "Le gaz bleu est ionisé par les étoiles massives de la région ; les crêtes dorées et rosées marquent les bords des cavités qu'elles creusent. À gauche et à droite, des nuages de poussière noire et déchiquetée passent devant la nébuleuse." },
+    { "nom": "partie violette", "cx": 0.66, "cy": 0.68, "largeur": 2000, "hauteur": 1500,
+      "texte": "La couleur vient du mélange des gaz : le bleu de l'oxygène se superpose au rouge du soufre, avec peu de vert de l'hydrogène. L'ensemble forme une large bulle, au bord plus rouge. En bas à gauche, le gaz s'arrête contre un nuage plus sombre." },
+    { "nom": "Abell 79", "cx": 0.25, "cy": 0.955, "largeur": 800, "hauteur": 600,
+      "texte": "Abell 79 (PN G102.9-02.3) est une nébuleuse planétaire : le gaz rejeté par une étoile en fin de vie. Elle mesure environ une minute d'arc. On y distingue un anneau bleu, riche en oxygène, et deux arcs plus clairs de part et d'autre. Située à environ 5 900 années-lumière, elle n'a pas de lien avec la nébuleuse du Lion, plus lointaine." }
   ],
   "SH2-184_NGC281_Pacman_SHO": [
-    { "nom": "la nébuleuse entière", "cx": 0.37, "cy": 0.63, "largeur": 2400, "hauteur": 1800 }
+    { "nom": "la nébuleuse entière", "cx": 0.37, "cy": 0.63, "largeur": 2400, "hauteur": 1800,
+      "texte": "La « bouche » de Pacman est l'entaille sombre, en bas à droite : de la poussière y cache le gaz lumineux. Le bleu de l'oxygène domine près des étoiles chaudes, et l'or de l'hydrogène et du soufre, sur le pourtour. Dans le coin supérieur droit, un filament isolé s'étire hors de la nébuleuse." },
+    { "fichier": "SH2-184_detail_coeur.jpg",
+      "texte": "Une bande de poussière effilochée passe devant le gaz éclairé par l'amas IC 1590. Au-dessus et à gauche, les petites taches noires bien nettes sont des globules de Bok, des nuages compacts où des étoiles peuvent se former. Le bord doré, à gauche, est la paroi du nuage rongée par le rayonnement." }
   ],
   "WR134_SHO": [
-    { "nom": "arc de WR 134", "cx": 0.5, "cy": 0.47, "largeur": 1400, "hauteur": 1050 },
-    { "nom": "nébuleuses obscures", "cx": 0.66, "cy": 0.89, "largeur": 1800, "hauteur": 1350 }
+    { "nom": "arc de WR 134", "cx": 0.5, "cy": 0.47, "largeur": 1400, "hauteur": 1050,
+      "texte": "L'arc bleu est la paroi de la bulle soufflée par WR 134, l'étoile du bas dans la petite file de trois, à gauche du centre. Il est net et brillant à droite, où le vent de l'étoile heurte le gaz voisin, et s'efface à gauche. Sa couleur vient de l'oxygène ionisé." },
+    { "nom": "nébuleuses obscures", "cx": 0.66, "cy": 0.89, "largeur": 1800, "hauteur": 1350,
+      "texte": "Des nuages de poussière allongés se découpent devant le gaz doré. Le plus fin, à droite, se termine par une tête compacte ; le plus large, en bas, est presque noir. En haut à droite, deux filaments orangés, presque droits, traversent le champ d'étoiles." }
   ],
   "NGC7023_Iris_LRGB": [
-    { "nom": "nébuleuse de l'Iris", "cx": 0.76, "cy": 0.61, "largeur": 1500, "hauteur": 1125 },
-    { "nom": "nuages sombres", "cx": 0.2, "cy": 0.4, "largeur": 2000, "hauteur": 1500 }
+    { "nom": "nébuleuse de l'Iris", "cx": 0.76, "cy": 0.61, "largeur": 1500, "hauteur": 1125,
+      "texte": "L'étoile HD 200775 éclaire de l'intérieur les replis du nuage qui l'a vue naître. Près d'elle, la poussière paraît presque blanche ; plus loin, elle vire au bleu, puis au brun. Les taches sombres à gauche et au-dessous sont des replis plus denses, vus à contre-jour." },
+    { "nom": "nuages sombres", "cx": 0.2, "cy": 0.4, "largeur": 2000, "hauteur": 1500,
+      "texte": "Les parties les plus brunes sont des noyaux de poussière dense, où des étoiles peuvent se former. En bas à droite, le petit éventail blanc est la nébuleuse de Gyulbudaghian, éclairée par la jeune étoile PV Cephei. Son éclat et sa forme changent en quelques mois." }
   ],
   "M78_HaLRGB": [
-    { "nom": "M78, NGC 2071 et leurs bandes sombres", "cx": 0.72, "cy": 0.66, "largeur": 1800, "hauteur": 2000 },
-    { "nom": "amas NGC 2112", "cx": 0.165, "cy": 0.48, "largeur": 900, "hauteur": 675 },
-    { "nom": "petite nébuleuse en éventail", "cx": 0.705, "cy": 0.365, "largeur": 800, "hauteur": 600 }
+    { "nom": "M78, NGC 2071 et leurs bandes sombres", "cx": 0.72, "cy": 0.66, "largeur": 1800, "hauteur": 2000,
+      "texte": "Un cadrage plus large montre où mène la bande sombre : elle descend vers un nuage opaque, en bas à droite. Les petites traînées rougeâtres et la tache claire en son centre appartiennent au groupe HH 24-26, des jets de gaz éjectés par des étoiles en formation." },
+    { "nom": "amas NGC 2112", "cx": 0.165, "cy": 0.48, "largeur": 900, "hauteur": 675,
+      "texte": "Cet amas n'a rien à voir avec la nébuleuse rouge : il se trouve bien plus loin, à environ 3 600 années-lumière, derrière la boucle de Barnard. Il est aussi beaucoup plus vieux que les étoiles d'Orion, avec près de deux milliards d'années." },
+    { "nom": "petite nébuleuse en éventail", "cx": 0.705, "cy": 0.365, "largeur": 800, "hauteur": 600,
+      "texte": "Ce petit éventail de poussière éclairée se trouve à un peu plus de 20 minutes d'arc au nord de NGC 2071, dans une région de formation d'étoiles appelée NGC 2071-Nord. Son bord droit est le plus net ; vers la gauche, il se perd dans le nuage. La petite tache rouge et bleutée à gauche entoure une autre étoile très jeune." },
+    { "fichier": "M78_detail.jpg",
+      "texte": "M78 est la nébuleuse la plus brillante, en bas ; NGC 2071 est au-dessus. Toutes deux réfléchissent la lumière de jeunes étoiles encore entourées de poussière. La bande noire qui contourne M78 est assez épaisse pour cacher tout ce qui se trouve derrière elle." }
   ],
   "M31_Andromede_HaLRGB": [
-    { "nom": "le cœur de M31", "cx": 0.5, "cy": 0.5, "largeur": 1500, "hauteur": 1125 },
-    { "nom": "M110", "cx": 0.634, "cy": 0.293, "largeur": 1000, "hauteur": 1000 },
-    { "nom": "M32", "cx": 0.502, "cy": 0.718, "largeur": 800, "hauteur": 600 },
-    { "nom": "NGC 206, nuage d'étoiles", "cx": 0.627, "cy": 0.83, "largeur": 1100, "hauteur": 825 }
+    { "nom": "le cœur de M31", "cx": 0.5, "cy": 0.5, "largeur": 1500, "hauteur": 1125,
+      "texte": "Le point brillant au centre est le noyau, où se cache un trou noir de plus de cent millions de masses solaires. Le bulbe jaune qui l'entoure est fait d'étoiles anciennes. Les bandes de poussière ressortent surtout à droite : c'est le côté du disque le plus proche de nous, et elles se découpent devant la lumière du bulbe." },
+    { "nom": "M110", "cx": 0.634, "cy": 0.293, "largeur": 1000, "hauteur": 1000,
+      "texte": "M110 (NGC 205) est une galaxie satellite de M31, faite surtout d'étoiles anciennes. Son centre un peu bleuté trahit la présence d'étoiles plus jeunes, ce qui est inhabituel pour une galaxie de ce type. Son halo s'étire vers M31, dont l'attraction la déforme." },
+    { "nom": "M32", "cx": 0.502, "cy": 0.718, "largeur": 800, "hauteur": 600,
+      "texte": "M32 est une galaxie elliptique très compacte : ses étoiles, surtout âgées, se concentrent vers un centre très lumineux. Elle paraît posée au bord du disque de M31, dont on voit les poussières en haut à droite. Elle aurait perdu une partie de ses étoiles sous l'effet de sa grande voisine." },
+    { "nom": "NGC 206, nuage d'étoiles", "cx": 0.627, "cy": 0.83, "largeur": 1100, "hauteur": 825,
+      "texte": "NGC 206 est la tache bleue allongée au centre, vers le haut : l'un des plus grands nuages d'étoiles jeunes de M31. Sa couleur vient d'étoiles massives et chaudes. Autour, les points roses sont des nuages d'hydrogène où naissent d'autres étoiles, et les bandes brunes, la poussière des bras spiraux." }
   ],
   "M33_HaLRGB": [
-    { "nom": "la galaxie entière", "cx": 0.34, "cy": 0.455, "largeur": 1800, "hauteur": 2300 },
-    { "nom": "le cœur de M33", "cx": 0.336, "cy": 0.443, "largeur": 1300, "hauteur": 975 },
-    { "nom": "NGC 604", "cx": 0.386, "cy": 0.507, "largeur": 900, "hauteur": 675 }
+    { "nom": "la galaxie entière", "cx": 0.34, "cy": 0.455, "largeur": 1800, "hauteur": 2300,
+      "texte": "Les bras de M33 ne forment pas deux grandes spirales nettes : ils se morcellent en amas bleus et en taches roses. Autour du disque brillant, une lueur plus faible montre que la galaxie s'étend bien au-delà des bras. NGC 604 est la grosse tache rose à droite, un peu plus bas que le centre." },
+    { "nom": "le cœur de M33", "cx": 0.336, "cy": 0.443, "largeur": 1300, "hauteur": 975,
+      "texte": "Le centre tire vers le jaune, signe d'étoiles plus anciennes, mais il n'a pas de gros bulbe comme celui d'Andromède. De fines bandes de poussière brune suivent le départ des bras. Le grain visible dans les zones bleues vient des étoiles et des amas les plus lumineux de la galaxie." },
+    { "nom": "NGC 604", "cx": 0.386, "cy": 0.507, "largeur": 900, "hauteur": 675,
+      "texte": "NGC 604 est la tache rose la plus vive, au centre. Ce nuage d'hydrogène mesure plus de mille années-lumière, bien plus que la nébuleuse d'Orion, et environ deux cents étoiles massives et chaudes l'éclairent. Le bras spiral qui y passe est jalonné de nuages semblables, mais plus petits." }
   ],
   "NGC2264_Sapin_mosaique_SHO": [
     { "nom": "le Sapin de Noël et la nébuleuse du Cône", "cx": 0.585, "cy": 0.835, "largeur": 2400, "hauteur": 1800,
@@ -95,8 +153,11 @@
       "texte": "Ce disque très pâle, d'environ 8 minutes d'arc, est une nébuleuse planétaire : l'enveloppe rejetée par une étoile en fin de vie. Les astronomes amateurs français Jean-Paul Cales et Michael Vanhuysse l'ont découverte en 2017. L'oxygène, en bleu, en remplit le centre ; un arc plus net borde le côté sud, là où l'enveloppe rencontre le gaz interstellaire." }
   ],
   "DSP_NGC6888": [
-    {"nom":  "NGC 6888, le Croissant (SHO)", "cx":  0.355, "cy":  0.585, "largeur":  1400, "hauteur":  1400},
-    {"nom":  "NGC 6888, le Croissant (HaRGB)", "image":  "DSP_NGC6888_HaRGB.jpg", "cx":  0.355, "cy":  0.585, "largeur":  1400, "hauteur":  1400},
-    { "nom": "Bulle de savon (PN G75.5+1.7) et nébuleuses obscures", "cx": 0.83, "cy": 0.36, "largeur": 1400, "hauteur": 1100 }
+    { "nom": "NGC 6888, le Croissant (SHO)", "cx": 0.355, "cy": 0.585, "largeur": 1400, "hauteur": 1400,
+      "texte": "WR 136, l'étoile à l'origine de la bulle, se trouve près du centre. Son vent rapide comprime le gaz qu'elle a perdu plus tôt et le découpe en un réseau de filaments. Tout autour, une fine enveloppe bleu foncé, visible surtout dans l'oxygène, dépasse la coquille principale." },
+    { "nom": "NGC 6888, le Croissant (HaRGB)", "image": "DSP_NGC6888_HaRGB.jpg", "cx": 0.355, "cy": 0.585, "largeur": 1400, "hauteur": 1400,
+      "texte": "La même zone en couleurs proches du réel. L'hydrogène domine et donne aux filaments leur teinte rose ; l'oxygène n'apparaît plus que comme un voile bleuté sur les bords. La Voie lactée du Cygne remplit le fond d'étoiles." },
+    { "nom": "Bulle de savon (PN G75.5+1.7) et nébuleuses obscures", "cx": 0.83, "cy": 0.36, "largeur": 1400, "hauteur": 1100,
+      "texte": "La Bulle de savon est le cercle très pâle à gauche du centre, large d'environ 4 minutes d'arc. Cette nébuleuse planétaire est si faible qu'elle n'a été découverte qu'en 2008, par des astronomes amateurs. À sa droite, de petits nuages de poussière se découpent sur le gaz doré." }
   ]
 }

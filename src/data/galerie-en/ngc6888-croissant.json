@@ -16,6 +16,12 @@
   "Détail : filaments": "Detail: filaments",
   "Détail : Bulle de savon (PN G75.5+1.7)": "Detail: Soap Bubble (PN G75.5+1.7)"
  },
+ "detailsTextes": {
+  "Détail : NGC 6888, le Croissant": "The shell of filaments is gas compressed by the wind of the Wolf-Rayet star WR 136. The smooth blue envelope that extends beyond it glows in the light of ionised oxygen. The cloud surrounding the Crescent is much fainter and visible mostly in hydrogen and sulphur.",
+  "Détail : IC 1318, le Papillon": "The two wings of the Butterfly are large clouds of ionised gas, separated by a thick band of dust in front of them. Black filaments branch off from it across the bright background. The star Sadr lies just outside the right edge of the frame.",
+  "Détail : filaments": "Long golden filaments cross one another at the boundary between a region rich in hydrogen and sulphur, at the top, and a blue-violet region where oxygen is more prominent, at the bottom. Black dust clouds hide the gas in places.",
+  "Détail : Bulle de savon (PN G75.5+1.7)": "An almost perfect circle, about 4 arcminutes across: the envelope shed by a star at the end of its life, a planetary nebula. Very faint and mixed in with the clouds of Cygnus, it went unnoticed until 2008, when amateur astronomers spotted it."
+ },
  "sections": [
   {
    "title": "Description",

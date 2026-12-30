@@ -14,6 +14,10 @@
   "Détail : nébuleuse de l'Iris": "Detail: Iris Nebula",
   "Détail : nuages sombres": "Detail: dark clouds"
  },
+ "detailsTextes": {
+  "Détail : nébuleuse de l'Iris": "The star HD 200775 lights the folds of the cloud where it was born from within. Close to it, the dust looks almost white; farther out it turns blue, then brown. The dark patches to the left and below are denser folds, seen in silhouette.",
+  "Détail : nuages sombres": "The brownest parts are cores of dense dust, where stars can form. At lower right, the small white fan is Gyulbudaghian's Nebula, lit by the young star PV Cephei. Its brightness and shape change within months."
+ },
  "sections": [
   {
    "title": "Description",

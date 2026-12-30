@@ -15,6 +15,11 @@
   "Détail : IC 4603": "Detail: IC 4603",
   "Détail : nébuleuses obscures": "Detail: dark nebulae"
  },
+ "detailsTextes": {
+  "Détail : Rho Ophiuchi": "Rho Ophiuchi is a multiple system: its brightest star is itself a close double, and two companions lie beside it. Their light, reflected by dust, gives IC 4604 its blue colour. On the left, a long dark filament crosses in front of the nebula.",
+  "Détail : IC 4603": "This reflection nebula is lit mainly by HD 147889, the brightest star at the centre. The surrounding dust is so thick that the light looks grey rather than blue. Lower down, a small opaque cloud forms an arch.",
+  "Détail : nébuleuses obscures": "These clouds are dense enough to hide the stars behind them; in the upper right corner, where the dust thins out, the stars reappear in large numbers. The brown tint comes from the dust, which blocks blue light more than red."
+ },
  "sections": [
   {
    "title": "Description",

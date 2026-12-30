@@ -15,6 +15,11 @@
   "Détail : Lagune": "Detail: Lagoon",
   "Détail : NGC 6559, IC 1274 et IC 4685": "Detail: NGC 6559, IC 1274 and IC 4685"
  },
+ "detailsTextes": {
+  "Détail : Trifide": "The dust lanes that divide the pink part into lobes meet near the central star, the one that ionises the hydrogen. Above it, the blue nebula does not produce its own light: its dust reflects that of the stars.",
+  "Détail : Lagune": "The core, almost white, is the most strongly ionised part of the nebula. To its left are the stars of the cluster NGC 6530, born from this cloud. Small dark spots are scattered across the pink gas: they are globules of dense dust.",
+  "Détail : NGC 6559, IC 1274 et IC 4685": "The small pink bubble at the top is IC 1274, hollowed out by its hot stars. The large red veil of IC 4685 spreads across the centre. At its lower left, NGC 6559 combines a blue patch, where dust reflects light, with an arc of red hydrogen. On the left, dark clouds hide the stars."
+ },
  "sections": [
   {
    "title": "Description",

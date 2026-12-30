@@ -16,6 +16,12 @@
   "Détail : nuage détaché": "Detail: detached cloud",
   "Détail : galaxies lointaines": "Detail: distant galaxies"
  },
+ "detailsTextes": {
+  "Détail : le visage": "The hooked nose points to the upper right and the chin to the lower right. The outline of the face is sharp on the right side, the side of Rigel, and frays on the opposite side. In the bright part, the folds and hollows of the dust cloud can be made out.",
+  "Détail : nuage supérieur": "This cloud extends the Witch Head towards the top of the field. Its lower right edge is sharp and rimmed with red, the colour of ionised hydrogen. Left of centre, a small distant galaxy shines through the dust.",
+  "Détail : nuage détaché": "This small comet-like cloud appears separate from the main nebula, visible at lower left. Its compact, bright head faces right, towards Rigel. The white oval above it is a spiral galaxy far in the background.",
+  "Détail : galaxies lointaines": "The galaxy with long arms is NGC 1723, a barred spiral about 160 million light-years away. The others, cut off by the top edge, belong to the group of NGC 1721, NGC 1725 and NGC 1728. The bluish veil on the left is very close by comparison: it is dust in our own Galaxy."
+ },
  "sections": [
   {
    "title": "Description",

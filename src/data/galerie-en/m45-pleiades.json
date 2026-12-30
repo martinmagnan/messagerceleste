@@ -15,6 +15,11 @@
   "Détail : nébuleuse de Mérope (NGC 1435)": "Detail: Merope Nebula (NGC 1435)",
   "Détail : nébuleuse de Maïa (NGC 1432)": "Detail: Maia Nebula (NGC 1432)"
  },
+ "detailsTextes": {
+  "Détail : cœur de l'amas": "Alcyone, the brightest of the Pleiades, is left of centre; Maia is at upper right, Merope at lower right and Electra near the right edge. On the left, Atlas and Pleione form a vertical pair. The fine streaks are dust that the cluster is running into: it was not born in this cloud.",
+  "Détail : nébuleuse de Mérope (NGC 1435)": "Merope is the bright star at the upper left edge of the veil. Its nebula is the largest and most conspicuous in the cluster. The nearly parallel streaks are filaments of dust, drawn out as they pass near the star.",
+  "Détail : nébuleuse de Maïa (NGC 1432)": "Maia shines at the centre of its nebula, which was discovered on photographs in 1885 because it is hard to see through an eyepiece. Taygeta is at upper right, Electra at lower right, and the Asterope pair slightly above Maia. The filaments run in several directions around the star."
+ },
  "sections": [
   {
    "title": "Description",

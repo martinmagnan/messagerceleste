@@ -15,6 +15,11 @@
   "Détail : globules et bandes sombres": "Detail: globules and dark lanes",
   "Détail : nébuleuse par réflexion": "Detail: reflection nebula"
  },
+ "detailsTextes": {
+  "Détail : cœur de la Trifide": "The bright star at the centre belongs to the small group of hot young stars that ionises the whole pink region. The dark lanes are dust in front of the glowing gas; their frayed edges show that radiation is eroding it.",
+  "Détail : globules et bandes sombres": "Left of centre, a finger of dust rises through the pink gas, with a dark head and a lit edge. On the right, other ridges are outlined by a bright rim where radiation from the central stars strikes the cloud. Higher up, a small ragged dark cloud stands out against the background.",
+  "Détail : nébuleuse par réflexion": "Here the gas is not ionised: dust reflects starlight, and scatters blue better than red. The veil brightens and darkens with the thickness of the dust. At the bottom of the image are the first of the dark lanes that separate it from the pink part."
+ },
  "sections": [
   {
    "title": "Description",

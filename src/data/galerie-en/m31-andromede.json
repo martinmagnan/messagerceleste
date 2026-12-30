@@ -16,6 +16,12 @@
   "Détail : M32": "Detail: M32",
   "Détail : NGC 206, nuage d'étoiles": "Detail: NGC 206, star cloud"
  },
+ "detailsTextes": {
+  "Détail : le cœur de M31": "The bright point at the centre is the nucleus, home to a black hole of more than a hundred million solar masses. The yellow bulge around it is made of old stars. The dust lanes stand out most on the right: this is the near side of the disc, so they are silhouetted against the light of the bulge.",
+  "Détail : M110": "M110 (NGC 205) is a satellite galaxy of M31, made mostly of old stars. Its slightly bluish centre reveals younger stars, which is unusual for a galaxy of this type. Its halo stretches towards M31, whose gravity distorts it.",
+  "Détail : M32": "M32 is a very compact elliptical galaxy: its mostly old stars crowd towards a very bright centre. It appears to sit at the edge of the disc of M31, whose dust is visible at upper right. It is thought to have lost some of its stars to its large neighbour.",
+  "Détail : NGC 206, nuage d'étoiles": "NGC 206 is the elongated blue patch at the centre, towards the top: one of the largest clouds of young stars in M31. Its colour comes from hot, massive stars. Around it, the pink dots are hydrogen clouds where more stars are forming, and the brown lanes are the dust of the spiral arms."
+ },
  "sections": [
   {
    "title": "Description",
