@@ -20,6 +20,10 @@ Site statique de [messagerceleste.com](https://www.messagerceleste.com) : une ga
 
 Chaque fiche peut montrer de 1 à 5 agrandis à pleine résolution. Ils sont décrits dans `src/data/galerie-details.json` : pour chaque fiche, une liste de zones avec un nom, le centre de la zone en fraction de l'image (`cx`, `cy`, de 0 à 1) et sa taille en pixels (`largeur`, `hauteur`). Un champ `texte` facultatif donne une courte description, affichée sous l'agrandi (en anglais : `detailsTextes` dans `src/data/galerie-en/<image>.json`). `npm run import:images` découpe ces zones dans l'image d'origine ; si l'image est retraitée avec le même cadrage, les agrandis se refont tout seuls. Les extraits listés dans la fiche `.txt` elle-même (`NOM_detail_xxx.jpg`) sont repris aussi. Pour décrire l'un d'eux, ajouter une entrée `{ "fichier": "NOM_detail_xxx.jpg", "texte": "…" }`. Pour une image recadrée, le champ complet (`NOM_HOO_plein_champ.jpg`), listé dans la fiche `.txt`, est montré avec les agrandis.
 
+### Relier deux images
+
+`src/data/galerie-liens.json` relie des fiches entre elles : chaque lien paraît sous « Voir aussi », après la description, avec la vignette de l'image visée et une phrase en français et en anglais. Inscrire le lien dans les deux sens.
+
 ### Carte de repérage et image annotée
 
 Chaque fiche montre une image annotée (script AnnotateImage) et une carte de repérage (processus FindingChart). Elles sont faites dans PixInsight, sur le Mac, par deux scripts gardés dans `scripts/pixinsight/` :

@@ -1,0 +1,50 @@
+{
+ "name": "The Soul Nebula",
+ "designation": "Sh2-199",
+ "constellation": "Cassiopeia",
+ "subtitle": "2-panel narrowband mosaic, SHO (Hubble) palette",
+ "integration": "21.5 h",
+ "facts": {
+  "Lieu": "Deep Sky West remote observatory, Rowe (New Mexico)",
+  "Période": "18 November to 26 December 2026",
+  "Optique": "Officina Stellare RH-305 astrograph (305 mm aperture), measured focal length 1118 mm",
+  "Caméra": "Moravian C3-61000 (monochrome CMOS, 9576 × 6388 pixels of 3.76 µm), cooled to −10 °C",
+  "Champ": "about 2.1° × 1.8°",
+  "Temps d'intégration": "21.5 h (129 frames of 600 s)",
+  "Dimensions": "11124 × 9408 pixels (104.7 megapixels)",
+  "Centre du champ": "RA 2h 55m 09s, Dec +60° 25′ 09″"
+ },
+ "details": {
+  "Détail : piliers du bord supérieur": "Detail: pillars of the upper rim",
+  "Détail : crête centrale et IC 1871": "Detail: central ridge and IC 1871",
+  "Détail : falaise de poussière": "Detail: dust cliff",
+  "Détail : Sh2-201": "Detail: Sh2-201",
+  "Détail : Sh2-198": "Detail: Sh2-198"
+ },
+ "detailsTextes": {
+  "Détail : piliers du bord supérieur": "Three pillars hang from the golden rim into the large cavity. Their dense tips withstand the radiation and shelter the material behind them, hence their elongated shape. The bright edge marks the surface where the gas is being ionised.",
+  "Détail : crête centrale et IC 1871": "On the left, the tip of the ridge juts into the blue cavity; just below it, a small, very dense dust cloud stands out in black against the bright oxygen. On the right, IC 1871 lights the edge of a dark globule in vivid yellow.",
+  "Détail : falaise de poussière": "The boundary of the smaller cavity is drawn by a ragged band of dust. Dark filaments trail down from it and stand out against the golden gas.",
+  "Détail : Sh2-201": "This small region of ionised hydrogen is separate from the main nebula. A dust lane crosses it and partly hides the stars that light it.",
+  "Détail : Sh2-198": "An almost round bubble, much brighter on one side: its left edge traces a golden arc, while the rest fades into the background sky."
+ },
+ "sections": [
+  {
+   "title": "Description",
+   "html": "<p>Sh2-199, the Soul Nebula, is a large star-forming region in Cassiopeia, next to the Heart Nebula, about 6,000 light-years away. Radiation from its massive stars, including those of the cluster IC 1848, has carved out two vast cavities, seen in blue where oxygen glows. Their golden walls are rich in hydrogen and sulphur; they are sculpted into ridges and pillars whose tips point towards the stars eroding them.</p>\n<p>Between the two cavities, IC 1871 is the brightest golden spot in the field. At upper left, Sh2-198 forms a small bubble with a sharp edge; near the right edge, Sh2-201 is a compact cloud split by a lane of dark dust.</p>\n<p>In the SHO palette, sulphur (SII) is assigned to red, hydrogen (Ha) to green and oxygen (OIII) to blue; the green is then toned down. The colours show how the gases are distributed, not what the eye would see. South is up.</p>\n<p>Raw data from the Deep Sky West observatory's All-Access DeepSkyPass subscription, processed in December 2026.</p>"
+  },
+  {
+   "title": "Acquisition",
+   "html": "<dl><div><dt>Location</dt><dd>Deep Sky West remote observatory, Rowe (New Mexico)</dd></div><div><dt>Period</dt><dd>18 November to 26 December 2026</dd></div><div><dt>Optics</dt><dd>Officina Stellare RH-305 astrograph (305 mm aperture), measured focal length 1118 mm</dd></div><div><dt>Camera</dt><dd>Moravian C3-61000 (monochrome CMOS, 9576 × 6388 pixels of 3.76 µm), cooled to −10 °C</dd></div><div><dt>Image scale</dt><dd>0.69\"/pixel</dd></div><div><dt>Filters</dt><dd>Ha, OIII, SII</dd></div><div><dt>Sub-exposure</dt><dd>600 s</dd></div></dl>\n<p>Frames used per panel:</p>\n<div class=\"tableau\"><table><thead><tr><th>Panel</th><th>Ha</th><th>OIII</th><th>SII</th><th>Total</th></tr></thead><tbody><tr><td>1</td><td>27</td><td>17</td><td>19</td><td>10.5 h</td></tr><tr><td>2</td><td>27</td><td>18</td><td>21</td><td>11.0 h</td></tr><tr><td>Total</td><td>54</td><td>35</td><td>40</td><td>21.5 h</td></tr></tbody></table></div>\n<dl><div><dt>Integration time</dt><dd>21.5 h (129 frames of 600 s)</dd></div></dl>"
+  },
+  {
+   "title": "Final image",
+   "html": "<dl><div><dt>Dimensions</dt><dd>11124 × 9408 pixels (104.7 megapixels)</dd></div><div><dt>Field</dt><dd>about 2.1° × 1.8°</dd></div><div><dt>Field centre</dt><dd>RA 2h 55m 09s, Dec +60° 25′ 09″</dd></div></dl>"
+  },
+  {
+   "title": "Processing",
+   "html": "<p>Done in PixInsight 1.9.6, with scripts driven by Claude, starting from the raw frames.</p>\n<h4>Preprocessing (per panel and per filter)</h4><ul><li>Calibration: 600 s darks and bias frames from October and December 2026; flats from November (after the optics were cleaned) and December 2026 (light panel).</li><li>Alignment, local normalization and stacking; saturated pixels in the high-gain frames are rejected. Astrometric solution.</li></ul>\n<h4>Assembly</h4><ul><li>BlurXTerminator in correct-only mode; gradient correction: MGC (MARS database) for Ha and OIII, GradientCorrection for SII.</li><li>Mosaic with AstrometricRegistration, then removal of a residual linear gradient (ABE).</li></ul>\n<h4>Linear processing</h4><ul><li>BlurXTerminator, NoiseXTerminator, StarXTerminator.</li></ul>\n<h4>Nonlinear processing</h4><ul><li>Logarithmic stretch, moderate HDRMultiscaleTransform (6 layers).</li><li>Green and magenta toned down, sky background partly desaturated, contrast curves.</li><li>DarkStructureEnhance (two passes).</li><li>Stars added back, white: there are no RGB frames for this target.</li></ul>"
+  }
+ ],
+ "source": "b8900650616b"
+}

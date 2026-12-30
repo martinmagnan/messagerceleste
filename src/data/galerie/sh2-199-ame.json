@@ -1,0 +1,129 @@
+{
+ "slug": "sh2-199-ame",
+ "source": "DSP_Sh2199_SHO.txt",
+ "designation": "Sh2-199",
+ "name": "La nébuleuse de l'Âme",
+ "constellation": "Cassiopée",
+ "subtitle": "Mosaïque de 2 panneaux en bande étroite, palette SHO (Hubble)",
+ "author": "Martin Magnan",
+ "date": "2026-12-26T12:00:00.000Z",
+ "integration": "21,5 h",
+ "facts": {
+  "Lieu": "observatoire distant Deep Sky West, Rowe (Nouveau-Mexique)",
+  "Période": "du 18 novembre au 26 décembre 2026",
+  "Optique": "astrographe Officina Stellare RH-305 (305 mm d'ouverture), focale mesurée 1118 mm",
+  "Caméra": "Moravian C3-61000 (CMOS monochrome, 9576 × 6388 pixels de 3,76 µm), refroidie à −10 °C",
+  "Échantillonnage": "0,69\"/pixel",
+  "Filtres": "Ha, OIII, SII",
+  "Pose unitaire": "600 s",
+  "Temps d'intégration": "21,5 h (129 poses de 600 s)",
+  "Dimensions": "11124 × 9408 pixels (104,7 mégapixels)",
+  "Champ": "environ 2,1° × 1,8°",
+  "Centre du champ": "AR 2 h 55 min 09 s, Déc +60° 25′ 09″"
+ },
+ "images": [
+  {
+   "file": "DSP_Sh2199_SHO.jpg",
+   "kind": "image",
+   "label": "SHO",
+   "width": 11124,
+   "height": 9408,
+   "thumb": "/galerie/sh2-199-ame/dsp-sh2199-sho-900.webp",
+   "web": "/galerie/sh2-199-ame/dsp-sh2199-sho-2200.jpg",
+   "large": "/galerie/sh2-199-ame/dsp-sh2199-sho-4000.jpg",
+   "largeWidth": 4000
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : piliers du bord supérieur",
+   "texte": "Trois piliers pendent du bord doré vers l'intérieur de la grande cavité. Leur pointe dense résiste au rayonnement et abrite la matière placée derrière elle, d'où leur forme allongée. Le liseré clair marque la surface où le gaz est en train d'être ionisé.",
+   "width": 1800,
+   "height": 1350,
+   "thumb": "/galerie/sh2-199-ame/detail-piliers-du-bord-superieur-2437-2430-1800x1350-900.webp",
+   "web": "/galerie/sh2-199-ame/detail-piliers-du-bord-superieur-2437-2430-1800x1350.jpg",
+   "large": "/galerie/sh2-199-ame/detail-piliers-du-bord-superieur-2437-2430-1800x1350.jpg",
+   "largeWidth": 1800
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : crête centrale et IC 1871",
+   "texte": "À gauche, la pointe de la crête s'avance dans la cavité bleue ; juste au-dessous, un petit nuage de poussière très dense se découpe en noir devant l'oxygène brillant. À droite, IC 1871 éclaire d'un jaune vif le bord d'un globule sombre.",
+   "width": 2400,
+   "height": 1800,
+   "thumb": "/galerie/sh2-199-ame/detail-crete-centrale-et-ic-1871-5085-5027-2400x1800-900.webp",
+   "web": "/galerie/sh2-199-ame/detail-crete-centrale-et-ic-1871-5085-5027-2400x1800.jpg",
+   "large": "/galerie/sh2-199-ame/detail-crete-centrale-et-ic-1871-5085-5027-2400x1800.jpg",
+   "largeWidth": 2400
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : falaise de poussière",
+   "texte": "La limite de la petite cavité est tracée par une bande de poussière déchiquetée. Des filaments sombres en descendent et se détachent sur le gaz doré.",
+   "width": 2000,
+   "height": 1500,
+   "thumb": "/galerie/sh2-199-ame/detail-falaise-de-poussiere-7399-5694-2000x1500-900.webp",
+   "web": "/galerie/sh2-199-ame/detail-falaise-de-poussiere-7399-5694-2000x1500.jpg",
+   "large": "/galerie/sh2-199-ame/detail-falaise-de-poussiere-7399-5694-2000x1500.jpg",
+   "largeWidth": 2000
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : Sh2-201",
+   "texte": "Cette petite région d'hydrogène ionisé est isolée de la nébuleuse principale. Une bande de poussière la traverse et masque en partie les étoiles qui l'illuminent.",
+   "width": 1000,
+   "height": 1000,
+   "thumb": "/galerie/sh2-199-ame/detail-sh2-201-10123-4035-1000x1000-900.webp",
+   "web": "/galerie/sh2-199-ame/detail-sh2-201-10123-4035-1000x1000.jpg",
+   "large": "/galerie/sh2-199-ame/detail-sh2-201-10123-4035-1000x1000.jpg",
+   "largeWidth": 1000
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : Sh2-198",
+   "texte": "Une bulle presque ronde, bien plus brillante d'un côté : son bord gauche dessine un arc doré, tandis que le reste s'estompe dans le fond du ciel.",
+   "width": 1200,
+   "height": 1200,
+   "thumb": "/galerie/sh2-199-ame/detail-sh2-198-1458-764-1200x1200-900.webp",
+   "web": "/galerie/sh2-199-ame/detail-sh2-198-1458-764-1200x1200.jpg",
+   "large": "/galerie/sh2-199-ame/detail-sh2-198-1458-764-1200x1200.jpg",
+   "largeWidth": 1200
+  }
+ ],
+ "reperage": {
+  "annotee": {
+   "full": "/galerie/sh2-199-ame/annotee.jpg",
+   "thumb": "/galerie/sh2-199-ame/annotee-1100.webp",
+   "width": 2200,
+   "height": 1861
+  },
+  "carte": {
+   "full": "/galerie/sh2-199-ame/carte-reperage.png",
+   "thumb": "/galerie/sh2-199-ame/carte-reperage-900.webp",
+   "width": 1600,
+   "height": 1600
+  }
+ },
+ "sections": [
+  {
+   "title": "Description",
+   "html": "<p>Sh2-199, la nébuleuse de l'Âme, est une grande région de formation d'étoiles de Cassiopée, voisine de la nébuleuse du Cœur, à environ 6000 années-lumière. Le rayonnement de ses étoiles massives, dont celles de l'amas IC 1848, a creusé deux vastes cavités, visibles en bleu là où brille l'oxygène. Leurs parois, en tons dorés, sont riches en hydrogène et en soufre ; elles sont sculptées en crêtes et en piliers dont la pointe est tournée vers les étoiles qui les érodent.</p>\n<p>Entre les deux cavités, IC 1871 est le foyer doré le plus brillant du champ. En haut à gauche, Sh2-198 forme une petite bulle au bord vif ; près du bord droit, Sh2-201 est un nuage compact coupé par une bande de poussière sombre.</p>\n<p>En palette SHO, le soufre (SII) est affecté au rouge, l'hydrogène (Ha) au vert et l'oxygène (OIII) au bleu ; le vert est ensuite atténué. Les couleurs montrent la répartition des gaz et non ce que verrait l'œil. Le sud est en haut.</p>\n<p>Données brutes de l'abonnement All-Access DeepSkyPass de l'observatoire Deep Sky West, traitées en décembre 2026.</p>"
+  },
+  {
+   "title": "Acquisition",
+   "html": "<dl><div><dt>Lieu</dt><dd>observatoire distant Deep Sky West, Rowe (Nouveau-Mexique)</dd></div><div><dt>Période</dt><dd>du 18 novembre au 26 décembre 2026</dd></div><div><dt>Optique</dt><dd>astrographe Officina Stellare RH-305 (305 mm d'ouverture), focale mesurée 1118 mm</dd></div><div><dt>Caméra</dt><dd>Moravian C3-61000 (CMOS monochrome, 9576 × 6388 pixels de 3,76 µm), refroidie à −10 °C</dd></div><div><dt>Échantillonnage</dt><dd>0,69\"/pixel</dd></div><div><dt>Filtres</dt><dd>Ha, OIII, SII</dd></div><div><dt>Pose unitaire</dt><dd>600 s</dd></div></dl>\n<p>Poses utilisées par panneau :</p>\n<div class=\"tableau\"><table><thead><tr><th>Panneau</th><th>Ha</th><th>OIII</th><th>SII</th><th>Total</th></tr></thead><tbody><tr><td>1</td><td>27</td><td>17</td><td>19</td><td>10,5 h</td></tr><tr><td>2</td><td>27</td><td>18</td><td>21</td><td>11,0 h</td></tr><tr><td>Total</td><td>54</td><td>35</td><td>40</td><td>21,5 h</td></tr></tbody></table></div>\n<dl><div><dt>Temps d'intégration</dt><dd>21,5 h (129 poses de 600 s)</dd></div></dl>"
+  },
+  {
+   "title": "Image finale",
+   "html": "<dl><div><dt>Dimensions</dt><dd>11124 × 9408 pixels (104,7 mégapixels)</dd></div><div><dt>Champ</dt><dd>environ 2,1° × 1,8°</dd></div><div><dt>Centre du champ</dt><dd>AR 2 h 55 min 09 s, Déc +60° 25′ 09″</dd></div></dl>"
+  },
+  {
+   "title": "Traitement",
+   "html": "<p>Réalisé dans PixInsight 1.9.6, par des scripts pilotés par Claude, à partir des brutes.</p>\n<h4>Prétraitement (par panneau et par filtre)</h4><ul><li>Calibration : darks 600 s et bias d'octobre et de décembre 2026 ; flats de novembre (après nettoyage de l'optique) et de décembre 2026 (panneau lumineux).</li><li>Alignement, normalisation locale et empilement ; les pixels saturés des poses à gain élevé sont écartés. Résolution astrométrique.</li></ul>\n<h4>Assemblage</h4><ul><li>BlurXTerminator en correction seule ; correction des gradients : MGC (base MARS) pour le Ha et l'OIII, GradientCorrection pour le SII.</li><li>Mosaïque par AstrometricRegistration, puis retrait d'un gradient linéaire résiduel (ABE).</li></ul>\n<h4>Traitement linéaire</h4><ul><li>BlurXTerminator, NoiseXTerminator, StarXTerminator.</li></ul>\n<h4>Traitement non linéaire</h4><ul><li>Étirement logarithmique, HDRMultiscaleTransform modéré (6 couches).</li><li>Atténuation du vert et du magenta, fond de ciel en partie désaturé, courbes de contraste.</li><li>DarkStructureEnhance (deux passes).</li><li>Réintégration des étoiles, blanches : aucune pose RGB pour cette cible.</li></ul>"
+  }
+ ]
+}

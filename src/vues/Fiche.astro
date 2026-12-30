@@ -2,6 +2,7 @@
 // Fiche d'une image de la galerie.
 import Base from '../layouts/Base.astro';
 import { u, asset, galeriePour, traducteur, formaterPeriode, champsGalerie as champs } from '../lib/site.js';
+import tousLiens from '../data/galerie-liens.json';
 
 const { slug, lang = 'fr' } = Astro.props;
 const t = traducteur(lang);
@@ -22,6 +23,8 @@ const faits = [
   [t('fait.periode'), periode || f['Période']?.replace(/^(du|from) /i, '')],
 ].filter(([, v]) => v);
 const r = item.reperage;
+// « Voir aussi » : fiches liées (src/data/galerie-liens.json) ; une fiche masquée ou absente est ignorée.
+const liens = (tousLiens[slug] || []).map((l) => ({ ...l, cible: galerie.find((g) => g.slug === l.slug) })).filter((l) => l.cible);
 const titre = `${item.designation} — ${item.name}`;
 const description = `${item.subtitle}. ${[item.constellation, item.integration && t('pose', { x: item.integration })].filter(Boolean).join(', ')}.`;
 ---
@@ -84,6 +87,18 @@ const description = `${item.subtitle}. ${[item.constellation, item.integration &
         </section>
       ))}
     </div>
+
+    {liens.length > 0 && (
+      <aside class="voir-aussi" data-pagefind-ignore>
+        <h2>{t('fiche.voiraussi')}</h2>
+        {liens.map((l) => (
+          <a href={u(l.cible.url, lang)}>
+            <img src={asset(l.cible.cover.thumb)} alt="" width={l.cible.cover.width} height={l.cible.cover.height} loading="lazy" />
+            <span><strong>{l.cible.designation} — {l.cible.name}</strong><span>{l[lang] ?? l.fr}</span></span>
+          </a>
+        ))}
+      </aside>
+    )}
 
     {r && (
       <section class="reperage">
@@ -213,6 +228,14 @@ const description = `${item.subtitle}. ${[item.constellation, item.integration &
 </script>
 
 <style>
+  .voir-aussi { max-width: 44rem; margin: 2.5rem 0; }
+  .voir-aussi h2 { font-size: 1.15rem; margin: 0 0 0.8rem; }
+  .voir-aussi a { display: flex; flex-wrap: wrap; gap: 1.1rem; align-items: center; padding: 0.8rem; border: 1px solid var(--trait); border-radius: 8px; color: var(--texte); text-decoration: none; }
+  .voir-aussi a + a { margin-top: 0.8rem; }
+  .voir-aussi a:hover { border-color: var(--lien); }
+  .voir-aussi img { flex: 0 0 12rem; width: 12rem; height: 7.5rem; object-fit: cover; border-radius: 5px; }
+  .voir-aussi a > span { flex: 1 1 14rem; }
+  .voir-aussi strong { display: block; color: var(--lien); margin-bottom: 0.25rem; }
   .voisins-haut { display: flex; justify-content: space-between; gap: 1rem; padding-top: 1rem; font-size: 0.9rem; }
   .voisins-haut a { text-decoration: none; }
   .visionneuse { width: 100vw; height: 100vh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #05070b; color: var(--texte); }

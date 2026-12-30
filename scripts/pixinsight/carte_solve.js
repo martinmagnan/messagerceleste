@@ -50,6 +50,7 @@ var CIBLES = [
    { slug: "ngc7023-iris", ra: 313, dec: 67.933, res: 0.0015000 },
    { slug: "ngc7293-helice-starfront", ra: 337.4027, dec: -20.8442, res: 0.0005746 },
    { slug: "sh2-132-lion", ra: 335.25, dec: 55.8, res: 0.0015000 },
+   { slug: "sh2-199-ame", ra: 43.8, dec: 60.45, res: 0.000975 },
    { slug: "sh2-184-pacman", ra: 13.25, dec: 56.617, res: 0.0015000 },
    { slug: "wr134", ra: 302.5, dec: 36.167, res: 0.0015000 }
 ];

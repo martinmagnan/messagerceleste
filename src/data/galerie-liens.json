@@ -1,0 +1,17 @@
+{
+ "//": "Liens « Voir aussi » entre fiches de la galerie, par adresse (slug). Chaque lien : fiche visée et phrase affichée, en français et en anglais. Inscrire le lien dans les deux sens.",
+ "coeur-et-ame": [
+  {
+   "slug": "sh2-199-ame",
+   "fr": "L'Âme vue de plus près et orientée dans le même sens : une mosaïque de 2 panneaux au RH-305, avec un échantillonnage près de trois fois plus fin.",
+   "en": "The Soul seen up close, the same way up: a 2-panel mosaic with the RH-305, sampled almost three times more finely."
+  }
+ ],
+ "sh2-199-ame": [
+  {
+   "slug": "coeur-et-ame",
+   "fr": "La même nébuleuse dans son environnement : une mosaïque de 4 panneaux, orientée dans le même sens, qui réunit le Cœur et l'Âme.",
+   "en": "The same nebula in its surroundings: a 4-panel mosaic, the same way up, that brings the Heart and the Soul together."
+  }
+ ]
+}

@@ -123,5 +123,6 @@
     "designation": "NGC 6888",
     "nom": "La nébuleuse du Croissant",
     "constellation": "Cygne"
-  }
+  },
+  "DSP_Sh2199_SHO": {"slug": "sh2-199-ame", "designation": "Sh2-199", "nom": "La nébuleuse de l'Âme", "constellation": "Cassiopée"}
 }
