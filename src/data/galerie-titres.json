@@ -124,5 +124,6 @@
     "nom": "La nébuleuse du Croissant",
     "constellation": "Cygne"
   },
-  "DSP_Sh2199_SHO": {"slug": "sh2-199-ame", "designation": "Sh2-199", "nom": "La nébuleuse de l'Âme", "constellation": "Cassiopée"}
+  "DSP_Sh2199_SHO": {"slug": "sh2-199-ame", "designation": "Sh2-199", "nom": "La nébuleuse de l'Âme", "constellation": "Cassiopée"},
+  "DSP_Sh2171_HaLRGB": {"slug": "sh2-171", "designation": "Sh2-171", "nom": "La nébuleuse et l'amas Berkeley 59", "constellation": "Céphée"}
 }

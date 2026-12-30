@@ -1,0 +1,116 @@
+{
+ "slug": "sh2-171",
+ "source": "DSP_Sh2171_HaLRGB.txt",
+ "designation": "Sh2-171",
+ "name": "La nébuleuse et l'amas Berkeley 59",
+ "constellation": "Céphée",
+ "subtitle": "Image simple, large bande avec hydrogène (HaLRGB)",
+ "author": "Martin Magnan",
+ "date": "2026-12-27T12:00:00.000Z",
+ "integration": "15,8 h",
+ "facts": {
+  "Lieu": "observatoire distant Deep Sky West, Rowe (Nouveau-Mexique)",
+  "Période": "du 28 novembre au 27 décembre 2026",
+  "Optique": "astrographe Officina Stellare RH-305 (305 mm d'ouverture), focale mesurée 1118 mm",
+  "Caméra": "Moravian C3-61000 (CMOS monochrome, 9576 × 6388 pixels de 3,76 µm), refroidie à −10 °C",
+  "Échantillonnage": "0,69\"/pixel",
+  "Filtres": "L, R, G, B, Ha",
+  "Temps d'intégration": "15,8 h (155 poses)",
+  "Dimensions": "8466 × 6312 pixels (53,4 mégapixels)",
+  "Champ": "environ 1,6° × 1,2°",
+  "Centre du champ": "AR 0 h 03 min 24 s, Déc +67° 23′ 05″"
+ },
+ "images": [
+  {
+   "file": "DSP_Sh2171_HaLRGB.jpg",
+   "kind": "image",
+   "label": "HaLRGB",
+   "width": 8466,
+   "height": 6312,
+   "thumb": "/galerie/sh2-171/dsp-sh2171-halrgb-900.webp",
+   "web": "/galerie/sh2-171/dsp-sh2171-halrgb-2200.jpg",
+   "large": "/galerie/sh2-171/dsp-sh2171-halrgb-4000.jpg",
+   "largeWidth": 4000
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : Berkeley 59",
+   "texte": "Le jeune amas occupe la zone la plus pâle, au centre. Une traînée de poussière très sombre passe juste sous ses étoiles les plus brillantes. Au-dessus, un mur de poussière brune sépare l'amas d'une autre partie de la nébuleuse.",
+   "width": 1800,
+   "height": 1350,
+   "thumb": "/galerie/sh2-171/detail-berkeley-59-3079-1850-1800x1350-900.webp",
+   "web": "/galerie/sh2-171/detail-berkeley-59-3079-1850-1800x1350.jpg",
+   "large": "/galerie/sh2-171/detail-berkeley-59-3079-1850-1800x1350.jpg",
+   "largeWidth": 1800
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : nuage sombre central",
+   "texte": "Ce nuage de poussière est assez dense pour cacher tout le gaz situé derrière lui. Ses bords s'effilochent en filaments, et de petits globules isolés se détachent autour de lui.",
+   "width": 1800,
+   "height": 1350,
+   "thumb": "/galerie/sh2-171/detail-nuage-sombre-central-3714-2418-1800x1350-900.webp",
+   "web": "/galerie/sh2-171/detail-nuage-sombre-central-3714-2418-1800x1350.jpg",
+   "large": "/galerie/sh2-171/detail-nuage-sombre-central-3714-2418-1800x1350.jpg",
+   "largeWidth": 1800
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : piliers et bords éclairés",
+   "texte": "De petits piliers de gaz et de poussière résistent au rayonnement des étoiles massives. Leur surface exposée brille d'un liseré rose vif. L'étoile brillante, en haut à droite, domine cette partie du champ.",
+   "width": 1600,
+   "height": 1200,
+   "thumb": "/galerie/sh2-171/detail-piliers-et-bords-eclaires-4068-3566-1600x1200-900.webp",
+   "web": "/galerie/sh2-171/detail-piliers-et-bords-eclaires-4068-3566-1600x1200.jpg",
+   "large": "/galerie/sh2-171/detail-piliers-et-bords-eclaires-4068-3566-1600x1200.jpg",
+   "largeWidth": 1600
+  },
+  {
+   "file": null,
+   "kind": "detail",
+   "label": "Détail : nuages allongés",
+   "texte": "À droite, deux nuages sombres allongés ont leur pointe gauche, tournée vers l'amas, bordée d'un trait lumineux. Tout autour, la poussière forme des globules, des boucles et de fins filaments.",
+   "width": 1800,
+   "height": 1350,
+   "thumb": "/galerie/sh2-171/detail-nuages-allonges-4349-1597-1800x1350-900.webp",
+   "web": "/galerie/sh2-171/detail-nuages-allonges-4349-1597-1800x1350.jpg",
+   "large": "/galerie/sh2-171/detail-nuages-allonges-4349-1597-1800x1350.jpg",
+   "largeWidth": 1800
+  }
+ ],
+ "reperage": {
+  "annotee": {
+   "full": "/galerie/sh2-171/annotee.jpg",
+   "thumb": "/galerie/sh2-171/annotee-1100.webp",
+   "width": 2200,
+   "height": 1640
+  },
+  "carte": {
+   "full": "/galerie/sh2-171/carte-reperage.png",
+   "thumb": "/galerie/sh2-171/carte-reperage-900.webp",
+   "width": 1600,
+   "height": 1600
+  }
+ },
+ "sections": [
+  {
+   "title": "Description",
+   "html": "<p>Sh2-171 est une grande région d'hydrogène ionisé de Céphée, près de la limite de Cassiopée, à environ 3600 années-lumière. On l'appelle aussi NGC 7822, un nom qui sert également à la partie du complexe située plus au nord. Le gaz est ionisé par les étoiles massives du jeune amas Berkeley 59, âgé d'environ 2 millions d'années.</p>\n<p>L'amas se trouve un peu à gauche et au-dessus du centre, dans la zone la plus pâle de la nébuleuse. D'épais nuages de poussière l'entourent et se découpent en noir sur le gaz rose. Plus bas, de petits piliers et des globules résistent au rayonnement ; leurs bords éclairés tranchent sur le fond.</p>\n<p>Les couleurs sont proches du réel : L, R, G et B, avec l'hydrogène (Ha) ajouté au rouge. Le nord est à gauche et l'ouest en haut.</p>\n<p>Données brutes de l'abonnement All-Access DeepSkyPass de l'observatoire Deep Sky West, traitées en décembre 2026.</p>"
+  },
+  {
+   "title": "Acquisition",
+   "html": "<dl><div><dt>Lieu</dt><dd>observatoire distant Deep Sky West, Rowe (Nouveau-Mexique)</dd></div><div><dt>Période</dt><dd>du 28 novembre au 27 décembre 2026</dd></div><div><dt>Optique</dt><dd>astrographe Officina Stellare RH-305 (305 mm d'ouverture), focale mesurée 1118 mm</dd></div><div><dt>Caméra</dt><dd>Moravian C3-61000 (CMOS monochrome, 9576 × 6388 pixels de 3,76 µm), refroidie à −10 °C</dd></div><div><dt>Échantillonnage</dt><dd>0,69\"/pixel</dd></div><div><dt>Filtres</dt><dd>L, R, G, B, Ha</dd></div></dl>\n<div class=\"tableau\"><table><thead><tr><th>Filtre</th><th>Poses</th><th>Pose unitaire</th><th>Total</th></tr></thead><tbody><tr><td>L</td><td>26</td><td>300 s</td><td>2,2 h</td></tr><tr><td>R</td><td>23</td><td>300 s</td><td>1,9 h</td></tr><tr><td>G</td><td>30</td><td>300 s</td><td>2,5 h</td></tr><tr><td>B</td><td>42</td><td>300 s</td><td>3,5 h</td></tr><tr><td>Ha</td><td>34</td><td>600 s</td><td>5,7 h</td></tr></tbody></table></div>\n<dl><div><dt>Temps d'intégration</dt><dd>15,8 h (155 poses)</dd></div></dl>\n<p>Une pose L sur 27 a été écartée, faute d'alignement.</p>"
+  },
+  {
+   "title": "Image finale",
+   "html": "<dl><div><dt>Dimensions</dt><dd>8466 × 6312 pixels (53,4 mégapixels)</dd></div><div><dt>Champ</dt><dd>environ 1,6° × 1,2°</dd></div><div><dt>Centre du champ</dt><dd>AR 0 h 03 min 24 s, Déc +67° 23′ 05″</dd></div></dl>"
+  },
+  {
+   "title": "Traitement",
+   "html": "<p>Réalisé dans PixInsight 1.9.6, par des scripts pilotés par Claude, à partir des brutes.</p>\n<h4>Prétraitement</h4><ul><li>Calibration : darks 300 et 600 s, bias et flats (panneau lumineux) de décembre 2026.</li><li>Le Ha est calibré avec le flat étiqueté S : les filtres H et S étaient intervertis dans les flats de décembre.</li><li>Alignement, normalisation locale, empilement, résolution astrométrique.</li></ul>\n<h4>Traitement linéaire</h4><ul><li>Correction des gradients : MGC (base MARS).</li><li>Recadrage du bord droit, pour retirer le reflet d'une étoile brillante hors champ.</li><li>BlurXTerminator, NoiseXTerminator, StarXTerminator.</li><li>Balance des blancs sur les étoiles du champ (ColorCalibration).</li><li>Ha ajouté au rouge après soustraction du continu.</li></ul>\n<h4>Traitement non linéaire</h4><ul><li>Étirement, combinaison LRGB, HDRMultiscaleTransform modéré (6 couches).</li><li>Courbes de contraste, fond de ciel en partie désaturé.</li><li>DarkStructureEnhance (deux passes).</li><li>Réintégration des étoiles.</li></ul>"
+  }
+ ]
+}

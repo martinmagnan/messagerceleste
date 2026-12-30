@@ -1,0 +1,48 @@
+{
+ "name": "The nebula and the cluster Berkeley 59",
+ "designation": "Sh2-171",
+ "constellation": "Cepheus",
+ "subtitle": "Single field, broadband with hydrogen (HaLRGB)",
+ "integration": "15.8 h",
+ "facts": {
+  "Lieu": "Deep Sky West remote observatory, Rowe (New Mexico)",
+  "Période": "28 November to 27 December 2026",
+  "Optique": "Officina Stellare RH-305 astrograph (305 mm aperture), measured focal length 1118 mm",
+  "Caméra": "Moravian C3-61000 (monochrome CMOS, 9576 × 6388 pixels of 3.76 µm), cooled to −10 °C",
+  "Champ": "about 1.6° × 1.2°",
+  "Temps d'intégration": "15.8 h (155 frames)",
+  "Dimensions": "8466 × 6312 pixels (53.4 megapixels)",
+  "Centre du champ": "RA 0h 03m 24s, Dec +67° 23′ 05″"
+ },
+ "details": {
+  "Détail : Berkeley 59": "Detail: Berkeley 59",
+  "Détail : nuage sombre central": "Detail: central dark cloud",
+  "Détail : piliers et bords éclairés": "Detail: pillars and bright rims",
+  "Détail : nuages allongés": "Detail: elongated clouds"
+ },
+ "detailsTextes": {
+  "Détail : Berkeley 59": "The young cluster sits in the palest area, at the centre. A very dark trail of dust runs just below its brightest stars. Above it, a wall of brown dust separates the cluster from another part of the nebula.",
+  "Détail : nuage sombre central": "This dust cloud is dense enough to hide all the gas behind it. Its edges fray into filaments, and small isolated globules stand out around it.",
+  "Détail : piliers et bords éclairés": "Small pillars of gas and dust withstand the radiation of the massive stars. Their exposed surface glows with a vivid pink rim. The bright star at upper right dominates this part of the field.",
+  "Détail : nuages allongés": "On the right, two elongated dark clouds have their left tips, facing the cluster, edged with a bright line. All around, the dust forms globules, loops and fine filaments."
+ },
+ "sections": [
+  {
+   "title": "Description",
+   "html": "<p>Sh2-171 is a large region of ionised hydrogen in Cepheus, near the border with Cassiopeia, about 3,600 light-years away. It is also called NGC 7822, a name that is used as well for the part of the complex further north. The gas is ionised by the massive stars of the young cluster Berkeley 59, about 2 million years old.</p>\n<p>The cluster lies slightly to the left of and above the centre, in the palest area of the nebula. Thick dust clouds surround it and stand out in black against the pink gas. Lower down, small pillars and globules withstand the radiation; their bright rims stand out against the background.</p>\n<p>The colours are close to natural: L, R, G and B, with hydrogen (Ha) added to the red. North is to the left and west is up.</p>\n<p>Raw data from the Deep Sky West observatory's All-Access DeepSkyPass subscription, processed in December 2026.</p>"
+  },
+  {
+   "title": "Acquisition",
+   "html": "<dl><div><dt>Location</dt><dd>Deep Sky West remote observatory, Rowe (New Mexico)</dd></div><div><dt>Period</dt><dd>28 November to 27 December 2026</dd></div><div><dt>Optics</dt><dd>Officina Stellare RH-305 astrograph (305 mm aperture), measured focal length 1118 mm</dd></div><div><dt>Camera</dt><dd>Moravian C3-61000 (monochrome CMOS, 9576 × 6388 pixels of 3.76 µm), cooled to −10 °C</dd></div><div><dt>Image scale</dt><dd>0.69\"/pixel</dd></div><div><dt>Filters</dt><dd>L, R, G, B, Ha</dd></div></dl>\n<div class=\"tableau\"><table><thead><tr><th>Filter</th><th>Frames</th><th>Sub-exposure</th><th>Total</th></tr></thead><tbody><tr><td>L</td><td>26</td><td>300 s</td><td>2.2 h</td></tr><tr><td>R</td><td>23</td><td>300 s</td><td>1.9 h</td></tr><tr><td>G</td><td>30</td><td>300 s</td><td>2.5 h</td></tr><tr><td>B</td><td>42</td><td>300 s</td><td>3.5 h</td></tr><tr><td>Ha</td><td>34</td><td>600 s</td><td>5.7 h</td></tr></tbody></table></div>\n<dl><div><dt>Integration time</dt><dd>15.8 h (155 frames)</dd></div></dl>\n<p>One of the 27 L frames was set aside because it could not be aligned.</p>"
+  },
+  {
+   "title": "Final image",
+   "html": "<dl><div><dt>Dimensions</dt><dd>8466 × 6312 pixels (53.4 megapixels)</dd></div><div><dt>Field</dt><dd>about 1.6° × 1.2°</dd></div><div><dt>Field centre</dt><dd>RA 0h 03m 24s, Dec +67° 23′ 05″</dd></div></dl>"
+  },
+  {
+   "title": "Processing",
+   "html": "<p>Done in PixInsight 1.9.6, with scripts driven by Claude, starting from the raw frames.</p>\n<h4>Preprocessing</h4><ul><li>Calibration: 300 and 600 s darks, bias frames and flats (light panel) from December 2026.</li><li>The Ha is calibrated with the flat labelled S: the H and S filters were swapped in the December flats.</li><li>Alignment, local normalization, stacking, astrometric solution.</li></ul>\n<h4>Linear processing</h4><ul><li>Gradient correction: MGC (MARS database).</li><li>Right edge cropped to remove the reflection of a bright star outside the field.</li><li>BlurXTerminator, NoiseXTerminator, StarXTerminator.</li><li>White balance on the field stars (ColorCalibration).</li><li>Ha added to the red after continuum subtraction.</li></ul>\n<h4>Nonlinear processing</h4><ul><li>Stretching, LRGB combination, moderate HDRMultiscaleTransform (6 layers).</li><li>Contrast curves, sky background partly desaturated.</li><li>DarkStructureEnhance (two passes).</li><li>Stars added back.</li></ul>"
+  }
+ ],
+ "source": "a77d6a192ce2"
+}
